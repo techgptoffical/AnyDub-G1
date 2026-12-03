@@ -1,0 +1,11 @@
+2026-11-27 20:45:39,659 INFO maya3.server: listening on http://127.0.0.1:64540
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]Loading weights:   4%|▍         | 14/350 [00:00<00:02, 126.76it/s]Loading weights:   8%|▊         | 27/350 [00:00<00:03, 93.41it/s] Loading weights:  13%|█▎        | 44/350 [00:00<00:02, 120.33it/s]Loading weights:  16%|█▋        | 57/350 [00:00<00:02, 101.64it/s]Loading weights:  19%|█▉        | 68/350 [00:00<00:02, 94.70it/s] Loading weights:  22%|██▏       | 78/350 [00:00<00:03, 87.31it/s]Loading weights:  25%|██▌       | 88/350 [00:00<00:02, 89.49it/s]Loading weights:  28%|██▊       | 98/350 [00:01<00:03, 69.92it/s]Loading weights:  32%|███▏      | 113/350 [00:01<00:02, 86.25it/s]Loading weights:  36%|███▋      | 127/350 [00:01<00:02, 97.40it/s]Loading weights: 100%|██████████| 350/350 [00:01<00:00, 240.71it/s]
+2026-11-27 20:51:04,048 INFO maya3.server: model ready in 324.4 s
+2026-11-27 20:51:13,287 INFO maya3.server: h-07d7fde8ab5544e4 http lang=hi voice=Ritvik chars=7 ttfa_ms=67 audio_s=0.72 reason=aeos_argmax
+2026-11-27 20:51:30,594 INFO maya3.server: h-62011d6db04742b8 http lang=hi voice=Ritvik chars=29 ttfa_ms=54 audio_s=1.76 reason=aeos_argmax
+2026-11-27 20:51:32,910 INFO maya3.server: h-f72df3218ce34bac http lang=hi voice=Ishwari chars=22 ttfa_ms=35 audio_s=1.28 reason=aeos_argmax
+2026-11-27 20:51:36,502 INFO maya3.server: h-59b5b9c3cc8f4c61 http lang=hi voice=Ritvik chars=34 ttfa_ms=41 audio_s=2.16 reason=aeos_argmax
+2026-11-27 20:51:39,249 INFO maya3.server: h-63141ff244844dca http lang=hi voice=Ishwari chars=16 ttfa_ms=30 audio_s=1.44 reason=aeos_argmax
+2026-11-27 20:51:40,857 INFO maya3.server: h-b496599a612a4458 http lang=hi voice=Ishwari chars=21 ttfa_ms=33 audio_s=1.28 reason=aeos_argmax
+2026-11-27 20:51:45,329 INFO maya3.server: h-e44319600858460f http lang=hi voice=Ritvik chars=41 ttfa_ms=33 audio_s=2.40 reason=aeos_argmax
+2026-11-27 20:51:49,006 INFO maya3.server: h-3792a6e526c84e6d http lang=hi voice=Ishwari chars=37 ttfa_ms=32 audio_s=2.64 reason=aeos_argmax

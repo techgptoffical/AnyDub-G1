@@ -1,0 +1,188 @@
+{
+  "detected": 26,
+  "completed": 26,
+  "failures": [],
+  "missing_terminal": [],
+  "duplicate_terminal": [],
+  "cache_hits": 0,
+  "capture_discontinuities": 0,
+  "underruns": 0,
+  "sink": "device",
+  "elapsed_seconds": 297.7096500999978,
+  "drained": true,
+  "model_load_ms": 199271.8399000005,
+  "onset_ms": {
+    "p50": 2225.490633340087,
+    "p95": 2840.7555833418883,
+    "p99": 3023.137833341025
+  },
+  "post_end_ms": {
+    "p50": 662.8422333451454,
+    "p95": 1025.8600833440141,
+    "p99": 1055.2964583439461
+  },
+  "completion_delay_ms": {
+    "p50": 2597.682950010494,
+    "p95": 3343.8383500124473,
+    "p99": 3553.456300014659
+  },
+  "tts_rtf": {
+    "p50": 0.3387593442230389,
+    "p95": 0.3492871484382931,
+    "p99": 0.3650127734374564
+  },
+  "backlog_peak": 1,
+  "peak_rss_mib": 237.23828125,
+  "process_cpu_percent": {
+    "p50": 11.6,
+    "p95": 17.8,
+    "p99": 19.112
+  },
+  "capture_ingest_lag_ms": {
+    "p50": 1.2758999987272541,
+    "p95": 1.982280003430787,
+    "p99": 52.90290000237253
+  },
+  "session_errors": [],
+  "speculation": {
+    "started": 26,
+    "reused": 26
+  },
+  "synthesis_stop_reasons": {
+    "aeos_argmax": 26
+  },
+  "stage_ms": {
+    "speech_end_to_asr_final": {
+      "p50": 381.10120000419556,
+      "p95": 381.9520250035566,
+      "p99": 382.29100000717153
+    },
+    "asr_final_to_identity": {
+      "p50": 147.5245499968878,
+      "p95": 241.01867500212393,
+      "p99": 267.33839999906195
+    },
+    "identity_to_translation": {
+      "p50": 64.23820000054548,
+      "p95": 309.58660000396776,
+      "p99": 333.3380000003672
+    },
+    "translation_to_first_tts_chunk": {
+      "p50": 36.30039999552537,
+      "p95": 52.58587500429712,
+      "p99": 57.97629999869969
+    },
+    "first_tts_chunk_to_voiced_dac": {
+      "p50": 15.551983338809805,
+      "p95": 108.21003333876433,
+      "p99": 391.51098334150447
+    }
+  },
+  "vram_mib": {
+    "initial_global": 1115,
+    "peak_global": 11571,
+    "peak_delta_from_first_sample": 10456,
+    "samples": 83,
+    "ready_global_p50": 11565.0,
+    "ready_global_peak": 11569
+  },
+  "wer": 0.08695652173913043,
+  "reference_lines": 24,
+  "reference_coverage": 0.8333333333333334,
+  "distinct_matched_spans": 19,
+  "speaker_assignments": {
+    "Microsoft David Desktop": {
+      "1": 11,
+      "2": 1
+    },
+    "Microsoft Zira Desktop": {
+      "2": 8
+    }
+  },
+  "reference_timing": {
+    "reference_lines_with_85pct_recognized_time": 20,
+    "reference_lines_with_85pct_completed_time": 20,
+    "recognized_timing_coverage": 0.8333333333333334,
+    "completed_timing_coverage": 0.8333333333333334,
+    "spans_covering_at_least_half_of_multiple_references": 1,
+    "labeled_cross_speaker_overlap_pairs": 2
+  },
+  "scenarios": {
+    "clean": {
+      "reference_lines": 6,
+      "detected": 7,
+      "completed": 7,
+      "wer": 0.021739130434782608,
+      "post_end_ms": {
+        "p50": 888.4259333426598,
+        "p95": 1022.9297733443673,
+        "p99": 1036.9952613426722
+      },
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 5,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.8333333333333334,
+        "spans_covering_at_least_half_of_multiple_references": 0,
+        "labeled_cross_speaker_overlap_pairs": 0
+      }
+    },
+    "effects": {
+      "reference_lines": 6,
+      "detected": 7,
+      "completed": 7,
+      "wer": 0.043478260869565216,
+      "post_end_ms": {
+        "p50": 638.5274333442794,
+        "p95": 683.0616333463695,
+        "p99": 689.8956333461683
+      },
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 5,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.8333333333333334,
+        "spans_covering_at_least_half_of_multiple_references": 0,
+        "labeled_cross_speaker_overlap_pairs": 0
+      }
+    },
+    "rapid": {
+      "reference_lines": 6,
+      "detected": 7,
+      "completed": 7,
+      "wer": 0.021739130434782608,
+      "post_end_ms": {
+        "p50": 588.4129333426245,
+        "p95": 684.7922333450697,
+        "p99": 690.1811933446152
+      },
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 5,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.8333333333333334,
+        "spans_covering_at_least_half_of_multiple_references": 0,
+        "labeled_cross_speaker_overlap_pairs": 0
+      }
+    },
+    "overlap": {
+      "reference_lines": 6,
+      "detected": 5,
+      "completed": 5,
+      "wer": 0.2608695652173913,
+      "post_end_ms": {
+        "p50": 658.4866333432728,
+        "p95": 982.189433343592,
+        "p99": 1044.617673344328
+      },
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 5,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.8333333333333334,
+        "spans_covering_at_least_half_of_multiple_references": 1,
+        "labeled_cross_speaker_overlap_pairs": 2
+      }
+    }
+  }
+}

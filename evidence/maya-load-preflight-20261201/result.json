@@ -1,0 +1,9 @@
+{
+  "load_requested": true,
+  "status": "failed",
+  "voice": "Ritvik",
+  "capacity": 512,
+  "inline_rows": 64,
+  "rows": [],
+  "reason": "Insufficient benchmark headroom. Windows commit 4.12/9.00 GiB, CUDA VRAM 13.65/8.50 GiB available."
+}

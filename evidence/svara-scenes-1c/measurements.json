@@ -1,0 +1,179 @@
+{
+  "model": "svara-tts-v1-q4km-d3c7840",
+  "baseline_vram_mib": 1896,
+  "samples": [
+    {
+      "scene": "urgent-warning",
+      "voice": "Hindi (Male)",
+      "text": "नीचे झुको! वो हमें देख लेंगे। <fear>",
+      "take": 0,
+      "seconds": 3.6693333333333333,
+      "first_chunk_ms": 643.6042999994243,
+      "full_ms": 2704.883400001563,
+      "rtf": 0.7371593568318213,
+      "vram_mib": 4315,
+      "file": "svara-urgent-warning.wav"
+    },
+    {
+      "scene": "urgent-warning",
+      "voice": "Hindi (Male)",
+      "text": "नीचे झुको! वो हमें देख लेंगे। <fear>",
+      "take": 1,
+      "seconds": 3.6693333333333333,
+      "first_chunk_ms": 596.3855000009062,
+      "full_ms": 2657.801900000777,
+      "rtf": 0.7243282794333513,
+      "vram_mib": 4315
+    },
+    {
+      "scene": "urgent-warning",
+      "voice": "Hindi (Male)",
+      "text": "नीचे झुको! वो हमें देख लेंगे। <fear>",
+      "take": 2,
+      "seconds": 3.6693333333333333,
+      "first_chunk_ms": 613.5954999990645,
+      "full_ms": 2667.5706999958493,
+      "rtf": 0.7269905614087525,
+      "vram_mib": 4315
+    },
+    {
+      "scene": "reassurance",
+      "voice": "Hindi (Male)",
+      "text": "डरो मत। मैं यहीं हूँ, तुम्हारे साथ।",
+      "take": 0,
+      "seconds": 1.024,
+      "first_chunk_ms": 605.1540999978897,
+      "full_ms": 857.9214999990654,
+      "rtf": 0.8378139648428373,
+      "vram_mib": 4315,
+      "file": "svara-reassurance.wav"
+    },
+    {
+      "scene": "reassurance",
+      "voice": "Hindi (Male)",
+      "text": "डरो मत। मैं यहीं हूँ, तुम्हारे साथ।",
+      "take": 1,
+      "seconds": 1.024,
+      "first_chunk_ms": 609.0724999958184,
+      "full_ms": 847.449000000779,
+      "rtf": 0.8275869140632608,
+      "vram_mib": 4312
+    },
+    {
+      "scene": "reassurance",
+      "voice": "Hindi (Male)",
+      "text": "डरो मत। मैं यहीं हूँ, तुम्हारे साथ।",
+      "take": 2,
+      "seconds": 1.024,
+      "first_chunk_ms": 604.0912000025855,
+      "full_ms": 857.3409000018728,
+      "rtf": 0.8372469726580789,
+      "vram_mib": 4312
+    },
+    {
+      "scene": "sarcasm",
+      "voice": "Hindi (Female)",
+      "text": "अच्छा, तो यही था तुम्हारा शानदार प्लान?",
+      "take": 0,
+      "seconds": 3.072,
+      "first_chunk_ms": 606.9352999984403,
+      "full_ms": 2188.8464000003296,
+      "rtf": 0.712515104166774,
+      "vram_mib": 4310,
+      "file": "svara-sarcasm.wav"
+    },
+    {
+      "scene": "sarcasm",
+      "voice": "Hindi (Female)",
+      "text": "अच्छा, तो यही था तुम्हारा शानदार प्लान?",
+      "take": 1,
+      "seconds": 3.072,
+      "first_chunk_ms": 625.3205999964848,
+      "full_ms": 2223.6247999971965,
+      "rtf": 0.723836197915754,
+      "vram_mib": 4305
+    },
+    {
+      "scene": "sarcasm",
+      "voice": "Hindi (Female)",
+      "text": "अच्छा, तो यही था तुम्हारा शानदार प्लान?",
+      "take": 2,
+      "seconds": 3.072,
+      "first_chunk_ms": 619.2525000005844,
+      "full_ms": 2190.751599999203,
+      "rtf": 0.7131352864580739,
+      "vram_mib": 4304
+    },
+    {
+      "scene": "mission",
+      "voice": "Hindi (Male)",
+      "text": "मीरा, सात बजे पुल के पास मिलना। दूसरा रास्ता बंद है।",
+      "take": 0,
+      "seconds": 2.048,
+      "first_chunk_ms": 642.5614999971003,
+      "full_ms": 1636.5556999953697,
+      "rtf": 0.7990994628883641,
+      "vram_mib": 4304,
+      "file": "svara-mission.wav"
+    },
+    {
+      "scene": "mission",
+      "voice": "Hindi (Male)",
+      "text": "मीरा, सात बजे पुल के पास मिलना। दूसरा रास्ता बंद है।",
+      "take": 1,
+      "seconds": 2.048,
+      "first_chunk_ms": 601.0292999999365,
+      "full_ms": 1594.7875999991084,
+      "rtf": 0.7787048828120646,
+      "vram_mib": 4304
+    },
+    {
+      "scene": "mission",
+      "voice": "Hindi (Male)",
+      "text": "मीरा, सात बजे पुल के पास मिलना। दूसरा रास्ता बंद है।",
+      "take": 2,
+      "seconds": 2.048,
+      "first_chunk_ms": 614.5122000016272,
+      "full_ms": 1591.913600001135,
+      "rtf": 0.7773015625005542,
+      "vram_mib": 4304
+    },
+    {
+      "scene": "anger",
+      "voice": "Hindi (Male)",
+      "text": "तुझे सच में लगा था कि तू मुझसे भाग सकता है? <anger>",
+      "take": 0,
+      "seconds": 2.6453333333333333,
+      "first_chunk_ms": 606.4526999980444,
+      "full_ms": 1908.5455999957048,
+      "rtf": 0.7214764112886989,
+      "vram_mib": 4304,
+      "file": "svara-anger.wav"
+    },
+    {
+      "scene": "anger",
+      "voice": "Hindi (Male)",
+      "text": "तुझे सच में लगा था कि तू मुझसे भाग सकता है? <anger>",
+      "take": 1,
+      "seconds": 2.6453333333333333,
+      "first_chunk_ms": 597.674199998437,
+      "full_ms": 1884.3880999993416,
+      "rtf": 0.7123442918344286,
+      "vram_mib": 4304
+    },
+    {
+      "scene": "anger",
+      "voice": "Hindi (Male)",
+      "text": "तुझे सच में लगा था कि तू मुझसे भाग सकता है? <anger>",
+      "take": 2,
+      "seconds": 2.6453333333333333,
+      "first_chunk_ms": 631.0486000002129,
+      "full_ms": 1936.7172000056598,
+      "rtf": 0.7321259576634299,
+      "vram_mib": 4304
+    }
+  ],
+  "startup_seconds": 2.555596799997147,
+  "loaded_vram_mib": 4313,
+  "failure": "ValueError('Unexpected speech token 128261')"
+}

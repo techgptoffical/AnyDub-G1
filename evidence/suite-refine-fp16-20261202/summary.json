@@ -1,0 +1,210 @@
+{
+  "detected": 26,
+  "completed": 26,
+  "analyzed": 0,
+  "mode": "gpu",
+  "failures": [],
+  "missing_terminal": [],
+  "duplicate_terminal": [],
+  "cache_hits": 0,
+  "capture_discontinuities": 0,
+  "underruns": 0,
+  "sink": "device",
+  "elapsed_seconds": 340.52014020000024,
+  "drained": true,
+  "model_load_ms": 240367.82980000135,
+  "onset_ms": {
+    "p50": 2431.268433333571,
+    "p95": 3095.0343583340327,
+    "p99": 3385.5704833340496
+  },
+  "post_end_ms": {
+    "p50": 835.5833333334886,
+    "p95": 1104.0729583328357,
+    "p99": 1894.5155083324607
+  },
+  "completion_delay_ms": {
+    "p50": 2705.323600000156,
+    "p95": 3568.1641250007488,
+    "p99": 3828.6712000003718
+  },
+  "tts_rtf": {
+    "p50": 0.26328514086122734,
+    "p95": 0.3432683096587935,
+    "p99": 0.5658582118061327
+  },
+  "backlog_peak": 1,
+  "peak_rss_mib": 242.0078125,
+  "process_cpu_percent": {
+    "p50": 8.6,
+    "p95": 18.56,
+    "p99": 20.64399999999999
+  },
+  "capture_ingest_lag_ms": {
+    "p50": 1.3139000006776764,
+    "p95": 51.967120000772155,
+    "p99": 81.96843999954581
+  },
+  "session_errors": [],
+  "device_underflows": 0,
+  "paced_replay": true,
+  "replay_channel": "mix",
+  "speculation": {
+    "started": 26,
+    "reused": 26
+  },
+  "synthesis_stop_reasons": {
+    "aeos_argmax": 26
+  },
+  "first_tts_chunk_by_clause_ms": {},
+  "stage_ms": {
+    "speech_end_to_asr_final": {
+      "p50": 485.42710000037914,
+      "p95": 725.8099999994556,
+      "p99": 837.3478499988778
+    },
+    "asr_final_to_identity": {
+      "p50": 148.49974999924598,
+      "p95": 216.64340000006632,
+      "p99": 222.48975000002247
+    },
+    "identity_to_translation": {
+      "p50": 116.80630000046222,
+      "p95": 323.3516750005947,
+      "p99": 364.9091249999401
+    },
+    "translation_to_first_tts_chunk": {
+      "p50": 31.761350000124366,
+      "p95": 41.001225000400154,
+      "p99": 530.0021500002003
+    },
+    "first_tts_chunk_to_voiced_dac": {
+      "p50": 15.549933333204535,
+      "p95": 126.899758332911,
+      "p99": 304.84378333221684
+    }
+  },
+  "vram_mib": {
+    "initial_global": 1893,
+    "peak_global": 11706,
+    "peak_delta_from_first_sample": 9813,
+    "samples": 103,
+    "ready_global_p50": 11583.5,
+    "ready_global_peak": 11706
+  },
+  "reference_annotation_kind": "manual_or_fixture",
+  "wer": 0.059782608695652176,
+  "reference_lines": 24,
+  "reference_coverage": 0.8333333333333334,
+  "distinct_matched_spans": 19,
+  "speaker_assignments": {
+    "Microsoft David Desktop": {
+      "1": 11,
+      "2": 1
+    },
+    "Microsoft Zira Desktop": {
+      "2": 8
+    }
+  },
+  "speaker_pairs": {
+    "independently_matched_lines": 18,
+    "assigned_lines": 18,
+    "uncertain_lines": 0,
+    "excluded_shared_span_lines": 2,
+    "same_speaker_pairs": 76,
+    "same_speaker_pairs_split": 0,
+    "predicted_same_speaker_pairs": 76,
+    "different_speaker_pairs_merged": 0
+  },
+  "reference_timing": {
+    "reference_lines_with_85pct_recognized_time": 20,
+    "reference_lines_with_85pct_completed_time": 20,
+    "recognized_timing_coverage": 0.8333333333333334,
+    "completed_timing_coverage": 0.8333333333333334,
+    "spans_covering_at_least_half_of_multiple_references": 1,
+    "labeled_cross_speaker_overlap_pairs": 2,
+    "detections_outside_labeled_dialogue": 0
+  },
+  "scenarios": {
+    "clean": {
+      "reference_lines": 6,
+      "detected": 7,
+      "completed": 7,
+      "wer": 0.0,
+      "post_end_ms": {
+        "p50": 986.7612333327997,
+        "p95": 1841.9419633324644,
+        "p99": 2094.2949793324437
+      },
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 5,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.8333333333333334,
+        "spans_covering_at_least_half_of_multiple_references": 0,
+        "labeled_cross_speaker_overlap_pairs": 0,
+        "detections_outside_labeled_dialogue": 0
+      }
+    },
+    "effects": {
+      "reference_lines": 6,
+      "detected": 7,
+      "completed": 7,
+      "wer": 0.0,
+      "post_end_ms": {
+        "p50": 779.0459333318722,
+        "p95": 1013.1594133326869,
+        "p99": 1073.9767093324187
+      },
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 5,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.8333333333333334,
+        "spans_covering_at_least_half_of_multiple_references": 0,
+        "labeled_cross_speaker_overlap_pairs": 0,
+        "detections_outside_labeled_dialogue": 0
+      }
+    },
+    "rapid": {
+      "reference_lines": 6,
+      "detected": 7,
+      "completed": 7,
+      "wer": 0.0,
+      "post_end_ms": {
+        "p50": 747.771633332377,
+        "p95": 845.1368933338017,
+        "p99": 864.0390053338706
+      },
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 5,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.8333333333333334,
+        "spans_covering_at_least_half_of_multiple_references": 0,
+        "labeled_cross_speaker_overlap_pairs": 0,
+        "detections_outside_labeled_dialogue": 0
+      }
+    },
+    "overlap": {
+      "reference_lines": 6,
+      "detected": 5,
+      "completed": 5,
+      "wer": 0.2391304347826087,
+      "post_end_ms": {
+        "p50": 845.3346333335503,
+        "p95": 970.6871933325601,
+        "p99": 982.7981853323581
+      },
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 5,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.8333333333333334,
+        "spans_covering_at_least_half_of_multiple_references": 1,
+        "labeled_cross_speaker_overlap_pairs": 2,
+        "detections_outside_labeled_dialogue": 0
+      }
+    }
+  }
+}

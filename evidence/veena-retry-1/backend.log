@@ -1,0 +1,23 @@
+0.00.049.921 I srv  llama_server: initializing ...
+0.00.050.178 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.056.289 I srv    load_model: loading model 'G:\AnyDub G1\GameDubAI2\assets\veena\model.gguf'
+0.21.378.337 I cmn          init: llama threadpool init, n_threads = 2
+0.21.562.929 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+0.21.567.466 I srv  server_run_i: model loaded
+0.21.567.477 I srv  server_on_li: listening on http://127.0.0.1:55279
+0.23.321.632 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.23.321.669 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.25.929.109 W srv          stop: cancel task, id_task = 0
+0.25.936.213 I slot      release: id  0 | task 0 | stop processing: n_tokens = 214, truncated = 0
+0.26.330.165 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 214, t_last = 25888850
+0.26.344.183 I slot launch_slot_: id  0 | task 195 | processing task, is_child = 0
+0.28.413.690 W srv          stop: cancel task, id_task = 195
+0.28.420.991 I slot      release: id  0 | task 195 | stop processing: n_tokens = 285, truncated = 0
+0.28.718.259 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 285, t_last = 28373631
+0.28.737.463 I slot launch_slot_: id  0 | task 458 | processing task, is_child = 0
+0.30.256.967 W srv          stop: cancel task, id_task = 458
+0.30.264.912 I slot      release: id  0 | task 458 | stop processing: n_tokens = 218, truncated = 0
+0.30.631.836 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 218, t_last = 30217550
+0.30.646.115 I slot launch_slot_: id  0 | task 653 | processing task, is_child = 0
+0.33.021.827 W srv          stop: cancel task, id_task = 653
+0.33.029.777 I slot      release: id  0 | task 653 | stop processing: n_tokens = 329, truncated = 0

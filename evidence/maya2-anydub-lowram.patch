@@ -1,0 +1,62 @@
+diff --git a/tts/model/load_s3.py b/tts/model/load_s3.py
+index f6f8d82..b495410 100644
+--- a/tts/model/load_s3.py
++++ b/tts/model/load_s3.py
+@@ -120,6 +120,28 @@ def _safetensors_files(path):
+     return None
+ 
+ 
++def _stream_safetensors(path, device):
++    """AnyDub patch: read a safetensors shard tensor-by-tensor with ordinary file reads.
++    safetensors' copy-on-write mmap charges the whole shard to the Windows commit limit at open."""
++    import struct
++    dtypes = {"BF16": torch.bfloat16, "F16": torch.float16, "F32": torch.float32, "I64": torch.int64,
++              "I32": torch.int32, "I8": torch.int8, "U8": torch.uint8, "BOOL": torch.bool}
++    out = {}
++    with open(path, "rb") as fh:
++        n = struct.unpack("<Q", fh.read(8))[0]
++        header = json.loads(fh.read(n))
++        base = 8 + n
++        header.pop("__metadata__", None)
++        for name, meta in sorted(header.items(), key=lambda kv: kv[1]["data_offsets"][0]):
++            lo, hi = meta["data_offsets"]
++            fh.seek(base + lo)
++            buf = bytearray(fh.read(hi - lo))
++            t = torch.frombuffer(buf, dtype=dtypes[meta["dtype"]]) if hi > lo else torch.empty(0, dtype=dtypes[meta["dtype"]])
++            out[name] = t.reshape(meta["shape"]).to(device)
++            del buf, t
++    return out
++
++
+ def _load_safetensors(st):
+     """Flat `model.<name>` state dict from a safetensors release export (CPU; dtypes as stored).
+     Aliased (tied) names point at the SAME tensor object as their stored name, as torch.load
+@@ -128,7 +150,8 @@ def _load_safetensors(st):
+     _, files, aliases = st
+     sd = {}
+     for f in files:
+-        part = load_file(f, device="cpu")
++        # AnyDub patch: MAYA3_LOW_RAM=1 streams tensors straight to the GPU (16 GB desktops cannot commit 2x model size).
++        part = _stream_safetensors(f, "cuda") if os.getenv("MAYA3_LOW_RAM") else load_file(f, device="cpu")
+         dup = set(part) & set(sd)
+         if dup:
+             raise RuntimeError(f"tensor(s) stored in more than one shard: {sorted(dup)[:4]}")
+@@ -399,7 +422,17 @@ def load_model_for_eval(ckpt_dir, device=None, dtype=None, *, cfg=None,
+     # eval number. It is in the provenance so a scored checkpoint records the
+     # memory recipe it was trained under.
+     depth_ckpt_from = model_cfg.get("depth_ckpt_from")
+-    model = build_eval_model(model_cfg, anchor_cfg, amortize_frac, depth_grouped)
++    if os.getenv("MAYA3_LOW_RAM") and device is not None:
++        # AnyDub patch: construct on the GPU in the serving dtype instead of fp32 on the CPU.
++        prev = torch.get_default_dtype()
++        torch.set_default_dtype(dtype or prev)
++        try:
++            with torch.device(device):
++                model = build_eval_model(model_cfg, anchor_cfg, amortize_frac, depth_grouped)
++        finally:
++            torch.set_default_dtype(prev)
++    else:
++        model = build_eval_model(model_cfg, anchor_cfg, amortize_frac, depth_grouped)
+     _strict_diff(model, shapes, src)
+ 
+     if kind == "dcp":

@@ -1,0 +1,58 @@
+{
+  "detected": 7,
+  "completed": 7,
+  "failures": [],
+  "missing_terminal": [],
+  "duplicate_terminal": [],
+  "cache_hits": 0,
+  "capture_discontinuities": 0,
+  "underruns": 0,
+  "sink": "device",
+  "elapsed_seconds": 309.6896981000001,
+  "drained": true,
+  "model_load_ms": 283902.71429999993,
+  "onset_ms": {
+    "p50": 2728.393633333326,
+    "p95": 3279.4624533333263,
+    "p99": 3302.001717333369
+  },
+  "post_end_ms": {
+    "p50": 1188.3936333331349,
+    "p95": 1438.4415333333322,
+    "p99": 1445.483373333343
+  },
+  "completion_delay_ms": {
+    "p50": 3207.4715999999626,
+    "p95": 3810.6494800000746,
+    "p99": 3871.1494960001164
+  },
+  "tts_rtf": {
+    "p50": 0.3389048611111889,
+    "p95": 0.5034545631091782,
+    "p99": 0.5480886163255358
+  },
+  "backlog_peak": 1,
+  "peak_rss_mib": 217.78125,
+  "process_cpu_percent": {
+    "p50": 10.1,
+    "p95": 16.069999999999997,
+    "p99": 18.094000000000005
+  },
+  "capture_ingest_lag_ms": {
+    "p50": 1.123600000066744,
+    "p95": 71.51040999998932,
+    "p99": 118.01920199994817
+  },
+  "wer": 0.021739130434782608,
+  "reference_lines": 6,
+  "reference_coverage": 0.8333333333333334,
+  "distinct_matched_spans": 5,
+  "speaker_assignments": {
+    "Microsoft David Desktop": {
+      "1": 3
+    },
+    "Microsoft Zira Desktop": {
+      "2": 2
+    }
+  }
+}

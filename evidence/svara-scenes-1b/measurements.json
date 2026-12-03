@@ -1,0 +1,21 @@
+{
+  "model": "svara-tts-v1-q4km-d3c7840",
+  "baseline_vram_mib": 1823,
+  "samples": [
+    {
+      "scene": "urgent-warning",
+      "voice": "Hindi (Male)",
+      "text": "नीचे झुको! वो हमें देख लेंगे। <fear>",
+      "take": 0,
+      "seconds": 3.6693333333333333,
+      "first_chunk_ms": 996.9201000021712,
+      "full_ms": 3751.4833999994153,
+      "rtf": 1.0223882812498406,
+      "vram_mib": 4250,
+      "file": "svara-urgent-warning.wav"
+    }
+  ],
+  "startup_seconds": 3.7195064000006823,
+  "loaded_vram_mib": 4240,
+  "failure": "ValueError('Voice did not finish cleanly (144 codec tokens)')"
+}

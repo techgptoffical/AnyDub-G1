@@ -1,0 +1,228 @@
+diff --git a/serve/fast_backbone.py b/serve/fast_backbone.py
+index 93600d7..3f85ad4 100644
+--- a/serve/fast_backbone.py
++++ b/serve/fast_backbone.py
+@@ -139,6 +139,29 @@ class StaticBackbone:
+                     g=torch.cat([m.gate_proj.weight,m.up_proj.weight]).contiguous();ng=m.gate_proj.weight.shape[0]
+                     m.gate_proj.weight.data=g[:ng];m.up_proj.weight.data=g[ng:]
+                     self.wgu.append(g)
++            # AnyDub patch: MAYA3_INT8=1 stores the backbone projections as int8 rows + per-row scales (Triton GEMV,
++            # int8_linear.py). Halves 2.62 GiB of bf16 projection weights; the HF modules become int8 views of the
++            # same fused tensors, so prefill and the graph path share one copy.
++            self.q8_qkv=None;self.q8_gu=None
++            if os.environ.get('MAYA3_INT8')=='1':
++                from int8_linear import Int8Linear,quantize
++                self.q8_qkv=[];self.q8_gu=[]
++                for i,layer in enumerate(self.layers):
++                    a=layer.self_attn;m=layer.mlp
++                    if self.fuse_proj:
++                        qw,qs=quantize(self.wqkv[i]);nq,nk=a.q_proj.weight.shape[0],a.k_proj.weight.shape[0]
++                        self.q8_qkv.append((qw,qs))
++                        a.q_proj=Int8Linear(qw[:nq],qs[:nq]);a.k_proj=Int8Linear(qw[nq:nq+nk],qs[nq:nq+nk])
++                        a.v_proj=Int8Linear(qw[nq+nk:],qs[nq+nk:])
++                        gw,gs=quantize(self.wgu[i]);ng=m.gate_proj.weight.shape[0]
++                        self.q8_gu.append((gw,gs))
++                        m.gate_proj=Int8Linear(gw[:ng],gs[:ng]);m.up_proj=Int8Linear(gw[ng:],gs[ng:])
++                        self.wqkv[i]=None;self.wgu[i]=None
++                    else:
++                        for name in ('q_proj','k_proj','v_proj'):setattr(a,name,Int8Linear.from_linear(getattr(a,name)))
++                        for name in ('gate_proj','up_proj'):setattr(m,name,Int8Linear.from_linear(getattr(m,name)))
++                    a.o_proj=Int8Linear.from_linear(a.o_proj);m.down_proj=Int8Linear.from_linear(m.down_proj)
++                torch.cuda.empty_cache()
+             # Row buckets may exceed max_slots: inline prefill adds several rows for one slot.
+             self.batch_buckets=tuple(sorted(set(batch_buckets)))
+             if self.batch_buckets[-1]<max_slots:self.batch_buckets+=(max_slots,)
+@@ -169,6 +192,18 @@ class StaticBackbone:
+         self.lengths[slot]=0;self.lengths_cpu[slot]=0
+ 
+     # ---------------------------------------------------------------- math
++    def _qkv(self,y,i):
++        if self.q8_qkv is not None:
++            from int8_linear import int8_linear
++            return int8_linear(y,*self.q8_qkv[i])
++        return F.linear(y,self.wqkv[i])
++
++    def _gu(self,y,i):
++        if self.q8_gu is not None:
++            from int8_linear import int8_linear
++            return int8_linear(y,*self.q8_gu[i])
++        return F.linear(y,self.wgu[i])
++
+     def _rms(self,module,x):
+         if self.fused_norm:return F.rms_norm(x,(x.shape[-1],),module.weight,self.eps)
+         return module(x)
+@@ -190,7 +225,7 @@ class StaticBackbone:
+                 y=self._rms(layer.input_layernorm,h)
+             kc=self.k[i];vc=self.v[i]
+             if self.fuse_rope:
+-                qkv=F.linear(y,self.wqkv[i]).contiguous()
++                qkv=self._qkv(y,i).contiguous()
+                 q=torch.empty(B,H,D,dtype=qkv.dtype,device=qkv.device)
+                 _qk_norm_rope_cache[(B,H+KV)](qkv,q,kc,vc,slots,pos,self.cos,self.sin,attn.q_norm.weight,attn.k_norm.weight,
+                     self.eps,qkv.stride(0),q.stride(0),q.stride(1),kc.stride(0),kc.stride(1),kc.stride(2),self.cos.stride(0),
+@@ -198,11 +233,11 @@ class StaticBackbone:
+                 o=torch.empty_like(q)
+                 self._launch(q,kc,vc,o,slots,pos,ctx)
+                 h,y2=self._add_norm(h,attn.o_proj(o.view(B,H*D)),layer.post_attention_layernorm.weight)
+-                gu=F.linear(y2,self.wgu[i]);g_,u_=gu.chunk(2,-1)
++                gu=self._gu(y2,i);g_,u_=gu.chunk(2,-1)
+                 pend=layer.mlp.down_proj(F.silu(g_)*u_)
+                 continue
+             if self.fuse_proj:
+-                qkv=F.linear(y,self.wqkv[i]);q_,k_,v_=qkv.split([H*D,KV*D,KV*D],-1)
++                qkv=self._qkv(y,i);q_,k_,v_=qkv.split([H*D,KV*D,KV*D],-1)
+                 q=self._rms(attn.q_norm,q_.view(B,H,D));k=self._rms(attn.k_norm,k_.view(B,KV,D));v=v_.view(B,KV,D)
+             else:
+                 q=self._rms(attn.q_norm,attn.q_proj(y).view(B,H,D))
+@@ -222,7 +257,7 @@ class StaticBackbone:
+                 o=o.view(B,H*D)
+             h=h+attn.o_proj(o)
+             if self.fuse_proj:
+-                gu=F.linear(self._rms(layer.post_attention_layernorm,h),self.wgu[i]);g_,u_=gu.chunk(2,-1)
++                gu=self._gu(self._rms(layer.post_attention_layernorm,h),i);g_,u_=gu.chunk(2,-1)
+                 h=h+layer.mlp.down_proj(F.silu(g_)*u_)
+             else:
+                 h=h+layer.mlp(self._rms(layer.post_attention_layernorm,h))
+diff --git a/tts/model/load_s3.py b/tts/model/load_s3.py
+index f6f8d82..24a45f9 100644
+--- a/tts/model/load_s3.py
++++ b/tts/model/load_s3.py
+@@ -120,6 +120,86 @@ def _safetensors_files(path):
+     return None
+ 
+ 
++def _stream_safetensors(path, device):
++    """AnyDub patch: read a safetensors shard tensor-by-tensor with ordinary file reads.
++    safetensors' copy-on-write mmap charges the whole shard to the Windows commit limit at open."""
++    import struct
++    dtypes = {"BF16": torch.bfloat16, "F16": torch.float16, "F32": torch.float32, "I64": torch.int64,
++              "I32": torch.int32, "I8": torch.int8, "U8": torch.uint8, "BOOL": torch.bool}
++    out = {}
++    with open(path, "rb") as fh:
++        n = struct.unpack("<Q", fh.read(8))[0]
++        header = json.loads(fh.read(n))
++        base = 8 + n
++        header.pop("__metadata__", None)
++        for name, meta in sorted(header.items(), key=lambda kv: kv[1]["data_offsets"][0]):
++            lo, hi = meta["data_offsets"]
++            fh.seek(base + lo)
++            buf = bytearray(fh.read(hi - lo))
++            t = torch.frombuffer(buf, dtype=dtypes[meta["dtype"]]) if hi > lo else torch.empty(0, dtype=dtypes[meta["dtype"]])
++            out[name] = t.reshape(meta["shape"]).to(device)
++            del buf, t
++    return out
++
++
++def _safetensors_header(path):
++    import struct
++    with open(path, "rb") as fh:
++        n = struct.unpack("<Q", fh.read(8))[0]
++        header = json.loads(fh.read(n))
++    header.pop("__metadata__", None)
++    return 8 + n, header
++
++
++def _safetensors_shapes(st):
++    """AnyDub patch: {name: torch.Size} from shard headers only (aliases resolved), for the strict shape check."""
++    _, files, aliases = st
++    shapes = {}
++    for f in files:
++        _, header = _safetensors_header(f)
++        for name, meta in header.items():
++            shapes[name] = torch.Size(meta["shape"])
++    for alias, target in aliases.items():
++        shapes[alias] = shapes[target]
++    return shapes
++
++
++def _lazy_load_into(model, st):
++    """AnyDub patch (MAYA3_LOW_RAM): stream each stored tensor straight into its final parameter.
++
++    The earlier low-RAM path staged a full GPU state dict (~5.8 GB) beside the model and freed it, leaving
++    ~1.2-1.9 GiB of fragmented, unreleasable reserve in PyTorch's allocator (evidence/maya-int8 breakdown).
++    Here one tensor at a time is read from disk into CPU memory and copied in place: no GPU temporaries, and
++    Windows commit only ever holds one tensor."""
++    dtypes = {"BF16": torch.bfloat16, "F16": torch.float16, "F32": torch.float32, "I64": torch.int64,
++              "I32": torch.int32, "I8": torch.int8, "U8": torch.uint8, "BOOL": torch.bool}
++    _, files, aliases = st
++    state = model.state_dict(keep_vars=True)
++    loaded = set()
++    with torch.no_grad():
++        for f in files:
++            base, header = _safetensors_header(f)
++            with open(f, "rb") as fh:
++                for name, meta in sorted(header.items(), key=lambda kv: kv[1]["data_offsets"][0]):
++                    if name not in state:
++                        raise RuntimeError(f"stored tensor {name} has no model parameter")
++                    lo, hi = meta["data_offsets"]
++                    fh.seek(base + lo)
++                    buf = bytearray(fh.read(hi - lo))
++                    t = torch.frombuffer(buf, dtype=dtypes[meta["dtype"]]) if hi > lo else torch.empty(0, dtype=dtypes[meta["dtype"]])
++                    target = state[name]
++                    target.data.copy_(t.reshape(meta["shape"]))
++                    loaded.add(name)
++                    del buf, t
++        for alias, target in aliases.items():
++            if state[alias] is not state[target] and state[alias].data_ptr() != state[target].data_ptr():
++                state[alias].data.copy_(state[target].data)
++            loaded.add(alias)
++    missing = [k for k in state if k not in loaded]
++    if missing:
++        raise RuntimeError(f"tensors missing from the release export: {missing[:6]}")
++
++
+ def _load_safetensors(st):
+     """Flat `model.<name>` state dict from a safetensors release export (CPU; dtypes as stored).
+     Aliased (tied) names point at the SAME tensor object as their stored name, as torch.load
+@@ -128,7 +208,8 @@ def _load_safetensors(st):
+     _, files, aliases = st
+     sd = {}
+     for f in files:
+-        part = load_file(f, device="cpu")
++        # AnyDub patch: MAYA3_LOW_RAM=1 streams tensors straight to the GPU (16 GB desktops cannot commit 2x model size).
++        part = _stream_safetensors(f, "cuda") if os.getenv("MAYA3_LOW_RAM") else load_file(f, device="cpu")
+         dup = set(part) & set(sd)
+         if dup:
+             raise RuntimeError(f"tensor(s) stored in more than one shard: {sorted(dup)[:4]}")
+@@ -175,6 +256,8 @@ def _inspect(path):
+     flat = _flat_path(path)
+     if flat is None:
+         st = _safetensors_files(path)
++        if st is not None and os.getenv("MAYA3_LOW_RAM"):
++            return "safetensors_lazy", _safetensors_shapes(st), st
+         if st is not None:
+             sd = _load_safetensors(st)
+             return "safetensors", {k[len(MODEL_PREFIX):]: v.shape for k, v in sd.items()}, sd
+@@ -399,7 +482,17 @@ def load_model_for_eval(ckpt_dir, device=None, dtype=None, *, cfg=None,
+     # eval number. It is in the provenance so a scored checkpoint records the
+     # memory recipe it was trained under.
+     depth_ckpt_from = model_cfg.get("depth_ckpt_from")
+-    model = build_eval_model(model_cfg, anchor_cfg, amortize_frac, depth_grouped)
++    if os.getenv("MAYA3_LOW_RAM") and device is not None:
++        # AnyDub patch: construct on the GPU in the serving dtype instead of fp32 on the CPU.
++        prev = torch.get_default_dtype()
++        torch.set_default_dtype(dtype or prev)
++        try:
++            with torch.device(device):
++                model = build_eval_model(model_cfg, anchor_cfg, amortize_frac, depth_grouped)
++        finally:
++            torch.set_default_dtype(prev)
++    else:
++        model = build_eval_model(model_cfg, anchor_cfg, amortize_frac, depth_grouped)
+     _strict_diff(model, shapes, src)
+ 
+     if kind == "dcp":
+@@ -410,8 +503,11 @@ def load_model_for_eval(ckpt_dir, device=None, dtype=None, *, cfg=None,
+         sd = {MODEL_PREFIX + k: v for k, v in model.state_dict().items()}
+         dcp.load(sd, storage_reader=FileSystemReader(src))
+         payload = sd
+-    flat = {k[len(MODEL_PREFIX):]: v for k, v in payload.items()}
+-    model.load_state_dict(flat, strict=True)       # belt and braces after _strict_diff
++    if kind == "safetensors_lazy":
++        _lazy_load_into(model, payload)
++    else:
++        flat = {k[len(MODEL_PREFIX):]: v for k, v in payload.items()}
++        model.load_state_dict(flat, strict=True)       # belt and braces after _strict_diff
+ 
+     model.eval()
+     if device is not None or dtype is not None:

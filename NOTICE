@@ -1,0 +1,10 @@
+AnyDub G-1 (LiveDub Engine)
+Copyright 2026 TECH GPT
+
+This product includes software developed by TECH GPT, licensed under the Apache License, Version 2.0.
+
+patches/maya2-native-anydub.patch modifies the Maya 2 Native inference engine
+(https://github.com/MayaResearch/maya2-native), Copyright Maya Research, licensed under the Apache License,
+Version 2.0. The patch adds a low-RAM GPU loader and int8 weight-only backbone projections.
+
+Third-party models and libraries are listed with their licences in THIRD_PARTY_NOTICES.md.

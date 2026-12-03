@@ -1,0 +1,98 @@
+[
+  {
+    "previous": "",
+    "english": "Wait for me by the bridge.",
+    "argos": "मेरे लिए पुल द्वारा प्रतीक्षा करें।",
+    "argos_ms": 160.62570000212872,
+    "hy_mt": "मुझे पुल के पास इंतज़ार करो।",
+    "hy_mt_ms": 2777.921199998673
+  },
+  {
+    "previous": "Where are the others?",
+    "english": "There are three people in the car.",
+    "argos": "कार में तीन लोग हैं।",
+    "argos_ms": 58.405100000527455,
+    "hy_mt": "कार में तीन लोग हैं।",
+    "hy_mt_ms": 103.77130000051693
+  },
+  {
+    "previous": "Where did you leave them?",
+    "english": "I left the keys on the table.",
+    "argos": "मैं मेज पर कुंजी छोड़ दिया।",
+    "argos_ms": 69.4035000014992,
+    "hy_mt": "मैंने कीबोर्ड को टेबल पर ही छोड़ दिया।",
+    "hy_mt_ms": 180.86160000166274
+  },
+  {
+    "previous": "The guards are close.",
+    "english": "Keep your voice down. They can hear us.",
+    "argos": "अपनी आवाज़ को नीचे रखें। वे हमें सुन सकते हैं।",
+    "argos_ms": 91.81030000036117,
+    "hy_mt": "“अपनी आवाज़ कम करो। वे हमारी बात सुन सकते हैं।”",
+    "hy_mt_ms": 193.48510000054375
+  },
+  {
+    "previous": "The light will flash.",
+    "english": "Open the door when I give you the signal.",
+    "argos": "जब मैं आपको सिग्नल देता हूं तो दरवाजा खोलें।",
+    "argos_ms": 91.66740000000573,
+    "hy_mt": "जब मैं आपको संकेत दूं, तब दरवाजा खोलें।",
+    "hy_mt_ms": 192.427800000587
+  },
+  {
+    "previous": "",
+    "english": "We have to leave before the sun comes up.",
+    "argos": "सूर्य आने से पहले हमें छोड़ना पड़ता है।",
+    "argos_ms": 73.77609999821289,
+    "hy_mt": "हमें सूर्य उठने से पहले ही यहाँ से निकलना होगा।",
+    "hy_mt_ms": 201.9873000026564
+  },
+  {
+    "previous": "Did she tell you which exit?",
+    "english": "Take exit seventeen, not seventy.",
+    "argos": "सत्रह से बाहर निकलें, सत्तर नहीं।",
+    "argos_ms": 100.0157999988005,
+    "hy_mt_failure": "Unexpected contextual translation format",
+    "hy_mt_ms": 776.3983000004373
+  },
+  {
+    "previous": "Meera has the key.",
+    "english": "Don't open the door until Ravi calls twice.",
+    "argos": "जब तक रवि ने दो बार कॉल नहीं किया तब तक दरवाजा न खोले।",
+    "argos_ms": 131.25740000032238,
+    "hy_mt": "“रवि दो बार फोन करने तक दरवाजा न खोलें।”",
+    "hy_mt_ms": 162.21520000181044
+  },
+  {
+    "previous": "",
+    "english": "I didn't say she stole the money.",
+    "argos": "मैं नहीं कहता कि वह पैसे को चुरा लेती थी।",
+    "argos_ms": 101.3448999983666,
+    "hy_mt": "मैंने नहीं कहा कि उसने पैसे चुराए।",
+    "hy_mt_ms": 164.7634000000835
+  },
+  {
+    "previous": "You promised it was safe.",
+    "english": "Oh, fantastic. Another locked door.",
+    "argos": "ओह, शानदार। एक अन्य लॉक दरवाजा।",
+    "argos_ms": 78.64150000023074,
+    "hy_mt": "ओह, शानदार। फिर से एक बंद दरवाजा।",
+    "hy_mt_ms": 144.3031000017072
+  },
+  {
+    "previous": "",
+    "english": "I am not leaving you behind.",
+    "argos": "मैं तुम्हें पीछे नहीं छोड़ रहा हूँ।",
+    "argos_ms": 66.34419999681995,
+    "hy_mt": "मैं आपको पीछे नहीं छोड़ूँगा।",
+    "hy_mt_ms": 646.6663999999582
+  },
+  {
+    "previous": "Did you see the blue car?",
+    "english": "Leave it there. Take the green one.",
+    "argos": "इसे वहाँ छोड़ दें। हरे रंग को एक ले लो।",
+    "argos_ms": 92.02089999962482,
+    "hy_mt": "“क्या आपने वह नीली कार देखी?”",
+    "hy_mt_ms": 144.79730000311974
+  }
+]

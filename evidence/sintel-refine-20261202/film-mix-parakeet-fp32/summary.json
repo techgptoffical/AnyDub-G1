@@ -1,0 +1,80 @@
+{
+  "detected": 32,
+  "completed": 0,
+  "analyzed": 29,
+  "mode": "analysis",
+  "failures": [
+    [
+      "line-000016",
+      "speech_detected_empty_asr"
+    ],
+    [
+      "line-000027",
+      "speech_detected_empty_asr"
+    ],
+    [
+      "line-000030",
+      "speech_detected_empty_asr"
+    ]
+  ],
+  "missing_terminal": [],
+  "duplicate_terminal": [],
+  "cache_hits": 0,
+  "capture_discontinuities": 0,
+  "underruns": 0,
+  "sink": "clock",
+  "elapsed_seconds": 17.39280289999988,
+  "drained": true,
+  "model_load_ms": 9006.889000000228,
+  "onset_ms": null,
+  "post_end_ms": null,
+  "completion_delay_ms": null,
+  "tts_rtf": null,
+  "backlog_peak": 1,
+  "peak_rss_mib": 257.19140625,
+  "process_cpu_percent": {
+    "p50": 75.8,
+    "p95": 79.88,
+    "p99": 80.45599999999999
+  },
+  "capture_ingest_lag_ms": null,
+  "session_errors": [],
+  "device_underflows": null,
+  "paced_replay": false,
+  "replay_channel": "mix",
+  "analysis_model": "zipformer",
+  "analysis_decode_and_identity_s": 8.384982199999286,
+  "speculation": {
+    "started": 0,
+    "reused": 0
+  },
+  "synthesis_stop_reasons": {},
+  "first_tts_chunk_by_clause_ms": {},
+  "stage_ms": {
+    "speech_end_to_asr_final": null,
+    "asr_final_to_identity": {
+      "p50": 73.56439999966824,
+      "p95": 204.82682000074414,
+      "p99": 262.1534519991837
+    },
+    "identity_to_translation": null,
+    "translation_to_first_tts_chunk": null,
+    "first_tts_chunk_to_voiced_dac": null
+  },
+  "reference_annotation_kind": "subtitles",
+  "wer": 0.23809523809523808,
+  "reference_lines": 17,
+  "reference_coverage": 0.4117647058823529,
+  "distinct_matched_spans": 7,
+  "speaker_assignments": {},
+  "speaker_pairs": null,
+  "reference_timing": {
+    "reference_lines_with_85pct_recognized_time": 0,
+    "reference_lines_with_85pct_completed_time": 0,
+    "recognized_timing_coverage": 0.0,
+    "completed_timing_coverage": 0.0,
+    "spans_covering_at_least_half_of_multiple_references": 0,
+    "labeled_cross_speaker_overlap_pairs": 0,
+    "detections_outside_labeled_dialogue": 11
+  }
+}

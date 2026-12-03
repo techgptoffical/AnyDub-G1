@@ -1,0 +1,8 @@
+{
+  "model": "svara-tts-v1-q4km-d3c7840",
+  "baseline_vram_mib": 1828,
+  "samples": [],
+  "startup_seconds": 36.59784290000243,
+  "loaded_vram_mib": 4245,
+  "failure": "ValueError('Voice did not finish cleanly (1200 codec tokens)')"
+}

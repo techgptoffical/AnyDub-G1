@@ -1,0 +1,38 @@
+﻿[
+    {
+        "file":  "line-1.wav",
+        "speaker":  "Microsoft David Desktop",
+        "text":  "Wait for me by the bridge.",
+        "origin":  "Windows synthetic English test speech"
+    },
+    {
+        "file":  "line-2.wav",
+        "speaker":  "Microsoft Zira Desktop",
+        "text":  "There are three people in the car.",
+        "origin":  "Windows synthetic English test speech"
+    },
+    {
+        "file":  "line-3.wav",
+        "speaker":  "Microsoft David Desktop",
+        "text":  "I left the keys on the table.",
+        "origin":  "Windows synthetic English test speech"
+    },
+    {
+        "file":  "line-4.wav",
+        "speaker":  "Microsoft Zira Desktop",
+        "text":  "Keep your voice down. They can hear us.",
+        "origin":  "Windows synthetic English test speech"
+    },
+    {
+        "file":  "line-5.wav",
+        "speaker":  "Microsoft David Desktop",
+        "text":  "Open the door when I give you the signal.",
+        "origin":  "Windows synthetic English test speech"
+    },
+    {
+        "file":  "line-6.wav",
+        "speaker":  "Microsoft Zira Desktop",
+        "text":  "We have to leave before the sun comes up.",
+        "origin":  "Windows synthetic English test speech"
+    }
+]

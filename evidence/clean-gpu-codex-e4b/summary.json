@@ -1,0 +1,97 @@
+{
+  "detected": 7,
+  "completed": 7,
+  "failures": [],
+  "missing_terminal": [],
+  "duplicate_terminal": [],
+  "cache_hits": 0,
+  "capture_discontinuities": 0,
+  "underruns": 0,
+  "sink": "device",
+  "elapsed_seconds": 376.23004650000075,
+  "drained": true,
+  "model_load_ms": 350337.49440000247,
+  "onset_ms": {
+    "p50": 2653.3791333349654,
+    "p95": 3297.2636033322487,
+    "p99": 3318.906587332167
+  },
+  "post_end_ms": {
+    "p50": 1033.379133339622,
+    "p95": 1723.2636033375452,
+    "p99": 1884.1065873378827
+  },
+  "completion_delay_ms": {
+    "p50": 3251.3726000033785,
+    "p95": 3673.057110004447,
+    "p99": 3679.5071820057638
+  },
+  "tts_rtf": {
+    "p50": 0.32285664062783326,
+    "p95": 0.34475501363629685,
+    "p99": 0.3492187754537306
+  },
+  "backlog_peak": 1,
+  "peak_rss_mib": 222.828125,
+  "process_cpu_percent": {
+    "p50": 10.45,
+    "p95": 19.439999999999998,
+    "p99": 21.728000000000005
+  },
+  "capture_ingest_lag_ms": {
+    "p50": 1.2021499937691256,
+    "p95": 53.43688499713603,
+    "p99": 79.86033699860857
+  },
+  "session_errors": [],
+  "speculation": {
+    "started": 12,
+    "reused": 4
+  },
+  "synthesis_stop_reasons": {},
+  "stage_ms": {
+    "speech_end_to_asr_final": {
+      "p50": 421.53240000334335,
+      "p95": 448.11369000017294,
+      "p99": 450.8988179995504
+    },
+    "asr_final_to_identity": {
+      "p50": 124.83690000226488,
+      "p95": 308.67670999941754,
+      "p99": 351.36582199993416
+    },
+    "identity_to_translation": {
+      "p50": 495.1160999989952,
+      "p95": 923.2829199987461,
+      "p99": 1014.2987439979331
+    },
+    "translation_to_first_tts_chunk": {
+      "p50": 35.45180000219261,
+      "p95": 77.18048000169799,
+      "p99": 88.87145600150686
+    },
+    "first_tts_chunk_to_voiced_dac": {
+      "p50": 13.553933342336677,
+      "p95": 20.413593333796598,
+      "p99": 20.792025334085338
+    }
+  },
+  "vram_mib": {
+    "initial_global": 987,
+    "peak_global": 14408,
+    "peak_delta_from_first_sample": 13421,
+    "samples": 102
+  },
+  "wer": 0.021739130434782608,
+  "reference_lines": 6,
+  "reference_coverage": 0.8333333333333334,
+  "distinct_matched_spans": 5,
+  "speaker_assignments": {
+    "Microsoft David Desktop": {
+      "1": 3
+    },
+    "Microsoft Zira Desktop": {
+      "2": 2
+    }
+  }
+}

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "G:\AnyDub G1\GameDubAI2\voice_load_bench.py", line 191, in <module>
+    main()
+  File "G:\AnyDub G1\GameDubAI2\voice_load_bench.py", line 168, in main
+    result["before_load"] = check_headroom(a.load_vram_gib+.75,a.load_vram_gib+.5)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\AnyDub G1\GameDubAI2\voice_load_bench.py", line 57, in check_headroom
+    raise RuntimeError(f"Insufficient benchmark headroom. Windows commit {commit:.2f}/{commit_needed:.2f} GiB, "
+RuntimeError: Insufficient benchmark headroom. Windows commit 3.40/6.75 GiB, CUDA VRAM 7.12/6.50 GiB available.

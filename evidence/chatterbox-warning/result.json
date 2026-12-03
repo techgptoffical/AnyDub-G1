@@ -1,0 +1,11 @@
+{
+  "provider": "Resemble AI public Chatterbox Multilingual V3 demo",
+  "scene": 1,
+  "endpoint": "https://resembleai-chatterbox-multilingual-tts-v3.hf.space",
+  "provider_preset": true,
+  "account": "anonymous",
+  "requests": 1,
+  "succeeded": false,
+  "failure": "Public demo rejected the job: None",
+  "total_ms": 6139.264100002038
+}

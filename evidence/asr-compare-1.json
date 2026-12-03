@@ -1,0 +1,80 @@
+{
+  "clean/zipformer": {
+    "wer": 0.043478260869565216,
+    "flush_ms_p50": 23.5460499999931,
+    "rtf_p50": 0.06232438022768115,
+    "text": [
+      "WAIT FOR ME BY THE BRIDGE",
+      "THERE ARE THREE PEOPLE IN THE CAR",
+      "I LEFT THE KEYS ON THE TABLE",
+      "KEEP YOUR VOICE DOWN THEY CAN HEAR US",
+      "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL",
+      "WE HAVE TO LEAVE BEFORE THE SUN COMES"
+    ]
+  },
+  "clean/nemotron": {
+    "wer": 0.0,
+    "flush_ms_p50": 341.5641499999822,
+    "rtf_p50": 0.7668067930361644,
+    "text": [
+      "Wait for me by the bridge",
+      "There are three people in the car",
+      "I left the keys on the table",
+      "Keep your voice down. They can hear us",
+      "Open the door when I give you the signal",
+      "We have to leave before the sun comes up"
+    ]
+  },
+  "effects/zipformer": {
+    "wer": 0.021739130434782608,
+    "flush_ms_p50": 28.148000000001616,
+    "rtf_p50": 0.07161290285831784,
+    "text": [
+      "WAIT FOR ME BY THE BRIDGE",
+      "THERE ARE THREE PEOPLE IN THE CAR",
+      "I LEFT THE KEYS ON THE TABLE",
+      "KEEP YOUR VOICE DOWN THEY CAN HEAR US",
+      "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL",
+      "WE HAVE TO LEAVE BEFORE THE SUN COMES UP"
+    ]
+  },
+  "effects/nemotron": {
+    "wer": 0.0,
+    "flush_ms_p50": 325.6982500000021,
+    "rtf_p50": 0.7451848232738776,
+    "text": [
+      "Wait for me by the bridge",
+      "There are three people in the car",
+      "I left the keys on the table",
+      "Keep your voice down. They can hear us",
+      "Open the door when I give you the signal",
+      "We have to leave before the sun comes up"
+    ]
+  },
+  "rapid/zipformer": {
+    "wer": 0.043478260869565216,
+    "flush_ms_p50": 25.245500000011134,
+    "rtf_p50": 0.0652973920175636,
+    "text": [
+      "WAIT FOR ME BY THE BRIDGE",
+      "THERE ARE THREE PEOPLE IN THE CAR",
+      "I LEFT THE KEYS ON THE TABLE",
+      "KEEP YOUR VOICE DOWN THEY CAN HEAR US",
+      "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL",
+      "WE HAVE TO LEAVE BEFORE THE SUN COMES"
+    ]
+  },
+  "rapid/nemotron": {
+    "wer": 0.0,
+    "flush_ms_p50": 395.44335000000785,
+    "rtf_p50": 0.8591487033531364,
+    "text": [
+      "Wait for me by the bridge",
+      "There are three people in the car",
+      "I left the keys on the table",
+      "Keep your voice down. They can hear us",
+      "Open the door when I give you the signal",
+      "We have to leave before the sun comes up"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "provider": "Resemble AI public Chatterbox Hindi demo",
+  "scene": 1,
+  "endpoint": "https://resembleai-chatterbox-multilingual-tts-hi.hf.space",
+  "provider_preset": true,
+  "account": "anonymous",
+  "requests": 1,
+  "succeeded": false,
+  "failure": "Public demo rejected the job: None",
+  "total_ms": 4152.849199999764
+}

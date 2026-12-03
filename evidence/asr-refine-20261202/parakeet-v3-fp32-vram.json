@@ -1,0 +1,9 @@
+{
+ "baseline_mib": 1860,
+ "loaded_delta_mib": 2737,
+ "after_17_lines_delta_mib": 3122,
+ "ms_p50": 106.48290000062843,
+ "ms_max": 133.3329999997659,
+ "first_ms": 1511.4066999994975,
+ "longest_s": 5.0
+}

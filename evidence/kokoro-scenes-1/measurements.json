@@ -1,0 +1,53 @@
+{
+  "model": "kokoro-int8-1939ad2-hi-1",
+  "samples": [
+    {
+      "scene": "urgent-warning",
+      "take": 0,
+      "file": "kokoro-urgent-warning.wav",
+      "voice": "hm_omega"
+    },
+    {
+      "scene": "reassurance",
+      "take": 0,
+      "file": "kokoro-reassurance.wav",
+      "voice": "hm_psi"
+    },
+    {
+      "scene": "sarcasm",
+      "take": 0,
+      "file": "kokoro-sarcasm.wav",
+      "voice": "hf_alpha"
+    },
+    {
+      "scene": "mission",
+      "take": 0,
+      "file": "kokoro-mission.wav",
+      "voice": "hm_omega"
+    },
+    {
+      "scene": "anger",
+      "take": 0,
+      "file": "kokoro-anger.wav",
+      "voice": "hm_psi"
+    },
+    {
+      "scene": "fear",
+      "take": 0,
+      "file": "kokoro-fear.wav",
+      "voice": "hf_beta"
+    },
+    {
+      "scene": "grief",
+      "take": 0,
+      "file": "kokoro-grief.wav",
+      "voice": "hm_omega"
+    },
+    {
+      "scene": "joy",
+      "take": 0,
+      "file": "kokoro-joy.wav",
+      "voice": "hf_alpha"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "urgent-warning-A.wav": "kokoro",
+  "urgent-warning-B.wav": "veena",
+  "reassurance-A.wav": "veena",
+  "reassurance-B.wav": "kokoro",
+  "sarcasm-A.wav": "kokoro",
+  "sarcasm-B.wav": "veena",
+  "mission-A.wav": "kokoro",
+  "mission-B.wav": "veena",
+  "anger-A.wav": "veena",
+  "anger-B.wav": "kokoro",
+  "fear-A.wav": "veena",
+  "fear-B.wav": "kokoro",
+  "grief-A.wav": "veena",
+  "grief-B.wav": "kokoro",
+  "joy-A.wav": "kokoro",
+  "joy-B.wav": "veena"
+}

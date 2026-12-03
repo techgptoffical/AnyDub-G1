@@ -1,0 +1,859 @@
+{
+  "sim_vram_gib": 5.0,
+  "commit_growable_gib": 34.46238327026367,
+  "commit_current_gib": 14.462383270263672,
+  "stages": {
+    "A_maya_only": {
+      "summary": {
+        "gpu_gib": {
+          "maya": {
+            "dedicated": 6.923,
+            "shared": 0.076
+          },
+          "translator": {
+            "dedicated": 0.0,
+            "shared": 0.0
+          },
+          "simulator": {
+            "dedicated": 0.0,
+            "shared": 0.0
+          },
+          "all_processes": {
+            "dedicated": 13.98,
+            "shared": 0.107
+          }
+        },
+        "window": [
+          7706.07342,
+          7716.7969069
+        ],
+        "maya_first_ms_median": {
+          "short": 33.05410000029951,
+          "medium": 31.911099999888393,
+          "long": 35.336800000550284
+        },
+        "maya_rtf_median": 0.29895124999999545
+      },
+      "rows": [
+        {
+          "stage": "A_maya_only",
+          "line": "short",
+          "take": 0,
+          "idle_s": 0.0,
+          "first_ms": 34.68090000023949,
+          "total_ms": 367.05070000061824,
+          "audio_s": 1.12,
+          "rtf": 0.32772383928626625,
+          "clauses": 1,
+          "clause_lengths": [
+            15
+          ]
+        },
+        {
+          "stage": "A_maya_only",
+          "line": "medium",
+          "take": 0,
+          "idle_s": 0.0,
+          "first_ms": 31.911099999888393,
+          "total_ms": 980.2446000003329,
+          "audio_s": 3.2,
+          "rtf": 0.306326437500104,
+          "clauses": 1,
+          "clause_lengths": [
+            52
+          ]
+        },
+        {
+          "stage": "A_maya_only",
+          "line": "long",
+          "take": 0,
+          "idle_s": 0.0,
+          "first_ms": 35.336800000550284,
+          "total_ms": 2181.253000000652,
+          "audio_s": 7.52,
+          "rtf": 0.2900602393617888,
+          "clauses": 1,
+          "clause_lengths": [
+            113
+          ]
+        },
+        {
+          "stage": "A_maya_only",
+          "line": "short",
+          "take": 1,
+          "idle_s": 0.0,
+          "first_ms": 29.51870000015333,
+          "total_ms": 353.42600000058155,
+          "audio_s": 1.12,
+          "rtf": 0.3155589285719478,
+          "clauses": 1,
+          "clause_lengths": [
+            15
+          ]
+        },
+        {
+          "stage": "A_maya_only",
+          "line": "medium",
+          "take": 1,
+          "idle_s": 0.0,
+          "first_ms": 31.447700000171608,
+          "total_ms": 950.015400000666,
+          "audio_s": 3.2,
+          "rtf": 0.2968798125002081,
+          "clauses": 1,
+          "clause_lengths": [
+            52
+          ]
+        },
+        {
+          "stage": "A_maya_only",
+          "line": "long",
+          "take": 1,
+          "idle_s": 0.0,
+          "first_ms": 36.735899999257526,
+          "total_ms": 2200.3000999993674,
+          "audio_s": 7.52,
+          "rtf": 0.2925930984041712,
+          "clauses": 1,
+          "clause_lengths": [
+            113
+          ]
+        },
+        {
+          "stage": "A_maya_only",
+          "line": "short",
+          "take": 2,
+          "idle_s": 0.0,
+          "first_ms": 33.05410000029951,
+          "total_ms": 360.6760000002396,
+          "audio_s": 1.12,
+          "rtf": 0.32203214285735676,
+          "clauses": 1,
+          "clause_lengths": [
+            15
+          ]
+        },
+        {
+          "stage": "A_maya_only",
+          "line": "medium",
+          "take": 2,
+          "idle_s": 0.0,
+          "first_ms": 31.94459999940591,
+          "total_ms": 939.5340999999462,
+          "audio_s": 3.2,
+          "rtf": 0.2936044062499832,
+          "clauses": 1,
+          "clause_lengths": [
+            52
+          ]
+        },
+        {
+          "stage": "A_maya_only",
+          "line": "long",
+          "take": 2,
+          "idle_s": 0.0,
+          "first_ms": 34.39040000012028,
+          "total_ms": 2248.1133999999656,
+          "audio_s": 7.52,
+          "rtf": 0.29895124999999545,
+          "clauses": 1,
+          "clause_lengths": [
+            113
+          ]
+        }
+      ]
+    },
+    "B_maya_gemma": {
+      "summary": {
+        "gpu_gib": {
+          "maya": {
+            "dedicated": 6.923,
+            "shared": 0.076
+          },
+          "translator": {
+            "dedicated": 3.246,
+            "shared": 0.121
+          },
+          "simulator": {
+            "dedicated": 0.0,
+            "shared": 0.0
+          },
+          "all_processes": {
+            "dedicated": 17.226,
+            "shared": 0.227
+          }
+        },
+        "window": [
+          7786.1973518,
+          7798.7373288
+        ],
+        "maya_first_ms_median": {
+          "short": 31.758199999785575,
+          "medium": 31.60310000021127,
+          "long": 34.62330000002112
+        },
+        "maya_rtf_median": 0.299767313829863,
+        "mt_ms_median": 186.2328000006528
+      },
+      "rows": [
+        {
+          "stage": "B_maya_gemma",
+          "line": "short",
+          "take": 0,
+          "idle_s": 0.0,
+          "first_ms": 84.12850000058825,
+          "total_ms": 409.32190000057744,
+          "audio_s": 1.12,
+          "rtf": 0.36546598214337267,
+          "clauses": 1,
+          "clause_lengths": [
+            15
+          ]
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "medium",
+          "take": 0,
+          "idle_s": 0.0,
+          "first_ms": 33.39280000000144,
+          "total_ms": 963.9879000005749,
+          "audio_s": 3.2,
+          "rtf": 0.30124621875017965,
+          "clauses": 1,
+          "clause_lengths": [
+            52
+          ]
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "long",
+          "take": 0,
+          "idle_s": 0.0,
+          "first_ms": 42.00409999975818,
+          "total_ms": 2217.060500000116,
+          "audio_s": 7.52,
+          "rtf": 0.29482187500001544,
+          "clauses": 1,
+          "clause_lengths": [
+            113
+          ]
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "mt",
+          "take": 0,
+          "mt_ms": 184.98960000033549,
+          "hindi": "पुल के पास मेरा इंतज़ार करना।"
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "mt",
+          "take": 0,
+          "mt_ms": 212.42400000028283,
+          "hindi": "आवाज़ धीमी रखो, वो सुन लेंगे हमें।"
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "mt",
+          "take": 0,
+          "mt_ms": 204.23859999937122,
+          "hindi": "तुझे सच में लगा कि तू मुझसे भाग सकता है?"
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "short",
+          "take": 1,
+          "idle_s": 0.0,
+          "first_ms": 31.758199999785575,
+          "total_ms": 352.20829999980197,
+          "audio_s": 1.12,
+          "rtf": 0.31447169642839456,
+          "clauses": 1,
+          "clause_lengths": [
+            15
+          ]
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "medium",
+          "take": 1,
+          "idle_s": 0.0,
+          "first_ms": 31.475200000386394,
+          "total_ms": 943.2648000001791,
+          "audio_s": 3.2,
+          "rtf": 0.29477025000005597,
+          "clauses": 1,
+          "clause_lengths": [
+            52
+          ]
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "long",
+          "take": 1,
+          "idle_s": 0.0,
+          "first_ms": 34.62330000002112,
+          "total_ms": 2254.2502000005697,
+          "audio_s": 7.52,
+          "rtf": 0.299767313829863,
+          "clauses": 1,
+          "clause_lengths": [
+            113
+          ]
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "mt",
+          "take": 1,
+          "mt_ms": 177.31150000054186,
+          "hindi": "पुल के पास मेरा इंतज़ार करना।"
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "mt",
+          "take": 1,
+          "mt_ms": 186.2328000006528,
+          "hindi": "आवाज़ धीमी रखना, वो सुन लेंगे हमें।"
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "mt",
+          "take": 1,
+          "mt_ms": 201.805400000012,
+          "hindi": "तुझे सच में लगा कि तू मुझसे भाग सकता है?"
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "short",
+          "take": 2,
+          "idle_s": 0.0,
+          "first_ms": 30.02490000017133,
+          "total_ms": 353.374199999962,
+          "audio_s": 1.12,
+          "rtf": 0.3155126785713946,
+          "clauses": 1,
+          "clause_lengths": [
+            15
+          ]
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "medium",
+          "take": 2,
+          "idle_s": 0.0,
+          "first_ms": 31.60310000021127,
+          "total_ms": 953.0697000000146,
+          "audio_s": 3.2,
+          "rtf": 0.29783428125000455,
+          "clauses": 1,
+          "clause_lengths": [
+            52
+          ]
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "long",
+          "take": 2,
+          "idle_s": 0.0,
+          "first_ms": 33.773199999814096,
+          "total_ms": 2199.4504999993296,
+          "audio_s": 7.52,
+          "rtf": 0.29248011968076193,
+          "clauses": 1,
+          "clause_lengths": [
+            113
+          ]
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "mt",
+          "take": 2,
+          "mt_ms": 182.4072999997952,
+          "hindi": "पुल के पास मेरा इंतज़ार करना।"
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "mt",
+          "take": 2,
+          "mt_ms": 183.55650000012247,
+          "hindi": "आवाज़ धीमी रखना, वो सुन लेंगे हमें।"
+        },
+        {
+          "stage": "B_maya_gemma",
+          "line": "mt",
+          "take": 2,
+          "mt_ms": 210.38490000046295,
+          "hindi": "तुझे सच में लगा कि तू मुझसे भाग सकता है?"
+        }
+      ]
+    },
+    "C_maya_gemma_game": {
+      "summary": {
+        "gpu_gib": {
+          "maya": {
+            "dedicated": 5.486,
+            "shared": 0.076
+          },
+          "translator": {
+            "dedicated": 3.246,
+            "shared": 0.121
+          },
+          "simulator": {
+            "dedicated": 5.187,
+            "shared": 0.074
+          },
+          "all_processes": {
+            "dedicated": 20.499,
+            "shared": 0.312
+          }
+        },
+        "window": [
+          7818.7872304,
+          7871.2674562
+        ],
+        "maya_first_ms_median": {
+          "short": 1900.4634000002625,
+          "medium": 54.15290000019013,
+          "long": 50.64990000028047
+        },
+        "maya_rtf_median": 0.3411968124999021,
+        "mt_ms_median": 268.0774000000383,
+        "simulator": {
+          "fps_min": 2.60038383615728,
+          "fps_median": 59.996547198995756,
+          "fps_samples": 48,
+          "gpu_ms_median": 0.7933475409848396,
+          "gpu_ms_max": 370.4810875001385
+        }
+      },
+      "rows": [
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "short",
+          "take": 0,
+          "idle_s": 3.0,
+          "first_ms": 3000.3974999999627,
+          "total_ms": 3357.158800000434,
+          "audio_s": 1.12,
+          "rtf": 2.9974632142861015,
+          "clauses": 1,
+          "clause_lengths": [
+            15
+          ]
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "medium",
+          "take": 0,
+          "idle_s": 3.0,
+          "first_ms": 54.15290000019013,
+          "total_ms": 1091.8297999996867,
+          "audio_s": 3.2,
+          "rtf": 0.3411968124999021,
+          "clauses": 1,
+          "clause_lengths": [
+            52
+          ]
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "long",
+          "take": 0,
+          "idle_s": 3.0,
+          "first_ms": 51.84410000038042,
+          "total_ms": 2399.29630000006,
+          "audio_s": 7.52,
+          "rtf": 0.3190553590425612,
+          "clauses": 1,
+          "clause_lengths": [
+            113
+          ]
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "mt",
+          "take": 0,
+          "mt_ms": 1316.943399999218,
+          "hindi": "पुल के पास मेरा इंतज़ार करना।"
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "mt",
+          "take": 0,
+          "mt_ms": 209.31780000046274,
+          "hindi": "आवाज़ धीमी रखना, वो सुन लेंगे हमें।"
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "mt",
+          "take": 0,
+          "mt_ms": 204.43100000011327,
+          "hindi": "तुझे सच में लगा कि तू मुझसे भाग सकता है?"
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "short",
+          "take": 1,
+          "idle_s": 3.0,
+          "first_ms": 1900.4634000002625,
+          "total_ms": 2280.3382000001875,
+          "audio_s": 1.12,
+          "rtf": 2.0360162500001673,
+          "clauses": 1,
+          "clause_lengths": [
+            15
+          ]
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "medium",
+          "take": 1,
+          "idle_s": 3.0,
+          "first_ms": 57.62539999977889,
+          "total_ms": 1157.5152999994316,
+          "audio_s": 3.2,
+          "rtf": 0.36172353124982237,
+          "clauses": 1,
+          "clause_lengths": [
+            52
+          ]
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "long",
+          "take": 1,
+          "idle_s": 3.0,
+          "first_ms": 37.752500000351574,
+          "total_ms": 2367.769899999985,
+          "audio_s": 7.52,
+          "rtf": 0.31486301861701926,
+          "clauses": 1,
+          "clause_lengths": [
+            113
+          ]
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "mt",
+          "take": 1,
+          "mt_ms": 1955.511199999819,
+          "hindi": "पुल के पास मेरा इंतज़ार करना।"
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "mt",
+          "take": 1,
+          "mt_ms": 268.0774000000383,
+          "hindi": "आवाज़ धीमी रखना, वो सुन लेंगे हमें।"
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "mt",
+          "take": 1,
+          "mt_ms": 229.88119999990886,
+          "hindi": "तुझे सच में लगा कि तू मुझसे भाग सकता है?"
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "short",
+          "take": 2,
+          "idle_s": 3.0,
+          "first_ms": 1749.0563000001202,
+          "total_ms": 2182.0264999996652,
+          "audio_s": 1.12,
+          "rtf": 1.9482379464282724,
+          "clauses": 1,
+          "clause_lengths": [
+            15
+          ]
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "medium",
+          "take": 2,
+          "idle_s": 3.0,
+          "first_ms": 41.99320000043372,
+          "total_ms": 1016.3402000007409,
+          "audio_s": 3.2,
+          "rtf": 0.3176063125002315,
+          "clauses": 1,
+          "clause_lengths": [
+            52
+          ]
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "long",
+          "take": 2,
+          "idle_s": 3.0,
+          "first_ms": 50.64990000028047,
+          "total_ms": 2428.0995999997685,
+          "audio_s": 7.52,
+          "rtf": 0.32288558510635224,
+          "clauses": 1,
+          "clause_lengths": [
+            113
+          ]
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "mt",
+          "take": 2,
+          "mt_ms": 2064.729300000181,
+          "hindi": "पुल के पास मेरा इंतज़ार करना।"
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "mt",
+          "take": 2,
+          "mt_ms": 386.236899999858,
+          "hindi": "आवाज़ धीमी रखना, वो सुन लेंगे हमें।"
+        },
+        {
+          "stage": "C_maya_gemma_game",
+          "line": "mt",
+          "take": 2,
+          "mt_ms": 220.82630000022618,
+          "hindi": "तुझे सच में लगा कि तू मुझसे भाग सकता है?"
+        }
+      ]
+    },
+    "D_maya_gemma_game_keepwarm": {
+      "summary": {
+        "gpu_gib": {
+          "maya": {
+            "dedicated": 6.736,
+            "shared": 0.125
+          },
+          "translator": {
+            "dedicated": 3.246,
+            "shared": 0.121
+          },
+          "simulator": {
+            "dedicated": 3.875,
+            "shared": 0.074
+          },
+          "all_processes": {
+            "dedicated": 20.791,
+            "shared": 0.437
+          }
+        },
+        "window": [
+          7871.3352693,
+          7972.0089999
+        ],
+        "maya_first_ms_median": {
+          "short": 54.953899999418354,
+          "medium": 56.030200000350305,
+          "long": 55.199399999764864
+        },
+        "maya_rtf_median": 0.3556741071422818,
+        "mt_ms_median": 6275.986700000431,
+        "simulator": {
+          "fps_min": 2.977536866372535,
+          "fps_median": 59.99634625182147,
+          "fps_samples": 62,
+          "gpu_ms_median": 0.9871845218624221,
+          "gpu_ms_max": 321.3539666667202
+        }
+      },
+      "rows": [
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "short",
+          "take": 0,
+          "idle_s": 3.0,
+          "first_ms": 54.953899999418354,
+          "total_ms": 573.9840999995067,
+          "audio_s": 1.12,
+          "rtf": 0.512485803570988,
+          "clauses": 1,
+          "clause_lengths": [
+            15
+          ]
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "medium",
+          "take": 0,
+          "idle_s": 3.0,
+          "first_ms": 56.030200000350305,
+          "total_ms": 1153.0143999998472,
+          "audio_s": 3.2,
+          "rtf": 0.36031699999995226,
+          "clauses": 1,
+          "clause_lengths": [
+            52
+          ]
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "long",
+          "take": 0,
+          "idle_s": 3.0,
+          "first_ms": 55.199399999764864,
+          "total_ms": 2408.7084000002505,
+          "audio_s": 7.52,
+          "rtf": 0.3203069680851397,
+          "clauses": 1,
+          "clause_lengths": [
+            113
+          ]
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "mt",
+          "take": 0,
+          "mt_ms": 6275.986700000431,
+          "hindi": "पुल के पास मेरा इंतज़ार करना।"
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "mt",
+          "take": 0,
+          "mt_ms": 8231.18489999979,
+          "hindi": "आवाज़ धीमी रखना, वो सुन लेंगे हमें।"
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "mt",
+          "take": 0,
+          "mt_ms": 8387.124699999731,
+          "hindi": "तुझे सच में लगा कि तू मुझसे भाग सकता है?"
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "short",
+          "take": 1,
+          "idle_s": 3.0,
+          "first_ms": 38.055699999858916,
+          "total_ms": 398.35499999935564,
+          "audio_s": 1.12,
+          "rtf": 0.3556741071422818,
+          "clauses": 1,
+          "clause_lengths": [
+            15
+          ]
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "medium",
+          "take": 1,
+          "idle_s": 3.0,
+          "first_ms": 51.04099999971368,
+          "total_ms": 1080.2931999996872,
+          "audio_s": 3.2,
+          "rtf": 0.33759162499990225,
+          "clauses": 1,
+          "clause_lengths": [
+            52
+          ]
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "long",
+          "take": 1,
+          "idle_s": 3.0,
+          "first_ms": 50.00180000024557,
+          "total_ms": 2337.6220000000103,
+          "audio_s": 7.52,
+          "rtf": 0.3108539893617035,
+          "clauses": 1,
+          "clause_lengths": [
+            113
+          ]
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "mt",
+          "take": 1,
+          "mt_ms": 6006.924999999683,
+          "hindi": "पुल के पास मेरा इंतज़ार करना।"
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "mt",
+          "take": 1,
+          "mt_ms": 7881.47299999946,
+          "hindi": "आवाज़ धीमी रखना, वो सुन लेंगे हमें।"
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "mt",
+          "take": 1,
+          "mt_ms": 8388.845499999661,
+          "hindi": "तुझे सच में लगा कि तू मुझसे भाग सकता है?"
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "short",
+          "take": 2,
+          "idle_s": 3.0,
+          "first_ms": 70.91249999939464,
+          "total_ms": 550.5182999995668,
+          "audio_s": 1.12,
+          "rtf": 0.4915341964281846,
+          "clauses": 1,
+          "clause_lengths": [
+            15
+          ]
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "medium",
+          "take": 2,
+          "idle_s": 3.0,
+          "first_ms": 56.042499999421125,
+          "total_ms": 1205.10430000013,
+          "audio_s": 3.2,
+          "rtf": 0.37659509375004063,
+          "clauses": 1,
+          "clause_lengths": [
+            52
+          ]
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "long",
+          "take": 2,
+          "idle_s": 3.0,
+          "first_ms": 60.751600000003236,
+          "total_ms": 2630.443699999887,
+          "audio_s": 7.52,
+          "rtf": 0.34979304521275095,
+          "clauses": 1,
+          "clause_lengths": [
+            113
+          ]
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "mt",
+          "take": 2,
+          "mt_ms": 6009.436600000299,
+          "hindi": "पुल के पास मेरा इंतज़ार करना।"
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "mt",
+          "take": 2,
+          "mt_ms": 4680.905700000039,
+          "hindi": "आवाज़ धीमी रखना, वो सुन लेंगे हमें।"
+        },
+        {
+          "stage": "D_maya_gemma_game_keepwarm",
+          "line": "mt",
+          "take": 2,
+          "mt_ms": 4305.472099999861,
+          "hindi": "तुझे सच में लगा कि तू मुझसे भाग सकता है?"
+        }
+      ]
+    }
+  },
+  "keep_warm": {
+    "interval_s": 0.5,
+    "pings": 81,
+    "failures": 0,
+    "max_ms": 2859.4848000002457
+  }
+}

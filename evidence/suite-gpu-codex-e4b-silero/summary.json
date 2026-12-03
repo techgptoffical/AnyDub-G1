@@ -1,0 +1,43 @@
+{
+  "detected": 0,
+  "completed": 0,
+  "failures": [],
+  "missing_terminal": [],
+  "duplicate_terminal": [],
+  "cache_hits": 0,
+  "capture_discontinuities": 0,
+  "underruns": 0,
+  "sink": "device",
+  "elapsed_seconds": 152.76593789999606,
+  "drained": false,
+  "model_load_ms": null,
+  "onset_ms": null,
+  "post_end_ms": null,
+  "completion_delay_ms": null,
+  "tts_rtf": null,
+  "backlog_peak": 0,
+  "peak_rss_mib": 0,
+  "process_cpu_percent": null,
+  "capture_ingest_lag_ms": null,
+  "session_errors": [
+    "RuntimeError(\"GPU services failed: {'tts': RuntimeError('Maya voice server failed to start. See G:\\\\\\\\AnyDub G1\\\\\\\\GameDubAI2\\\\\\\\evidence\\\\\\\\suite-gpu-codex-e4b-silero\\\\\\\\voice.log')}\")"
+  ],
+  "speculation": {
+    "started": 0,
+    "reused": 0
+  },
+  "synthesis_stop_reasons": {},
+  "stage_ms": {
+    "speech_end_to_asr_final": null,
+    "asr_final_to_identity": null,
+    "identity_to_translation": null,
+    "translation_to_first_tts_chunk": null,
+    "first_tts_chunk_to_voiced_dac": null
+  },
+  "vram_mib": {
+    "initial_global": 1275,
+    "peak_global": 9142,
+    "peak_delta_from_first_sample": 7867,
+    "samples": 45
+  }
+}

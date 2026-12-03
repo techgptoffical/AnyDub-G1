@@ -1,0 +1,76 @@
+{
+  "detected": 9,
+  "completed": 0,
+  "analyzed": 7,
+  "mode": "analysis",
+  "failures": [
+    [
+      "line-000007",
+      "speech_detected_empty_asr"
+    ],
+    [
+      "line-000009",
+      "speech_detected_empty_asr"
+    ]
+  ],
+  "missing_terminal": [],
+  "duplicate_terminal": [],
+  "cache_hits": 0,
+  "capture_discontinuities": 0,
+  "underruns": 0,
+  "sink": "clock",
+  "elapsed_seconds": 13.073107600001094,
+  "drained": true,
+  "model_load_ms": 9071.635599999354,
+  "onset_ms": null,
+  "post_end_ms": null,
+  "completion_delay_ms": null,
+  "tts_rtf": null,
+  "backlog_peak": 1,
+  "peak_rss_mib": 254.6640625,
+  "process_cpu_percent": {
+    "p50": 35.0,
+    "p95": 66.5,
+    "p99": 69.3
+  },
+  "capture_ingest_lag_ms": null,
+  "session_errors": [],
+  "device_underflows": null,
+  "paced_replay": false,
+  "replay_channel": "mix",
+  "analysis_model": "zipformer",
+  "analysis_decode_and_identity_s": 4.000539599999684,
+  "speculation": {
+    "started": 0,
+    "reused": 0
+  },
+  "synthesis_stop_reasons": {},
+  "first_tts_chunk_by_clause_ms": {},
+  "stage_ms": {
+    "speech_end_to_asr_final": null,
+    "asr_final_to_identity": {
+      "p50": 188.55880000046454,
+      "p95": 199.34422000005725,
+      "p99": 201.64764400033164
+    },
+    "identity_to_translation": null,
+    "translation_to_first_tts_chunk": null,
+    "first_tts_chunk_to_voiced_dac": null
+  },
+  "reference_annotation_kind": "subtitles",
+  "wer": 0.02564102564102564,
+  "reference_lines": 7,
+  "reference_coverage": 0.42857142857142855,
+  "distinct_matched_spans": 3,
+  "speaker_assignments": {},
+  "speaker_pairs": null,
+  "reference_timing": {
+    "reference_lines_with_85pct_recognized_time": 0,
+    "reference_lines_with_85pct_completed_time": 0,
+    "recognized_timing_coverage": 0.0,
+    "completed_timing_coverage": 0.0,
+    "spans_covering_at_least_half_of_multiple_references": 0,
+    "labeled_cross_speaker_overlap_pairs": 0,
+    "detections_outside_labeled_dialogue": 0
+  }
+}

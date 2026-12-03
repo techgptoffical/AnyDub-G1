@@ -1,0 +1,64 @@
+{
+  "pid": 21220,
+  "game": "python.exe",
+  "samples": [
+    {
+      "t": 0.46358370000052673,
+      "game_working_set_mib": 496.16015625,
+      "game_private_mib": 1756.84765625,
+      "game_cpu_percent": 109.9,
+      "system_cpu_percent": 42.3,
+      "ram_free_gib": 6.808437347412109,
+      "commit_free_gib": 3.9318084716796875,
+      "engine_tree_pids": [
+        21220
+      ],
+      "engine_tree_working_set_mib": 496.16015625,
+      "engine_tree_private_mib": 1756.84765625,
+      "engine_tree_cpu_percent": 0.0,
+      "gpu_global": [
+        "2080, 2"
+      ]
+    },
+    {
+      "t": 1.5758896000006644,
+      "game_working_set_mib": 496.32421875,
+      "game_private_mib": 1756.84765625,
+      "game_cpu_percent": 83.1,
+      "system_cpu_percent": 28.0,
+      "ram_free_gib": 6.804660797119141,
+      "commit_free_gib": 3.9306259155273438,
+      "engine_tree_pids": [
+        21220
+      ],
+      "engine_tree_working_set_mib": 496.328125,
+      "engine_tree_private_mib": 1756.84765625,
+      "engine_tree_cpu_percent": 84.5,
+      "gpu_global": [
+        "2081, 2"
+      ]
+    },
+    {
+      "t": 2.665725900000325,
+      "game_working_set_mib": 496.34375,
+      "game_private_mib": 1756.84765625,
+      "game_cpu_percent": 91.4,
+      "system_cpu_percent": 22.0,
+      "ram_free_gib": 6.809291839599609,
+      "commit_free_gib": 3.9364356994628906,
+      "engine_tree_pids": [
+        21220
+      ],
+      "engine_tree_working_set_mib": 496.34375,
+      "engine_tree_private_mib": 1756.84765625,
+      "engine_tree_cpu_percent": 91.5,
+      "gpu_global": [
+        "2076, 2"
+      ]
+    }
+  ],
+  "resource_only": true,
+  "presentmon_exit": null,
+  "presentmon_error": null,
+  "frame_statistics": null
+}

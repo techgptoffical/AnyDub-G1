@@ -1,0 +1,21 @@
+{
+  "vad/silero.onnx": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31",
+  "kokoro/onnx/model_quantized.onnx": "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478",
+  "kokoro/tokenizer.json": "77a02c8e164413299b4b4c403b14f8e0e1c1b727db4d46a09d6327b861060a34",
+  "kokoro/voices/hf_alpha.bin": "040be6a4425411cc01fda5fd06693c76bfa78572632852bc8cda9c99232ffb56",
+  "kokoro/voices/hf_beta.bin": "cd83ae0bb9b2e4e4fb92b4973bd8d1822ca0036d3c498bf4fc89aa8e33917cc7",
+  "kokoro/voices/hm_omega.bin": "b02d9222d9ed00ce26b302173a862c2c93f96cc40b5c422b8d14910b9ff34137",
+  "kokoro/voices/hm_psi.bin": "644daf88ba8aeb7bd08950bbdcd4453bb280864e49dc4df93fabc6be32e03f37",
+  "piper/pratham/hi_IN-pratham-medium.onnx": "169964b0871667f6793416d4b35e97357a68ba1ad01df8580c28048989ee7693",
+  "piper/pratham/hi_IN-pratham-medium.onnx.json": "b68edd2cd7950dd436314013b7cd12e9699e5a3f6fe5af5af94294cf6aa7b9fd",
+  "piper/pratham/MODEL_CARD": "89cf491ea99e69b27c94599cecea3f0fc6aeacb30f4ccdb12897f659868df29e",
+  "piper/priyamvada/hi_IN-priyamvada-medium.onnx": "aa63bcf2cd493b55a450f280e23cf77f03afc9af7015e6e5acd43b652f166c88",
+  "piper/priyamvada/hi_IN-priyamvada-medium.onnx.json": "5efc0ccf7529f3528996d46e0fac1f969f681d44a8e55bfa6236ff8841b5d52d",
+  "piper/priyamvada/MODEL_CARD": "8ce0324466010a59127fe8cab16416befcca136abf4b57ebd8ad5a2033c2021e",
+  "asr/tokens.txt": "49e3c2646595fd907228b3c6787069658f67b17377c60aeb8619c4551b2316fb",
+  "asr/encoder-epoch-99-avg-1-chunk-16-left-64.int8.onnx": "0d072fd4ef956294ba9db9e9a71a541ac70659095ec4934c8453d8b2fe740187",
+  "asr/decoder-epoch-99-avg-1-chunk-16-left-64.int8.onnx": "98da299f471e38bb4e1a8df579b8cc9122d6039576a77e357b3c60f17dd83b02",
+  "asr/joiner-epoch-99-avg-1-chunk-16-left-64.int8.onnx": "d944208d660d67c8d72cd2acaeac971fa5ceb8c80e76c1968148846fedd6e297",
+  "speaker/campplus.onnx": "98daf9bcf1c8abf3db374fec4c27a5eda7c58705bb3f180d057b085a72a88bb5",
+  "mt/translate.argosmodel": "60470a003a9c7339db8c060ed8eafc7cf999ba90dfa5dceebd8d0a4f75f1d3f0"
+}

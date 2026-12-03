@@ -1,0 +1,12 @@
+0.00.188.380 I srv  llama_server: initializing ...
+0.00.188.395 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.189.287 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.191.869 I srv    load_model: loading model 'G:\AnyDub G1\GameDubAI2\assets\mt-llm\gemma-4-E4B-it-Q4_K_M.gguf'
+0.02.643.948 W load: control-looking token:      1 '<eos>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.02.643.991 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.02.644.087 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.02.756.893 W load: '</s>' is a normal token here, removing it from EOG list
+1.42.507.846 I cmn          init: llama threadpool init, n_threads = 2
+1.46.441.988 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+1.47.004.023 I srv  server_run_i: model loaded
+1.47.033.446 I srv  server_on_li: listening on http://127.0.0.1:59196

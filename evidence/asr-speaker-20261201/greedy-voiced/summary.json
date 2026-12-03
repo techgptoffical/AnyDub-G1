@@ -1,0 +1,145 @@
+{
+  "detected": 26,
+  "completed": 0,
+  "analyzed": 26,
+  "mode": "analysis",
+  "failures": [],
+  "missing_terminal": [],
+  "duplicate_terminal": [],
+  "cache_hits": 0,
+  "capture_discontinuities": 0,
+  "underruns": 0,
+  "sink": "clock",
+  "elapsed_seconds": 8.840371300000697,
+  "drained": true,
+  "model_load_ms": 3516.391699999076,
+  "onset_ms": null,
+  "post_end_ms": null,
+  "completion_delay_ms": null,
+  "tts_rtf": null,
+  "backlog_peak": 1,
+  "peak_rss_mib": 252.49609375,
+  "process_cpu_percent": {
+    "p50": 117.0,
+    "p95": 117.18,
+    "p99": 117.196
+  },
+  "capture_ingest_lag_ms": null,
+  "session_errors": [],
+  "paced_replay": false,
+  "speculation": {
+    "started": 0,
+    "reused": 0
+  },
+  "synthesis_stop_reasons": {},
+  "first_tts_chunk_by_clause_ms": {},
+  "stage_ms": {
+    "speech_end_to_asr_final": null,
+    "asr_final_to_identity": {
+      "p50": 142.55345000037778,
+      "p95": 201.73252500035233,
+      "p99": 204.47954999917783
+    },
+    "identity_to_translation": null,
+    "translation_to_first_tts_chunk": null,
+    "first_tts_chunk_to_voiced_dac": null
+  },
+  "wer": 0.08152173913043478,
+  "reference_lines": 24,
+  "reference_coverage": 0.8333333333333334,
+  "distinct_matched_spans": 19,
+  "speaker_assignments": {
+    "Microsoft David Desktop": {
+      "1": 11,
+      "2": 1
+    },
+    "Microsoft Zira Desktop": {
+      "2": 8
+    }
+  },
+  "speaker_pairs": {
+    "independently_matched_lines": 18,
+    "assigned_lines": 18,
+    "uncertain_lines": 0,
+    "excluded_shared_span_lines": 2,
+    "same_speaker_pairs": 76,
+    "same_speaker_pairs_split": 0,
+    "predicted_same_speaker_pairs": 76,
+    "different_speaker_pairs_merged": 0
+  },
+  "reference_timing": {
+    "reference_lines_with_85pct_recognized_time": 20,
+    "reference_lines_with_85pct_completed_time": 0,
+    "recognized_timing_coverage": 0.8333333333333334,
+    "completed_timing_coverage": 0.0,
+    "spans_covering_at_least_half_of_multiple_references": 1,
+    "labeled_cross_speaker_overlap_pairs": 2,
+    "detections_outside_labeled_dialogue": 0
+  },
+  "scenarios": {
+    "clean": {
+      "reference_lines": 6,
+      "detected": 7,
+      "completed": 0,
+      "wer": 0.021739130434782608,
+      "post_end_ms": null,
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 0,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.0,
+        "spans_covering_at_least_half_of_multiple_references": 0,
+        "labeled_cross_speaker_overlap_pairs": 0,
+        "detections_outside_labeled_dialogue": 0
+      }
+    },
+    "effects": {
+      "reference_lines": 6,
+      "detected": 7,
+      "completed": 0,
+      "wer": 0.021739130434782608,
+      "post_end_ms": null,
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 0,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.0,
+        "spans_covering_at_least_half_of_multiple_references": 0,
+        "labeled_cross_speaker_overlap_pairs": 0,
+        "detections_outside_labeled_dialogue": 0
+      }
+    },
+    "rapid": {
+      "reference_lines": 6,
+      "detected": 7,
+      "completed": 0,
+      "wer": 0.021739130434782608,
+      "post_end_ms": null,
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 0,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.0,
+        "spans_covering_at_least_half_of_multiple_references": 0,
+        "labeled_cross_speaker_overlap_pairs": 0,
+        "detections_outside_labeled_dialogue": 0
+      }
+    },
+    "overlap": {
+      "reference_lines": 6,
+      "detected": 5,
+      "completed": 0,
+      "wer": 0.2608695652173913,
+      "post_end_ms": null,
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 0,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.0,
+        "spans_covering_at_least_half_of_multiple_references": 1,
+        "labeled_cross_speaker_overlap_pairs": 2,
+        "detections_outside_labeled_dialogue": 0
+      }
+    }
+  }
+}

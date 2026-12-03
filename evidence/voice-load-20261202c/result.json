@@ -1,0 +1,457 @@
+{
+  "load_requested": true,
+  "status": "complete",
+  "voice": "Ritvik",
+  "capacity": 512,
+  "inline_rows": 64,
+  "rows": [
+    {
+      "line": "short",
+      "chars": 15,
+      "split": false,
+      "take": 0,
+      "first_ms": 275.80850000049395,
+      "total_ms": 1054.584600000453,
+      "audio_s": 1.12,
+      "rtf": 0.9415933928575473,
+      "clauses": 1,
+      "clause_lengths": [
+        15
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7082.3199678,
+        "fps": 59.89340770230964,
+        "gpu_ms": 0.7533433332961673,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7083.3235343,
+        "fps": 59.786770483097214,
+        "gpu_ms": 1.0583250000460491,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "short",
+      "chars": 15,
+      "split": false,
+      "take": 1,
+      "first_ms": 63.52100000003702,
+      "total_ms": 670.6443000002764,
+      "audio_s": 1.12,
+      "rtf": 0.5987895535716753,
+      "clauses": 1,
+      "clause_lengths": [
+        15
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7083.3235343,
+        "fps": 59.786770483097214,
+        "gpu_ms": 1.0583250000460491,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7084.338537,
+        "fps": 60.09836229992483,
+        "gpu_ms": 1.2517737704165781,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "short",
+      "chars": 15,
+      "split": false,
+      "take": 2,
+      "first_ms": 173.3660999998392,
+      "total_ms": 962.0642999998381,
+      "audio_s": 1.12,
+      "rtf": 0.8589859821427125,
+      "clauses": 1,
+      "clause_lengths": [
+        15
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7084.338537,
+        "fps": 60.09836229992483,
+        "gpu_ms": 1.2517737704165781,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7085.3416902,
+        "fps": 59.8114026850374,
+        "gpu_ms": 1.2783616666486826,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "medium",
+      "chars": 52,
+      "split": false,
+      "take": 0,
+      "first_ms": 127.46700000025157,
+      "total_ms": 1450.8934000004956,
+      "audio_s": 3.2,
+      "rtf": 0.4534041875001549,
+      "clauses": 1,
+      "clause_lengths": [
+        52
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7085.3416902,
+        "fps": 59.8114026850374,
+        "gpu_ms": 1.2783616666486826,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7086.3518087,
+        "fps": 60.388954365236216,
+        "gpu_ms": 1.1677639345552813,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "medium",
+      "chars": 52,
+      "split": true,
+      "take": 0,
+      "first_ms": 42.02570000052219,
+      "total_ms": 1338.08450000015,
+      "audio_s": 3.68,
+      "rtf": 0.3636099184783016,
+      "clauses": 2,
+      "clause_lengths": [
+        31,
+        20
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7086.3518087,
+        "fps": 60.388954365236216,
+        "gpu_ms": 1.1677639345552813,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7087.3686696,
+        "fps": 59.98853923873694,
+        "gpu_ms": 1.0027081967325744,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "medium",
+      "chars": 52,
+      "split": true,
+      "take": 1,
+      "first_ms": 41.70740000063233,
+      "total_ms": 1339.761900000667,
+      "audio_s": 3.68,
+      "rtf": 0.36406573369583345,
+      "clauses": 2,
+      "clause_lengths": [
+        31,
+        20
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7087.3686696,
+        "fps": 59.98853923873694,
+        "gpu_ms": 1.0027081967325744,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7089.3853654,
+        "fps": 60.0039523914652,
+        "gpu_ms": 1.3646950818853287,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "medium",
+      "chars": 52,
+      "split": false,
+      "take": 1,
+      "first_ms": 37.88150000036694,
+      "total_ms": 1070.3325000004043,
+      "audio_s": 3.2,
+      "rtf": 0.33447890625012633,
+      "clauses": 1,
+      "clause_lengths": [
+        52
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7089.3853654,
+        "fps": 60.0039523914652,
+        "gpu_ms": 1.3646950818853287,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7090.4017465,
+        "fps": 60.0168578499163,
+        "gpu_ms": 0.9108278688815562,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "medium",
+      "chars": 52,
+      "split": false,
+      "take": 2,
+      "first_ms": 37.91409999939788,
+      "total_ms": 1044.2518999998356,
+      "audio_s": 3.2,
+      "rtf": 0.3263287187499486,
+      "clauses": 1,
+      "clause_lengths": [
+        52
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7090.4017465,
+        "fps": 60.0168578499163,
+        "gpu_ms": 0.9108278688815562,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7091.4020486,
+        "fps": 59.98187947419727,
+        "gpu_ms": 1.1324033333342716,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "medium",
+      "chars": 52,
+      "split": true,
+      "take": 2,
+      "first_ms": 50.888599999780126,
+      "total_ms": 1283.098699999755,
+      "audio_s": 3.68,
+      "rtf": 0.3486681249999334,
+      "clauses": 2,
+      "clause_lengths": [
+        31,
+        20
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7091.4020486,
+        "fps": 59.98187947419727,
+        "gpu_ms": 1.1324033333342716,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7092.4185224,
+        "fps": 60.01138445475057,
+        "gpu_ms": 1.2668442622882259,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "long",
+      "chars": 113,
+      "split": false,
+      "take": 0,
+      "first_ms": 50.35960000077466,
+      "total_ms": 2841.764100000546,
+      "audio_s": 7.52,
+      "rtf": 0.3778941622341152,
+      "clauses": 1,
+      "clause_lengths": [
+        113
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7092.4185224,
+        "fps": 60.01138445475057,
+        "gpu_ms": 1.2668442622882259,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7095.4530526,
+        "fps": 60.022733856432076,
+        "gpu_ms": 1.1498475410082363,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "long",
+      "chars": 113,
+      "split": true,
+      "take": 0,
+      "first_ms": 37.956900000608584,
+      "total_ms": 2535.9599000003072,
+      "audio_s": 7.68,
+      "rtf": 0.3302031119792067,
+      "clauses": 3,
+      "clause_lengths": [
+        30,
+        52,
+        29
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7095.4530526,
+        "fps": 60.022733856432076,
+        "gpu_ms": 1.1498475410082363,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7098.4853321,
+        "fps": 60.00605372546659,
+        "gpu_ms": 1.4963196721748586,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "long",
+      "chars": 113,
+      "split": true,
+      "take": 1,
+      "first_ms": 35.732399999687914,
+      "total_ms": 2477.4545000000217,
+      "audio_s": 7.68,
+      "rtf": 0.3225852213541695,
+      "clauses": 3,
+      "clause_lengths": [
+        30,
+        52,
+        29
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7098.4853321,
+        "fps": 60.00605372546659,
+        "gpu_ms": 1.4963196721748586,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7100.5019882,
+        "fps": 59.97491848912799,
+        "gpu_ms": 0.9937116666909181,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "long",
+      "chars": 113,
+      "split": false,
+      "take": 1,
+      "first_ms": 37.440500000229804,
+      "total_ms": 2317.35690000005,
+      "audio_s": 7.52,
+      "rtf": 0.3081591622340492,
+      "clauses": 1,
+      "clause_lengths": [
+        113
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7100.5019882,
+        "fps": 59.97491848912799,
+        "gpu_ms": 0.9937116666909181,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7102.5184521,
+        "fps": 59.99266889585625,
+        "gpu_ms": 1.0169799999706204,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "long",
+      "chars": 113,
+      "split": false,
+      "take": 2,
+      "first_ms": 38.53799999978946,
+      "total_ms": 2409.7963999993226,
+      "audio_s": 7.52,
+      "rtf": 0.32045164893608014,
+      "clauses": 1,
+      "clause_lengths": [
+        113
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7102.5184521,
+        "fps": 59.99266889585625,
+        "gpu_ms": 1.0169799999706204,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7105.5353949,
+        "fps": 59.99546434289894,
+        "gpu_ms": 0.9762800000468511,
+        "vram_gb": 5.0390625
+      }
+    },
+    {
+      "line": "long",
+      "chars": 113,
+      "split": true,
+      "take": 2,
+      "first_ms": 45.200999999906344,
+      "total_ms": 2770.3847000002497,
+      "audio_s": 7.68,
+      "rtf": 0.3607271744791992,
+      "clauses": 3,
+      "clause_lengths": [
+        30,
+        52,
+        29
+      ],
+      "load_before": {
+        "stage": "load_sample",
+        "t": 7105.5353949,
+        "fps": 59.99546434289894,
+        "gpu_ms": 0.9762800000468511,
+        "vram_gb": 5.0390625
+      },
+      "load_after": {
+        "stage": "load_sample",
+        "t": 7108.5683604,
+        "fps": 60.017755416628056,
+        "gpu_ms": 2.6540524590853267,
+        "vram_gb": 5.0390625
+      }
+    }
+  ],
+  "before_maya": {
+    "ram_free_gib": 7.682716369628906,
+    "commit_free_gib": 10.196468353271484,
+    "cuda_free_gib": 13.0712890625,
+    "commit_growable_gib": 30.19759750366211
+  },
+  "before_load": {
+    "ram_free_gib": 2.363067626953125,
+    "commit_free_gib": 3.4411582946777344,
+    "cuda_free_gib": 6.365234375,
+    "commit_growable_gib": 14.684017181396484
+  },
+  "first_ms_median": {
+    "short": 173.3660999998392,
+    "medium": 37.91409999939788,
+    "medium-split": 42.02570000052219,
+    "long": 38.53799999978946,
+    "long-split": 37.956900000608584
+  }
+}

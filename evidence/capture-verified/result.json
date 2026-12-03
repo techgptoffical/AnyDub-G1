@@ -1,0 +1,18 @@
+{
+  "selected_hz": 440,
+  "excluded_hz": 990,
+  "amplitudes": [
+    527.2500538628524,
+    0.0023677104452126297
+  ],
+  "separation_db": 106.95376085447367,
+  "samples": 54400,
+  "packets": 340,
+  "discontinuities": 0,
+  "packet_lag_ms": [
+    0.7637500004784668,
+    1.3845200005016522,
+    1.5374310010520282
+  ],
+  "passed": true
+}

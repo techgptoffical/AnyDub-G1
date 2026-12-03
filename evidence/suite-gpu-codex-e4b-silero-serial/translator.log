@@ -1,0 +1,20 @@
+0.00.191.146 I srv  llama_server: initializing ...
+0.00.191.161 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.192.105 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.195.508 I srv    load_model: loading model 'G:\AnyDub G1\GameDubAI2\assets\mt-llm\gemma-4-E4B-it-Q4_K_M.gguf'
+0.01.684.930 W load: control-looking token:      1 '<eos>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.01.684.964 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.01.685.035 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.01.741.815 W load: '</s>' is a normal token here, removing it from EOG list
+1.10.555.638 I cmn          init: llama threadpool init, n_threads = 2
+1.14.213.280 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+1.15.135.064 I srv  server_run_i: model loaded
+1.15.138.657 I srv  server_on_li: listening on http://127.0.0.1:55014
+1.15.547.173 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+1.15.547.232 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+1.18.344.472 I slot print_timing: id  0 | task 0 | prompt eval time =    2657.73 ms /   635 tokens (    4.19 ms per token,   238.93 tokens per second)
+1.18.344.485 I slot print_timing: id  0 | task 0 |        eval time =     115.02 ms /     6 tokens (   23.00 ms per token,    43.47 tokens per second)
+1.18.344.486 I slot print_timing: id  0 | task 0 |       total time =    2772.75 ms /   641 tokens
+1.18.344.487 I slot print_timing: id  0 | task 0 |    graphs reused =          5
+1.18.344.494 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.18.347.659 I slot      release: id  0 | task 0 | stop processing: n_tokens = 640, truncated = 0

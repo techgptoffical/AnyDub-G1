@@ -1,0 +1,83 @@
+{
+  "detected": 1,
+  "completed": 1,
+  "analyzed": 0,
+  "mode": "local",
+  "failures": [],
+  "missing_terminal": [],
+  "duplicate_terminal": [],
+  "cache_hits": 0,
+  "capture_discontinuities": 0,
+  "underruns": 0,
+  "sink": "clock",
+  "elapsed_seconds": 21.811975699998584,
+  "drained": true,
+  "model_load_ms": 11061.351899999863,
+  "onset_ms": {
+    "p50": 7674.608700168392,
+    "p95": 7674.608700168392,
+    "p99": 7674.608700168392
+  },
+  "post_end_ms": {
+    "p50": 6334.608700168246,
+    "p95": 6334.608700168246,
+    "p99": 6334.608700168246
+  },
+  "completion_delay_ms": {
+    "p50": 9294.296200232566,
+    "p95": 9294.296200232566,
+    "p99": 9294.296200232566
+  },
+  "tts_rtf": {
+    "p50": 1.453360258992623,
+    "p95": 1.453360258992623,
+    "p99": 1.453360258992623
+  },
+  "backlog_peak": 1,
+  "peak_rss_mib": 491.96484375,
+  "process_cpu_percent": {
+    "p50": 5.8,
+    "p95": 11.02,
+    "p99": 11.484
+  },
+  "capture_ingest_lag_ms": {
+    "p50": 9.627200000504672,
+    "p95": 15.439760000645038,
+    "p99": 15.956432000657514
+  },
+  "session_errors": [],
+  "paced_replay": true,
+  "speculation": {
+    "started": 0,
+    "reused": 0
+  },
+  "synthesis_stop_reasons": {},
+  "first_tts_chunk_by_clause_ms": {},
+  "stage_ms": {
+    "speech_end_to_asr_final": {
+      "p50": 431.4666999998735,
+      "p95": 431.4666999998735,
+      "p99": 431.4666999998735
+    },
+    "asr_final_to_identity": {
+      "p50": 189.58659999952943,
+      "p95": 189.58659999952943,
+      "p99": 189.58659999952943
+    },
+    "identity_to_translation": {
+      "p50": 144.90610000029847,
+      "p95": 144.90610000029847,
+      "p99": 144.90610000029847
+    },
+    "translation_to_first_tts_chunk": {
+      "p50": 5049.299099999189,
+      "p95": 5049.299099999189,
+      "p99": 5049.299099999189
+    },
+    "first_tts_chunk_to_voiced_dac": {
+      "p50": 519.350200169356,
+      "p95": 519.350200169356,
+      "p99": 519.350200169356
+    }
+  }
+}

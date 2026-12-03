@@ -1,0 +1,20 @@
+{
+  "origin": "Synthetic stereo from a separate unmuted PowerShell renderer",
+  "frames_per_channel": 38720,
+  "discontinuities": 0,
+  "amplitudes_rows_440_990_cols_left_right": [
+    [
+      409.34151535895745,
+      0.15023661661957888
+    ],
+    [
+      0.09337635702516617,
+      406.15531719988803
+    ]
+  ],
+  "channel_separation_db": [
+    68.70619996787327,
+    72.76910433568003
+  ],
+  "passes": true
+}

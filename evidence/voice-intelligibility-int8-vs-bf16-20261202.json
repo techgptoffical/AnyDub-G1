@@ -1,0 +1,144 @@
+{
+  "maya-bf16-scenes-20261202": {
+    "model": "faster-whisper-small",
+    "cer_mean": 0.17057681821183754,
+    "cer_max": 0.2727272727272727,
+    "rows": [
+      {
+        "scene": "urgent-warning",
+        "seconds": 2.32,
+        "stop": "aeos_argmax",
+        "reference": "नीचे झुको वो हमें देख लेंगे।",
+        "transcript": "नीचे जुको वो हमें देख लेंगे",
+        "cer": 0.08695652173913043
+      },
+      {
+        "scene": "reassurance",
+        "seconds": 2.4,
+        "stop": "aeos_argmax",
+        "reference": "डरो मत। मैं यहीं हूँ तुम्हारे साथ।",
+        "transcript": "दरो मत, मैं यही ही हूँ तुमहारे साथ",
+        "cer": 0.21428571428571427
+      },
+      {
+        "scene": "sarcasm",
+        "seconds": 2.32,
+        "stop": "aeos_argmax",
+        "reference": "अच्छा तो यही था तुम्हारा शानदार प्लान",
+        "transcript": "अचा तो यही ता तुमारा शान्दार प्लान",
+        "cer": 0.1935483870967742
+      },
+      {
+        "scene": "mission",
+        "seconds": 4.56,
+        "stop": "aeos_argmax",
+        "reference": "मीरा सात बजे पुल के पास मिलना। दूसरा रास्ता बंद है।",
+        "transcript": "मीरा साथ बजे पुल के पास मिलना दुस्रा रास्ता बन्द है",
+        "cer": 0.17073170731707318
+      },
+      {
+        "scene": "anger",
+        "seconds": 2.96,
+        "stop": "aeos_argmax",
+        "reference": "तुझे सच में लगा था कि तू मुझसे भाग सकता है",
+        "transcript": "तुजे सच में लगा ता की तु मुझ से बाग सकता है?",
+        "cer": 0.15625
+      },
+      {
+        "scene": "fear",
+        "seconds": 3.28,
+        "stop": "aeos_argmax",
+        "reference": "श्श् कोई आ रहा है। हिलना मत।",
+        "transcript": "शवश कोई आरा है, हिल्ना मत",
+        "cer": 0.2727272727272727
+      },
+      {
+        "scene": "grief",
+        "seconds": 4.96,
+        "stop": "aeos_argmax",
+        "reference": "मुझे माफ करना मैं उसे बचा नहीं पाया।",
+        "transcript": "मुजे माअफ करना मैं उसे बचा नहीं पाया",
+        "cer": 0.10344827586206896
+      },
+      {
+        "scene": "joy",
+        "seconds": 4.8,
+        "stop": "aeos_argmax",
+        "reference": "हाँ यकीन नहीं होता ये सच में काम कर गया",
+        "transcript": "हा, हा, यकी नहीं होता, ये सच्छ में काम कर गया",
+        "cer": 0.16666666666666666
+      }
+    ]
+  },
+  "maya-int8-scenes-20261202": {
+    "model": "faster-whisper-small",
+    "cer_mean": 0.19493241688146062,
+    "cer_max": 0.3181818181818182,
+    "rows": [
+      {
+        "scene": "urgent-warning",
+        "seconds": 2.32,
+        "stop": "aeos_argmax",
+        "reference": "नीचे झुको वो हमें देख लेंगे।",
+        "transcript": "नीचे जुको वो हमें देख लेंगे",
+        "cer": 0.08695652173913043
+      },
+      {
+        "scene": "reassurance",
+        "seconds": 2.4,
+        "stop": "aeos_argmax",
+        "reference": "डरो मत। मैं यहीं हूँ तुम्हारे साथ।",
+        "transcript": "दरो मत, मैं यही ही हूँ तुमहारे साथ",
+        "cer": 0.21428571428571427
+      },
+      {
+        "scene": "sarcasm",
+        "seconds": 2.08,
+        "stop": "aeos_argmax",
+        "reference": "अच्छा तो यही था तुम्हारा शानदार प्लान",
+        "transcript": "अच्या तो यही ता तुमारा शांदार प्लैन",
+        "cer": 0.1935483870967742
+      },
+      {
+        "scene": "mission",
+        "seconds": 4.48,
+        "stop": "aeos_argmax",
+        "reference": "मीरा सात बजे पुल के पास मिलना। दूसरा रास्ता बंद है।",
+        "transcript": "मीरा सात बजे पूल के पास मिलना, तुस्रा रास्ता बन्द है.",
+        "cer": 0.1951219512195122
+      },
+      {
+        "scene": "anger",
+        "seconds": 2.72,
+        "stop": "aeos_argmax",
+        "reference": "तुझे सच में लगा था कि तू मुझसे भाग सकता है",
+        "transcript": "तुजे सच्मे लगा ता कि तु मुच्से बाख सकता है",
+        "cer": 0.28125
+      },
+      {
+        "scene": "fear",
+        "seconds": 2.56,
+        "stop": "aeos_tau",
+        "reference": "श्श् कोई आ रहा है। हिलना मत।",
+        "transcript": "कोई आरा है, हिलना मत.",
+        "cer": 0.3181818181818182
+      },
+      {
+        "scene": "grief",
+        "seconds": 3.68,
+        "stop": "aeos_argmax",
+        "reference": "मुझे माफ करना मैं उसे बचा नहीं पाया।",
+        "transcript": "मुझे माव करना मैं उसे बचान ही पाया",
+        "cer": 0.10344827586206896
+      },
+      {
+        "scene": "joy",
+        "seconds": 4.0,
+        "stop": "aeos_argmax",
+        "reference": "हाँ यकीन नहीं होता ये सच में काम कर गया",
+        "transcript": "हूं, यकी नी होता, ये सच में काम कर गया",
+        "cer": 0.16666666666666666
+      }
+    ]
+  }
+}

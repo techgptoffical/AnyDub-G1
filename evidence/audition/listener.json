@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-25",
+  "listener": "project user",
+  "protocol": "Blinded A/B, no model identities disclosed before the response",
+  "scene": "Urgent warning",
+  "question": "Which delivery sounds convincing enough for a game character?",
+  "response": "Clip B",
+  "decoded_file": "3e28e66a3733.wav",
+  "decoded_engine": "Kokoro",
+  "decoded_voice": "hf_alpha",
+  "naturalness_score": null,
+  "other_scenes": "unrated"
+}

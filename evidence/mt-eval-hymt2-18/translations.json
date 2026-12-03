@@ -1,0 +1,358 @@
+{
+  "hymt2-18-native": {
+    "model": "assets/mt-llm/Hy-MT2-1.8B-Q4_K_M.gguf",
+    "load_seconds": 14.344360499999311,
+    "vram_delta_mib": 1396,
+    "p50_ms": 176.61040000166395,
+    "max_ms": 321.39359999928274,
+    "failures": 0,
+    "rows": [
+      {
+        "english": "Wait for me by the bridge.",
+        "context": "",
+        "reference": "पुल के पास मेरा इंतज़ार करना।",
+        "hindi": "तुम इस पुल के पास इंतज़ार करना।",
+        "ms": 162.02219999831868
+      },
+      {
+        "english": "There are three people in the car.",
+        "context": "A: Where are the others?",
+        "reference": "गाड़ी में तीन लोग हैं।",
+        "hindi": "तीन लोग गाड़ी में हैं.",
+        "ms": 143.10660000046482
+      },
+      {
+        "english": "I left the keys on the table.",
+        "context": "A: Where did you leave them?",
+        "reference": "चाबियाँ मैंने टेबल पर छोड़ दीं।",
+        "hindi": "मैंने चाबियाँ टेबल पर ही छोड़ दीं।",
+        "ms": 174.32589999953052
+      },
+      {
+        "english": "Keep your voice down. They can hear us.",
+        "context": "A: The guards are close.",
+        "reference": "धीरे बोलो। वो हमें सुन सकते हैं।",
+        "hindi": "तुम गाड़ी रुकाओ, इशारा करना, ज़रूर खोलना।",
+        "ms": 228.62180000083754
+      },
+      {
+        "english": "Open the door when I give you the signal.",
+        "context": "A: The light will flash.",
+        "reference": "जब मैं इशारा करूँ, तब दरवाज़ा खोलना।",
+        "hindi": "जब मैं संकेत दूँ तब दरवाज़ा खोलो।",
+        "ms": 175.56990000230144
+      },
+      {
+        "english": "We have to leave before the sun comes up.",
+        "context": "",
+        "reference": "सूरज निकलने से पहले हमें निकलना होगा।",
+        "hindi": "तुम्हें सूरज उगने से पहले जाना होगा।",
+        "ms": 180.02179999893997
+      },
+      {
+        "english": "Take exit seventeen, not seventy.",
+        "context": "A: Did she tell you which exit?",
+        "reference": "सत्रह नंबर का एग्ज़िट लेना, सत्तर नहीं।",
+        "hindi": "सत्रहवाँ निकास, सत्ताईस नहीं।",
+        "ms": 159.6555000032822
+      },
+      {
+        "english": "Don't open the door until Ravi calls twice.",
+        "context": "A: Meera has the key.",
+        "reference": "जब तक रवि दो बार फ़ोन न करे, दरवाज़ा मत खोलना।",
+        "hindi": "तुम तब तक दरवाज़ा न खोलो जब तक रवी दो बार बुलाए।",
+        "ms": 211.13029999833088
+      },
+      {
+        "english": "I didn't say she stole the money.",
+        "context": "",
+        "reference": "मैंने ये नहीं कहा कि पैसे उसने चुराए।",
+        "hindi": "तुमने कहा नहीं कि वह पैसा चुराया।",
+        "ms": 177.65090000102646
+      },
+      {
+        "english": "Oh, fantastic. Another locked door.",
+        "context": "A: You promised it was safe.",
+        "reference": "अरे वाह, कमाल है। एक और बंद दरवाज़ा।",
+        "hindi": "अरे, बहुत अच्छा। एक और बंद दरवाजा।",
+        "ms": 163.79310000047553
+      },
+      {
+        "english": "I am not leaving you behind.",
+        "context": "",
+        "reference": "मैं तुम्हें छोड़कर नहीं जाऊँगा।",
+        "hindi": "तुम मुझे पीछे नहीं छोड़ोगे।",
+        "ms": 164.62119999778224
+      },
+      {
+        "english": "Leave it there. Take the green one.",
+        "context": "A: Did you see the blue car?",
+        "reference": "उसे वहीं छोड़ो। हरी वाली ले लो।",
+        "hindi": "इसे वहीं छोड़ दो। हरे रंग की गाड़ी ले लो।",
+        "ms": 233.06339999908232
+      },
+      {
+        "english": "Get down! Get down right now!",
+        "context": "A: Franklin, they're shooting at us!",
+        "reference": "नीचे झुको! अभी के अभी नीचे!",
+        "hindi": "अब रुको! अभी ही रुको!",
+        "ms": 124.36979999984032
+      },
+      {
+        "english": "You really thought you could run from me?",
+        "context": "",
+        "reference": "तुझे सच में लगा था कि तू मुझसे भाग सकता है?",
+        "hindi": "तुमने सच में सोचा कि तुम मुझसे बच सकते हो?",
+        "ms": 187.01060000239522
+      },
+      {
+        "english": "Hey, look at me. You're not alone in this.",
+        "context": "A: I can't do this anymore.",
+        "reference": "अरे, मेरी तरफ़ देखो। तुम इसमें अकेले नहीं हो।",
+        "hindi": "अरे, मेरी तरफ देखो। तुम अकेले नहीं हो।",
+        "ms": 196.27390000096057
+      },
+      {
+        "english": "Shh... someone's coming. Don't move.",
+        "context": "",
+        "reference": "श्श्... कोई आ रहा है। हिलना मत।",
+        "hindi": "शश… कोई आ रहा है। हिलो मत।",
+        "ms": 131.56679999883636
+      },
+      {
+        "english": "Yes! I can't believe that actually worked!",
+        "context": "A: We did it!",
+        "reference": "हाँ! यकीन नहीं होता, ये सच में काम कर गया!",
+        "hindi": "हाँ! मुझे विश्वास नहीं हो रहा कि यह सब काम हो गया!",
+        "ms": 321.39359999928274
+      },
+      {
+        "english": "I'm sorry. I couldn't save him.",
+        "context": "A: He's gone, isn't he?",
+        "reference": "मुझे माफ़ करना। मैं उसे बचा नहीं पाया।",
+        "hindi": "वह चला गया, ना? अब तुम रुको, करना, खोलो।",
+        "ms": 210.57790000122623
+      },
+      {
+        "english": "You've got five minutes. Not a second more.",
+        "context": "",
+        "reference": "तुम्हारे पास पाँच मिनट हैं। एक सेकंड भी ज़्यादा नहीं।",
+        "hindi": "तुम्हारे पास पाँच मिनट हैं। एक सेकंड भी ज्यादा नहीं।",
+        "ms": 219.29070000260253
+      },
+      {
+        "english": "Traffic was insane, man. Don't even ask.",
+        "context": "A: Why are you so late?",
+        "reference": "भाई, ट्रैफ़िक पागलपन था। पूछो ही मत।",
+        "hindi": "बस, बहुत ज़्यादा गाड़ी थी, भाई। कुछ कहने की ज़रूरत नहीं है।",
+        "ms": 284.8249999988184
+      },
+      {
+        "english": "Excuse me, sir, may I see your ticket?",
+        "context": "",
+        "reference": "माफ़ कीजिए सर, क्या मैं आपका टिकट देख सकता हूँ?",
+        "hindi": "तुम, मेरी टिकट देख सकते हो?",
+        "ms": 160.9201999999641
+      },
+      {
+        "english": "Well, that's just perfect.",
+        "context": "A: It's a trap.",
+        "reference": "वाह, बस यही कमी थी।",
+        "hindi": "अच्छा, यह तो बिल्कुल ठीक है।",
+        "ms": 146.2480999980471
+      },
+      {
+        "english": "Peter, hurry! Grab my hand!",
+        "context": "A: Peter, the bridge is collapsing!",
+        "reference": "पीटर, जल्दी करो! मेरा हाथ पकड़ो!",
+        "hindi": "तुम, जल्दी करो! मेरा हाथ पकड़ो!",
+        "ms": 162.02329999941867
+      },
+      {
+        "english": "If we don't stop him tonight, the whole city burns.",
+        "context": "",
+        "reference": "अगर आज रात हमने उसे नहीं रोका, तो पूरा शहर जल जाएगा।",
+        "hindi": "अगर आज रात उसे रोक नहीं पाएँ, तो पूरा शहर जल जाएगा.",
+        "ms": 254.05179999870597
+      }
+    ]
+  },
+  "hymt2-18-chat": {
+    "model": "assets/mt-llm/Hy-MT2-1.8B-Q4_K_M.gguf",
+    "load_seconds": 1.7308599999996659,
+    "vram_delta_mib": 1407,
+    "p50_ms": 176.14429999957792,
+    "max_ms": 239.78839999836055,
+    "failures": 0,
+    "rows": [
+      {
+        "english": "Wait for me by the bridge.",
+        "context": "",
+        "reference": "पुल के पास मेरा इंतज़ार करना।",
+        "hindi": "पुल के पास मेरा इंतज़ार करना।",
+        "ms": 159.72899999906076
+      },
+      {
+        "english": "There are three people in the car.",
+        "context": "A: Where are the others?",
+        "reference": "गाड़ी में तीन लोग हैं।",
+        "hindi": "गाड़ी में तीन लोग हैं।",
+        "ms": 116.10149999978603
+      },
+      {
+        "english": "I left the keys on the table.",
+        "context": "A: Where did you leave them?",
+        "reference": "चाबियाँ मैंने टेबल पर छोड़ दीं।",
+        "hindi": "मैंने चाबियाँ टेबल पर ही छोड़ी है।",
+        "ms": 151.95659999881173
+      },
+      {
+        "english": "Keep your voice down. They can hear us.",
+        "context": "A: The guards are close.",
+        "reference": "धीरे बोलो। वो हमें सुन सकते हैं।",
+        "hindi": "अपनी आवाज़ कम करो। वे हमें सुन सकते हैं।",
+        "ms": 180.85679999785498
+      },
+      {
+        "english": "Open the door when I give you the signal.",
+        "context": "A: The light will flash.",
+        "reference": "जब मैं इशारा करूँ, तब दरवाज़ा खोलना।",
+        "hindi": "संकेत मिलने पर दरवाज़ा खोलो।",
+        "ms": 137.56330000251182
+      },
+      {
+        "english": "We have to leave before the sun comes up.",
+        "context": "",
+        "reference": "सूरज निकलने से पहले हमें निकलना होगा।",
+        "hindi": "अब सूरज उगने से पहले हमें निकलना होगा।",
+        "ms": 179.01910000000498
+      },
+      {
+        "english": "Take exit seventeen, not seventy.",
+        "context": "A: Did she tell you which exit?",
+        "reference": "सत्रह नंबर का एग्ज़िट लेना, सत्तर नहीं।",
+        "hindi": "सत्रहवीं एक्सीमिशन ले, सत्ताईस नहीं।",
+        "ms": 173.99520000253688
+      },
+      {
+        "english": "Don't open the door until Ravi calls twice.",
+        "context": "A: Meera has the key.",
+        "reference": "जब तक रवि दो बार फ़ोन न करे, दरवाज़ा मत खोलना।",
+        "hindi": "दरवाज़ा नहीं खोलो, जब तक रवि दो बार नहीं बुलाता।",
+        "ms": 191.89479999840842
+      },
+      {
+        "english": "I didn't say she stole the money.",
+        "context": "",
+        "reference": "मैंने ये नहीं कहा कि पैसे उसने चुराए।",
+        "hindi": "मैंने नहीं कहा कि उसने पैसा चुराया है।",
+        "ms": 157.42000000318512
+      },
+      {
+        "english": "Oh, fantastic. Another locked door.",
+        "context": "A: You promised it was safe.",
+        "reference": "अरे वाह, कमाल है। एक और बंद दरवाज़ा।",
+        "hindi": "ओह, बहुत अच्छा। एक और लॉक किया हुआ दरवाजा।",
+        "ms": 177.28530000022147
+      },
+      {
+        "english": "I am not leaving you behind.",
+        "context": "",
+        "reference": "मैं तुम्हें छोड़कर नहीं जाऊँगा।",
+        "hindi": "मैं तुम्हें पीछे नहीं छोड़ूँगी।",
+        "ms": 163.04280000258586
+      },
+      {
+        "english": "Leave it there. Take the green one.",
+        "context": "A: Did you see the blue car?",
+        "reference": "उसे वहीं छोड़ो। हरी वाली ले लो।",
+        "hindi": "वहीं छोड़ो। हरे रंग की गाड़ी ले लो।",
+        "ms": 184.21820000003208
+      },
+      {
+        "english": "Get down! Get down right now!",
+        "context": "A: Franklin, they're shooting at us!",
+        "reference": "नीचे झुको! अभी के अभी नीचे!",
+        "hindi": "नीचे उतरो! अभी उतरो!",
+        "ms": 104.04310000012629
+      },
+      {
+        "english": "You really thought you could run from me?",
+        "context": "",
+        "reference": "तुझे सच में लगा था कि तू मुझसे भाग सकता है?",
+        "hindi": "तुमने वाकई सोचा था कि तुम मुझसे बच जाओगे?",
+        "ms": 204.51959999991232
+      },
+      {
+        "english": "Hey, look at me. You're not alone in this.",
+        "context": "A: I can't do this anymore.",
+        "reference": "अरे, मेरी तरफ़ देखो। तुम इसमें अकेले नहीं हो।",
+        "hindi": "अरे, मेरी तरफ देखो। तुम इसमें अकेले नहीं हो।",
+        "ms": 197.55330000043614
+      },
+      {
+        "english": "Shh... someone's coming. Don't move.",
+        "context": "",
+        "reference": "श्श्... कोई आ रहा है। हिलना मत।",
+        "hindi": "शशश... कोई आ रहा है। हिलो मत।",
+        "ms": 119.34979999932693
+      },
+      {
+        "english": "Yes! I can't believe that actually worked!",
+        "context": "A: We did it!",
+        "reference": "हाँ! यकीन नहीं होता, ये सच में काम कर गया!",
+        "hindi": "हाँ! मुझे वाकई विश्वास नहीं हो रहा कि यह काम हुआ!",
+        "ms": 239.78839999836055
+      },
+      {
+        "english": "I'm sorry. I couldn't save him.",
+        "context": "A: He's gone, isn't he?",
+        "reference": "मुझे माफ़ करना। मैं उसे बचा नहीं पाया।",
+        "hindi": "माफ़ कीजिए, मैं उसे बचा नहीं सका।",
+        "ms": 145.44450000175857
+      },
+      {
+        "english": "You've got five minutes. Not a second more.",
+        "context": "",
+        "reference": "तुम्हारे पास पाँच मिनट हैं। एक सेकंड भी ज़्यादा नहीं।",
+        "hindi": "तुम्हारे पास पाँच मिनट हैं। एक सेकंड भी ज़्यादा नहीं।",
+        "ms": 199.96479999826988
+      },
+      {
+        "english": "Traffic was insane, man. Don't even ask.",
+        "context": "A: Why are you so late?",
+        "reference": "भाई, ट्रैफ़िक पागलपन था। पूछो ही मत।",
+        "hindi": "ट्रैफ़िक बहुत ज़्यादा था, आमीन। पूछो तो भी नहीं।",
+        "ms": 210.574099997757
+      },
+      {
+        "english": "Excuse me, sir, may I see your ticket?",
+        "context": "",
+        "reference": "माफ़ कीजिए सर, क्या मैं आपका टिकट देख सकता हूँ?",
+        "hindi": "माफ़ कीजिए, सर, क्या मैं आपका टिकट देख सकता हूँ?",
+        "ms": 206.02209999924526
+      },
+      {
+        "english": "Well, that's just perfect.",
+        "context": "A: It's a trap.",
+        "reference": "वाह, बस यही कमी थी।",
+        "hindi": "अच्छा, यह तो बहुत अच्छा हुआ।",
+        "ms": 143.87580000038724
+      },
+      {
+        "english": "Peter, hurry! Grab my hand!",
+        "context": "A: Peter, the bridge is collapsing!",
+        "reference": "पीटर, जल्दी करो! मेरा हाथ पकड़ो!",
+        "hindi": "पीटर, जल्दी करो! मेरा हाथ पकड़ो!",
+        "ms": 175.00329999893438
+      },
+      {
+        "english": "If we don't stop him tonight, the whole city burns.",
+        "context": "",
+        "reference": "अगर आज रात हमने उसे नहीं रोका, तो पूरा शहर जल जाएगा।",
+        "hindi": "अगर हम आज रात उसे रोक नहींते, तो पूरा शहर जल जाएगा।",
+        "ms": 222.2927000002528
+      }
+    ]
+  }
+}

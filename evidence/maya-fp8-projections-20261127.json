@@ -1,0 +1,85 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.8.0+cu128",
+  "method": "Synthetic BF16 versus dynamic per-tensor FP8 activation and stored FP8 weights",
+  "results": [
+    {
+      "name": "qkv",
+      "shape": [
+        1,
+        2048,
+        4096
+      ],
+      "bf16_weight_bytes": 16777216,
+      "fp8_weight_bytes": 8388612,
+      "bf16_ms": 0.683678944905599,
+      "fp8_ms": 0.4497237205505371,
+      "relative_l2": 0.03806975856423378
+    },
+    {
+      "name": "qkv",
+      "shape": [
+        64,
+        2048,
+        4096
+      ],
+      "bf16_weight_bytes": 16777216,
+      "fp8_weight_bytes": 8388612,
+      "bf16_ms": 0.060009066263834634,
+      "fp8_ms": 0.3926543871561686,
+      "relative_l2": 0.037389013916254044
+    },
+    {
+      "name": "gate-up",
+      "shape": [
+        1,
+        2048,
+        12288
+      ],
+      "bf16_weight_bytes": 50331648,
+      "fp8_weight_bytes": 25165828,
+      "bf16_ms": 0.24462080001831055,
+      "fp8_ms": 0.4822725296020508,
+      "relative_l2": 0.03714953735470772
+    },
+    {
+      "name": "gate-up",
+      "shape": [
+        64,
+        2048,
+        12288
+      ],
+      "bf16_weight_bytes": 50331648,
+      "fp8_weight_bytes": 25165828,
+      "bf16_ms": 0.23157706260681152,
+      "fp8_ms": 0.43246774673461913,
+      "relative_l2": 0.037589360028505325
+    },
+    {
+      "name": "down",
+      "shape": [
+        1,
+        6144,
+        2048
+      ],
+      "bf16_weight_bytes": 25165824,
+      "fp8_weight_bytes": 12582916,
+      "bf16_ms": 0.06932480335235595,
+      "fp8_ms": 0.4038847923278809,
+      "relative_l2": 0.03646162524819374
+    },
+    {
+      "name": "down",
+      "shape": [
+        64,
+        6144,
+        2048
+      ],
+      "bf16_weight_bytes": 25165824,
+      "fp8_weight_bytes": 12582916,
+      "bf16_ms": 0.08051306406656901,
+      "fp8_ms": 0.34621438980102537,
+      "relative_l2": 0.0373789519071579
+    }
+  ]
+}

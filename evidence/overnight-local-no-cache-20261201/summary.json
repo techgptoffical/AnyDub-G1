@@ -1,0 +1,117 @@
+{
+  "detected": 2100,
+  "completed": 2100,
+  "analyzed": 0,
+  "mode": "local",
+  "failures": [],
+  "missing_terminal": [],
+  "duplicate_terminal": [],
+  "cache_hits": 0,
+  "capture_discontinuities": 0,
+  "underruns": 0,
+  "sink": "clock",
+  "elapsed_seconds": 7300.5768560000015,
+  "drained": true,
+  "model_load_ms": 10445.872299998882,
+  "onset_ms": {
+    "p50": 5768.740276533208,
+    "p95": 7747.861751361052,
+    "p99": 8687.802380907518
+  },
+  "post_end_ms": {
+    "p50": 4575.885889154961,
+    "p95": 5737.552785941898,
+    "p99": 6992.668059328939
+  },
+  "completion_delay_ms": {
+    "p50": 6869.32362668631,
+    "p95": 9344.323124302173,
+    "p99": 10069.623113645568
+  },
+  "tts_rtf": {
+    "p50": 0.7574553623580744,
+    "p95": 0.9560466696718146,
+    "p99": 1.1044236907500176
+  },
+  "backlog_peak": 2,
+  "peak_rss_mib": 646.40625,
+  "process_cpu_percent": {
+    "p50": 86.0,
+    "p95": 110.27499999999982,
+    "p99": 115.6
+  },
+  "capture_ingest_lag_ms": {
+    "p50": 11.764600000315113,
+    "p95": 37.04267500041166,
+    "p99": 59.77058900018163
+  },
+  "session_errors": [],
+  "device_underflows": null,
+  "paced_replay": true,
+  "replay_channel": "mix",
+  "speculation": {
+    "started": 0,
+    "reused": 0
+  },
+  "synthesis_stop_reasons": {},
+  "first_tts_chunk_by_clause_ms": {},
+  "stage_ms": {
+    "speech_end_to_asr_final": {
+      "p50": 437.03930000083346,
+      "p95": 469.88172499941356,
+      "p99": 490.53215999610967
+    },
+    "asr_final_to_identity": {
+      "p50": 176.06475000138744,
+      "p95": 1011.6319300006578,
+      "p99": 1748.6118510001822
+    },
+    "identity_to_translation": {
+      "p50": 51.71680000148626,
+      "p95": 82.06639500058373,
+      "p99": 101.91880700058317
+    },
+    "translation_to_first_tts_chunk": {
+      "p50": 2434.149000000616,
+      "p95": 3732.43732999872,
+      "p99": 4226.55534999652
+    },
+    "first_tts_chunk_to_voiced_dac": {
+      "p50": 943.5907229562872,
+      "p95": 2020.3110522589668,
+      "p99": 2407.8344635589324
+    }
+  },
+  "reference_annotation_kind": "manual_or_fixture",
+  "wer": null,
+  "reference_lines": 1800,
+  "reference_coverage": 0.8333333333333334,
+  "distinct_matched_spans": 1500,
+  "speaker_assignments": {
+    "Microsoft David Desktop": {
+      "1": 900
+    },
+    "Microsoft Zira Desktop": {
+      "2": 600
+    }
+  },
+  "speaker_pairs": {
+    "independently_matched_lines": 1500,
+    "assigned_lines": 1500,
+    "uncertain_lines": 0,
+    "excluded_shared_span_lines": 0,
+    "same_speaker_pairs": 584250,
+    "same_speaker_pairs_split": 0,
+    "predicted_same_speaker_pairs": 584250,
+    "different_speaker_pairs_merged": 0
+  },
+  "reference_timing": {
+    "reference_lines_with_85pct_recognized_time": 1500,
+    "reference_lines_with_85pct_completed_time": 1500,
+    "recognized_timing_coverage": 0.8333333333333334,
+    "completed_timing_coverage": 0.8333333333333334,
+    "spans_covering_at_least_half_of_multiple_references": 0,
+    "labeled_cross_speaker_overlap_pairs": 0,
+    "detections_outside_labeled_dialogue": 0
+  }
+}

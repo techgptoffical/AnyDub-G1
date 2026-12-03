@@ -1,0 +1,19 @@
+{"t": 12877.6882595, "stage": "loading", "game": "synthetic-line", "mode": "local", "sink": "clock", "cache_enabled": false, "wall_time": 1796122352.9228504, "mt_model": null, "maya_capacity": null, "maya_depth_dtype": null, "maya_inline_rows": null, "vad": "silero", "serial_gpu_load": false, "speculation": "off", "asr_decoder": "greedy_search", "speaker_evidence": "full"}
+{"t": 12888.7496014, "stage": "ready", "load_ms": 11061.351899999863}
+{"t": 12888.7505763, "stage": "replay_clock", "epoch": 12888.7502589, "repeat": 1, "path": "G:\\AnyDub G1\\GameDubAI2\\fixtures\\studio\\line-1.wav", "paced": true}
+{"t": 12888.7734323, "stage": "resources", "rss_mib": 481.78515625, "cpu_percent": 0.0, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 3.16880000034871}
+{"t": 12888.9131439, "stage": "detected", "source_start": 12888.8702589, "id": "line-000001"}
+{"t": 12889.5810535, "stage": "partial", "text": "WAIT", "id": "line-000001"}
+{"t": 12889.9042744, "stage": "partial", "text": "WAIT FOR ME", "id": "line-000001"}
+{"t": 12890.2267356, "stage": "partial", "text": "WAIT FOR ME BY THE", "id": "line-000001"}
+{"t": 12890.5477955, "stage": "partial", "text": "WAIT FOR ME BY THE BRI", "id": "line-000001"}
+{"t": 12890.6417256, "stage": "recognized", "english": "WAIT FOR ME BY THE BRIDGE", "source_start": 12888.8702589, "source_end": 12890.2102589, "id": "line-000001"}
+{"t": 12890.6423002, "stage": "queued", "backlog": 1, "id": "line-000001"}
+{"t": 12890.7863488, "stage": "resources", "rss_mib": 491.96484375, "cpu_percent": 11.6, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 16.085600000660634}
+{"t": 12890.8313122, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": null, "id": "line-000001"}
+{"t": 12890.9762183, "stage": "translated", "hindi": "मेरे लिए पुल द्वारा प्रतीक्षा करें", "id": "line-000001"}
+{"t": 12896.0255174, "stage": "first_tts_chunk", "elapsed_ms": 5049.2350999993505, "id": "line-000001"}
+{"t": 12896.0267094, "stage": "synthesized", "rtf": 1.453360258992623, "stop_reason": null, "id": "line-000001"}
+{"t": 12896.0268617, "stage": "playback_submitted", "sink": "clock", "pending": 1, "id": "line-000001"}
+{"t": 12899.4997723, "stage": "completed", "first_voiced": 12896.544867600169, "playback_end": 12899.504555100233, "source_start": 12888.8702589, "source_end": 12890.2102589, "onset_ms": 7674.608700168392, "post_end_ms": 6334.608700168246, "completion_delay_ms": 9294.296200232566, "underruns": 0, "sink": "clock", "id": "line-000001"}
+{"t": 12899.5002352, "stage": "drained"}

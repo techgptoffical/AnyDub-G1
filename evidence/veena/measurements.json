@@ -1,0 +1,6 @@
+{
+  "model": "veena-3a10a20-q4km-snac-f317cdf",
+  "baseline_global_vram_mib": 2887,
+  "samples": [],
+  "failure": "GPU backend failed to start. See evidence\\veena\\backend.log"
+}

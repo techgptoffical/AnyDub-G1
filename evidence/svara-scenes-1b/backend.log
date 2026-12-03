@@ -1,0 +1,21 @@
+0.00.197.640 I srv  llama_server: initializing ...
+0.00.197.654 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.198.655 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.210.827 I srv    load_model: loading model 'G:\AnyDub G1\GameDubAI2\assets\svara\model.gguf'
+0.02.184.893 I cmn          init: llama threadpool init, n_threads = 2
+0.02.279.708 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+0.02.334.917 I srv  server_run_i: model loaded
+0.02.335.030 I srv  server_on_li: listening on http://127.0.0.1:62136
+0.03.737.268 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.03.757.577 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.04.037.874 W srv          stop: cancel task, id_task = 0
+0.04.045.729 I slot      release: id  0 | task 0 | stop processing: n_tokens = 49, truncated = 0
+0.04.111.638 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.250 (> 0.100 thold), f_keep = 0.163
+0.04.149.317 I slot launch_slot_: id  0 | task 36 | processing task, is_child = 0
+0.07.402.079 I slot print_timing: id  0 | task 36 | n_gen =    327, tg = 108.59 t/s, tg_3s = 108.92 t/s
+0.07.707.587 W srv          stop: cancel task, id_task = 36
+0.07.715.689 I slot      release: id  0 | task 36 | stop processing: n_tokens = 395, truncated = 0
+0.08.066.217 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.081
+0.08.106.228 I slot launch_slot_: id  0 | task 402 | processing task, is_child = 0
+0.09.363.047 W srv          stop: cancel task, id_task = 402
+0.09.371.080 I slot      release: id  0 | task 402 | stop processing: n_tokens = 177, truncated = 0

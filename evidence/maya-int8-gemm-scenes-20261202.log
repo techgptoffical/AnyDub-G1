@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]Loading weights:   6%|▌         | 20/350 [00:00<00:02, 156.09it/s]Loading weights:  11%|█         | 37/350 [00:00<00:01, 158.86it/s]Loading weights:  16%|█▋        | 57/350 [00:00<00:01, 168.28it/s]Loading weights:  21%|██        | 74/350 [00:00<00:02, 108.73it/s]Loading weights:  28%|██▊       | 97/350 [00:00<00:01, 132.10it/s]Loading weights:  32%|███▏      | 113/350 [00:00<00:01, 127.66it/s]Loading weights:  36%|███▋      | 127/350 [00:00<00:01, 130.15it/s]Loading weights: 100%|██████████| 350/350 [00:01<00:00, 343.70it/s]
+urgent-warning Shaunak 0 first 158 ms RTF 0.354
+urgent-warning Shaunak 1 first 37 ms RTF 0.305
+urgent-warning Shaunak 2 first 36 ms RTF 0.305
+reassurance Ritvik 0 first 30 ms RTF 0.295
+reassurance Ritvik 1 first 36 ms RTF 0.284
+reassurance Ritvik 2 first 27 ms RTF 0.274
+sarcasm Ishwari 0 first 35 ms RTF 0.261
+sarcasm Ishwari 1 first 32 ms RTF 0.279
+sarcasm Ishwari 2 first 32 ms RTF 0.259
+mission Akshat 0 first 30 ms RTF 0.251
+mission Akshat 1 first 33 ms RTF 0.253
+mission Akshat 2 first 27 ms RTF 0.246
+anger Vasant 0 first 31 ms RTF 0.248
+anger Vasant 1 first 28 ms RTF 0.241
+anger Vasant 2 first 27 ms RTF 0.241
+fear Vrinda 0 first 30 ms RTF 0.241
+fear Vrinda 1 first 34 ms RTF 0.244
+fear Vrinda 2 first 27 ms RTF 0.239
+grief Abhay 0 first 29 ms RTF 0.238
+grief Abhay 1 first 28 ms RTF 0.237
+grief Abhay 2 first 27 ms RTF 0.239
+joy Charvi 0 first 28 ms RTF 0.239
+joy Charvi 1 first 27 ms RTF 0.242
+joy Charvi 2 first 31 ms RTF 0.243

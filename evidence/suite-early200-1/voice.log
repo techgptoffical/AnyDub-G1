@@ -1,0 +1,32 @@
+2026-11-27 22:13:19,088 INFO __main__: ======== Running on http://127.0.0.1:51843 ========
+(Press CTRL+C to quit)
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]Loading weights:   5%|▌         | 18/350 [00:00<00:01, 174.81it/s]Loading weights:  11%|█▏        | 40/350 [00:00<00:01, 194.35it/s]Loading weights:  17%|█▋        | 60/350 [00:00<00:02, 139.50it/s]Loading weights:  22%|██▏       | 76/350 [00:00<00:02, 129.11it/s]Loading weights:  26%|██▌       | 90/350 [00:00<00:02, 108.63it/s]Loading weights:  29%|██▉       | 102/350 [00:00<00:02, 106.84it/s]Loading weights:  39%|███▊      | 135/350 [00:00<00:01, 163.35it/s]Loading weights:  49%|████▊     | 170/350 [00:01<00:00, 206.86it/s]Loading weights: 100%|██████████| 350/350 [00:01<00:00, 330.99it/s]
+2026-11-27 22:15:01,381 INFO __main__: CUDA allocated 5673 MiB, reserved 6892 MiB (was 6892 MiB), peak reserved 10364 MiB
+2026-11-27 22:15:01,382 INFO maya3.server: model ready in 102.3 s
+2026-11-27 22:15:01,902 INFO maya3.server: h-b60bf98af30a4937 http lang=hi voice=Ritvik chars=7 ttfa_ms=42 audio_s=0.72 reason=aeos_argmax
+2026-11-27 22:16:39,080 INFO maya3.server: h-26042761ece24efa http lang=hi voice=Ritvik chars=29 ttfa_ms=193 audio_s=1.76 reason=aeos_argmax
+2026-11-27 22:16:41,318 INFO maya3.server: h-90a5ef1b4f74459b http lang=hi voice=Ishwari chars=22 ttfa_ms=44 audio_s=1.28 reason=aeos_argmax
+2026-11-27 22:16:44,813 INFO maya3.server: h-bca06401fbf54494 http lang=hi voice=Ritvik chars=34 ttfa_ms=40 audio_s=2.16 reason=aeos_argmax
+2026-11-27 22:16:47,485 INFO maya3.server: h-2f205d01719e420d http lang=hi voice=Ishwari chars=15 ttfa_ms=42 audio_s=1.28 reason=aeos_argmax
+2026-11-27 22:16:49,189 INFO maya3.server: h-7242846604a64b5d http lang=hi voice=Ishwari chars=21 ttfa_ms=32 audio_s=1.28 reason=aeos_argmax
+2026-11-27 22:16:53,458 INFO maya3.server: h-af686a96d5b04b17 http lang=hi voice=Ritvik chars=41 ttfa_ms=39 audio_s=2.40 reason=aeos_argmax
+2026-11-27 22:16:57,543 INFO maya3.server: h-f87a4518e76843b7 http lang=hi voice=Ishwari chars=37 ttfa_ms=34 audio_s=2.64 reason=aeos_argmax
+2026-11-27 22:17:05,449 INFO maya3.server: h-8fd5aa617afa4d44 http lang=hi voice=Ritvik chars=29 ttfa_ms=37 audio_s=1.76 reason=aeos_argmax
+2026-11-27 22:17:08,132 INFO maya3.server: h-f7254e3c638341fe http lang=hi voice=Ishwari chars=22 ttfa_ms=44 audio_s=1.28 reason=aeos_argmax
+2026-11-27 22:17:11,695 INFO maya3.server: h-43fd1176d89e453f http lang=hi voice=Ritvik chars=34 ttfa_ms=29 audio_s=2.16 reason=aeos_argmax
+2026-11-27 22:17:14,414 INFO maya3.server: h-5ccbd20569f34347 http lang=hi voice=Ishwari chars=15 ttfa_ms=31 audio_s=1.28 reason=aeos_argmax
+2026-11-27 22:17:16,232 INFO maya3.server: h-846c1420e81c40e2 http lang=hi voice=Ishwari chars=21 ttfa_ms=30 audio_s=1.28 reason=aeos_argmax
+2026-11-27 22:17:20,330 INFO maya3.server: h-82361a9809a44c07 http lang=hi voice=Ritvik chars=41 ttfa_ms=29 audio_s=2.40 reason=aeos_argmax
+2026-11-27 22:17:24,279 INFO maya3.server: h-96a77c7a86ce45d1 http lang=hi voice=Ishwari chars=37 ttfa_ms=32 audio_s=2.64 reason=aeos_argmax
+2026-11-27 22:17:32,217 INFO maya3.server: h-cea11156f4a34d38 http lang=hi voice=Ritvik chars=25 ttfa_ms=46 audio_s=1.60 reason=aeos_argmax
+2026-11-27 22:17:34,445 INFO maya3.server: h-5cf4cc922be446c3 http lang=hi voice=Ishwari chars=22 ttfa_ms=36 audio_s=1.28 reason=aeos_argmax
+2026-11-27 22:17:37,057 INFO maya3.server: h-caa93cc628d44ace http lang=hi voice=Ritvik chars=34 ttfa_ms=31 audio_s=2.16 reason=aeos_argmax
+2026-11-27 22:17:38,917 INFO maya3.server: h-ef2d386413a84f30 http lang=hi voice=Ishwari chars=15 ttfa_ms=34 audio_s=1.28 reason=aeos_argmax
+2026-11-27 22:17:40,529 INFO maya3.server: h-56eb74405ecd48a3 http lang=hi voice=Ishwari chars=21 ttfa_ms=36 audio_s=1.28 reason=aeos_argmax
+2026-11-27 22:17:43,611 INFO maya3.server: h-b7d85857f52c4a03 http lang=hi voice=Ritvik chars=41 ttfa_ms=34 audio_s=2.40 reason=aeos_argmax
+2026-11-27 22:17:46,617 INFO maya3.server: h-8e2d6a3105c54f80 http lang=hi voice=Ishwari chars=37 ttfa_ms=35 audio_s=2.64 reason=aeos_argmax
+2026-11-27 22:17:54,488 INFO maya3.server: h-a31b9264293e4628 http lang=hi voice=Ishwari chars=25 ttfa_ms=30 audio_s=1.76 reason=aeos_argmax
+2026-11-27 22:17:58,421 INFO maya3.server: h-c57048279d414912 http lang=hi voice=Ritvik chars=34 ttfa_ms=44 audio_s=2.16 reason=aeos_argmax
+2026-11-27 22:17:59,868 INFO maya3.server: h-1df1af152ae94cc1 http lang=hi voice=Ishwari chars=21 ttfa_ms=29 audio_s=1.28 reason=aeos_argmax
+2026-11-27 22:18:03,977 INFO maya3.server: h-5c0f76719dbd48a4 http lang=hi voice=Ritvik chars=42 ttfa_ms=32 audio_s=2.48 reason=aeos_argmax
+2026-11-27 22:18:07,958 INFO maya3.server: h-30a5c0738f1947a2 http lang=hi voice=Ishwari chars=37 ttfa_ms=43 audio_s=2.64 reason=aeos_argmax

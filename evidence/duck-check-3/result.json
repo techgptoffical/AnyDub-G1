@@ -1,0 +1,8 @@
+{
+  "rms_before": 4229.077719989177,
+  "rms_after": 845.8387942859547,
+  "ratio_db": -13.979161327025679,
+  "session_volume_after": 0.2,
+  "expected_db_if_post_volume": -13.979400086720375,
+  "capture_is_pre_volume": false
+}

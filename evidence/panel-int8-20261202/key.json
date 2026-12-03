@@ -1,0 +1,18 @@
+{
+  "urgent-warning-A.wav": "int8",
+  "urgent-warning-B.wav": "bf16",
+  "reassurance-A.wav": "bf16",
+  "reassurance-B.wav": "int8",
+  "sarcasm-A.wav": "int8",
+  "sarcasm-B.wav": "bf16",
+  "mission-A.wav": "int8",
+  "mission-B.wav": "bf16",
+  "anger-A.wav": "bf16",
+  "anger-B.wav": "int8",
+  "fear-A.wav": "bf16",
+  "fear-B.wav": "int8",
+  "grief-A.wav": "bf16",
+  "grief-B.wav": "int8",
+  "joy-A.wav": "int8",
+  "joy-B.wav": "bf16"
+}

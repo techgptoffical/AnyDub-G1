@@ -1,0 +1,19 @@
+0.04.119.469 I srv  llama_server: initializing ...
+0.04.119.492 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.04.304.789 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.04.353.934 I srv    load_model: loading model 'G:\AnyDub G1\GameDubAI2\assets\svara\model.gguf'
+0.31.880.903 I cmn          init: llama threadpool init, n_threads = 2
+0.33.953.965 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+0.34.233.256 I srv  server_run_i: model loaded
+0.34.237.298 I srv  server_on_li: listening on http://127.0.0.1:56112
+0.36.329.929 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.36.330.024 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.39.492.142 I slot print_timing: id  0 | task 0 | n_gen =    364, tg = 120.71 t/s, tg_3s = 121.04 t/s
+0.42.493.536 I slot print_timing: id  0 | task 0 | n_gen =    738, tg = 122.66 t/s, tg_3s = 124.61 t/s
+0.45.498.397 I slot print_timing: id  0 | task 0 | n_gen =   1107, tg = 122.71 t/s, tg_3s = 122.80 t/s
+0.46.252.394 I slot print_timing: id  0 | task 0 | prompt eval time =     154.28 ms /    16 tokens (    9.64 ms per token,   103.71 tokens per second)
+0.46.252.402 I slot print_timing: id  0 | task 0 |        eval time =    9767.46 ms /  1200 tokens (    8.15 ms per token,   122.75 tokens per second)
+0.46.252.405 I slot print_timing: id  0 | task 0 |       total time =    9921.74 ms /  1216 tokens
+0.46.252.407 I slot print_timing: id  0 | task 0 |    graphs reused =       1195
+0.46.252.410 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.46.253.848 I slot      release: id  0 | task 0 | stop processing: n_tokens = 1215, truncated = 0

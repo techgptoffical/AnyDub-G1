@@ -1,0 +1,388 @@
+{"t": 35086.7470821, "stage": "loading", "game": "replay-suite", "mode": "gpu", "sink": "device", "cache_enabled": false, "wall_time": 1795793159.8569915, "mt_model": null, "maya_capacity": 512, "maya_depth_dtype": null, "maya_inline_rows": 64}
+{"t": 35374.905877, "stage": "ready", "load_ms": 288158.44469999865}
+{"t": 35374.9682323, "stage": "replay_clock", "epoch": 35374.9682233, "repeat": 1}
+{"t": 35375.0769074, "stage": "resources", "rss_mib": 200.43359375, "cpu_percent": 14.3, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 88.67819999839412}
+{"t": 35376.1797633, "stage": "detected", "source_start": 35376.0882233, "id": "line-000001"}
+{"t": 35376.7961725, "stage": "partial", "text": "WAIT", "id": "line-000001"}
+{"t": 35377.1152529, "stage": "partial", "text": "WAIT FOR ME", "id": "line-000001"}
+{"t": 35377.1154018, "stage": "resources", "rss_mib": 204.8203125, "cpu_percent": 9.2, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 27.171700003673322}
+{"t": 35377.4471841, "stage": "partial", "text": "WAIT FOR ME BY THE", "id": "line-000001"}
+{"t": 35377.6310619, "stage": "speculate", "text": "WAIT FOR ME BY THE", "id": "line-000001"}
+{"t": 35377.7569058, "stage": "partial", "text": "WAIT FOR ME BY THE BRI", "id": "line-000001"}
+{"t": 35377.9064976, "stage": "recognized", "english": "WAIT FOR ME BY THE BRIDGE", "source_start": 35376.0882233, "source_end": 35377.488223299995, "id": "line-000001"}
+{"t": 35377.9066618, "stage": "queued", "backlog": 1, "id": "line-000001"}
+{"t": 35378.0826757, "stage": "identified", "speaker": "1", "voice": "Ritvik", "similarity": null, "id": "line-000001"}
+{"t": 35379.1285634, "stage": "resources", "rss_mib": 213.37109375, "cpu_percent": 13.3, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 0.3366999994614157}
+{"t": 35379.269506, "stage": "detected", "source_start": 35379.2282233, "id": "line-000002"}
+{"t": 35379.9459682, "stage": "partial", "text": "THERE ARE", "id": "line-000002"}
+{"t": 35380.2622914, "stage": "partial", "text": "THERE ARE THREE", "id": "line-000002"}
+{"t": 35380.587604, "stage": "partial", "text": "THERE ARE THREE PEOPLE", "id": "line-000002"}
+{"t": 35380.9001909, "stage": "partial", "text": "THERE ARE THREE PEOPLE IN THE", "id": "line-000002"}
+{"t": 35380.989341, "stage": "speculate", "text": "THERE ARE THREE PEOPLE IN THE", "id": "line-000002"}
+{"t": 35381.1492038, "stage": "resources", "rss_mib": 213.703125, "cpu_percent": 15.4, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 0.9757999982684846}
+{"t": 35381.2316879, "stage": "partial", "text": "THERE ARE THREE PEOPLE IN THE CAR", "id": "line-000002"}
+{"t": 35381.2693721, "stage": "recognized", "english": "THERE ARE THREE PEOPLE IN THE CAR", "source_start": 35379.2282233, "source_end": 35380.848223299996, "id": "line-000002"}
+{"t": 35381.269537, "stage": "queued", "backlog": 1, "id": "line-000002"}
+{"t": 35382.5213525, "stage": "translated", "hindi": "पुल के पास मेरा इंतज़ार करना।", "id": "line-000001"}
+{"t": 35382.6293268, "stage": "detected", "source_start": 35382.5882233, "id": "line-000003"}
+{"t": 35382.6480117, "stage": "first_tts_chunk", "elapsed_ms": 126.61089999892283, "id": "line-000001"}
+{"t": 35382.6497912, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000001"}
+{"t": 35383.1698348, "stage": "resources", "rss_mib": 214.1171875, "cpu_percent": 10.9, "backlog": 1, "playback_pending": 0, "ingest_lag_ms": 1.6082999977516006}
+{"t": 35383.2431659, "stage": "synthesized", "rtf": 0.4100922159068432, "stop_reason": "aeos_argmax", "id": "line-000001"}
+{"t": 35383.3017055, "stage": "partial", "text": "I LEFT", "id": "line-000003"}
+{"t": 35383.4319048, "stage": "identified", "speaker": "2", "voice": "Ishwari", "similarity": 0.1689615696668625, "id": "line-000002"}
+{"t": 35383.6265801, "stage": "partial", "text": "I LEFT THE", "id": "line-000003"}
+{"t": 35383.9603283, "stage": "partial", "text": "I LEFT THE KEYS", "id": "line-000003"}
+{"t": 35384.2654065, "stage": "partial", "text": "I LEFT THE KEYS ON THE", "id": "line-000003"}
+{"t": 35384.4014776, "stage": "completed", "first_voiced": 35382.66125333334, "playback_end": 35384.421389400006, "source_start": 35376.0882233, "source_end": 35377.488223299995, "onset_ms": 6573.030033338, "post_end_ms": 5173.030033343821, "completion_delay_ms": 6933.166100010567, "underruns": 0, "sink": "device", "id": "line-000001"}
+{"t": 35384.583321, "stage": "recognized", "english": "I LEFT THE KEYS ON THE TABLE", "source_start": 35382.5882233, "source_end": 35384.128223299995, "id": "line-000003"}
+{"t": 35384.583499, "stage": "queued", "backlog": 1, "id": "line-000003"}
+{"t": 35385.1891538, "stage": "resources", "rss_mib": 214.39453125, "cpu_percent": 17.8, "backlog": 1, "playback_pending": 0, "ingest_lag_ms": 0.9249000035924833}
+{"t": 35385.9299277, "stage": "detected", "source_start": 35385.8882233, "id": "line-000004"}
+{"t": 35386.4497934, "stage": "translated", "hindi": "गाड़ी में तीन लोग हैं।", "id": "line-000002"}
+{"t": 35386.5110535, "stage": "first_tts_chunk", "elapsed_ms": 61.18859999696724, "id": "line-000002"}
+{"t": 35386.5112749, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000002"}
+{"t": 35386.5994838, "stage": "partial", "text": "KEEP", "id": "line-000004"}
+{"t": 35386.9295851, "stage": "partial", "text": "KEEP YOUR", "id": "line-000004"}
+{"t": 35386.9925678, "stage": "synthesized", "rtf": 0.42398554687110845, "stop_reason": "aeos_argmax", "id": "line-000002"}
+{"t": 35387.045701, "stage": "identified", "speaker": "1", "voice": "Ritvik", "similarity": 0.7625906467437744, "id": "line-000003"}
+{"t": 35387.1898352, "stage": "resources", "rss_mib": 214.8203125, "cpu_percent": 10.9, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.6079000019817609}
+{"t": 35387.2429592, "stage": "partial", "text": "KEEP YOUR VOICE", "id": "line-000004"}
+{"t": 35387.3497795, "stage": "speculate", "text": "KEEP YOUR VOICE", "id": "line-000004"}
+{"t": 35387.5634996, "stage": "partial", "text": "KEEP YOUR VOICE DOWN", "id": "line-000004"}
+{"t": 35387.6219834, "stage": "recognized", "english": "KEEP YOUR VOICE DOWN", "source_start": 35385.8882233, "source_end": 35387.2082233, "id": "line-000004"}
+{"t": 35387.6221392, "stage": "queued", "backlog": 1, "id": "line-000004"}
+{"t": 35387.7876905, "stage": "completed", "first_voiced": 35386.53085093334, "playback_end": 35387.8075696, "source_start": 35379.2282233, "source_end": 35380.848223299996, "onset_ms": 7302.6276333403075, "post_end_ms": 5682.627633344964, "completion_delay_ms": 6959.3463000055635, "underruns": 0, "sink": "device", "id": "line-000002"}
+{"t": 35387.9893479, "stage": "detected", "source_start": 35387.9482233, "id": "line-000005"}
+{"t": 35388.6657086, "stage": "partial", "text": "THEY CAN", "id": "line-000005"}
+{"t": 35389.0097178, "stage": "partial", "text": "THEY CAN HEAR", "id": "line-000005"}
+{"t": 35389.2147742, "stage": "resources", "rss_mib": 214.83203125, "cpu_percent": 16.9, "backlog": 1, "playback_pending": 0, "ingest_lag_ms": 6.545000000623986}
+{"t": 35389.3274204, "stage": "partial", "text": "THEY CAN HEAR US", "id": "line-000005"}
+{"t": 35389.4032037, "stage": "recognized", "english": "THEY CAN HEAR US", "source_start": 35387.9482233, "source_end": 35388.9682233, "id": "line-000005"}
+{"t": 35389.4034715, "stage": "queued", "backlog": 2, "id": "line-000005"}
+{"t": 35389.8532827, "stage": "translated", "hindi": "मैंने चाबियाँ टेबल पर छोड़ दी हैं।", "id": "line-000003"}
+{"t": 35389.9855439, "stage": "first_tts_chunk", "elapsed_ms": 132.20949999958975, "id": "line-000003"}
+{"t": 35389.985819, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000003"}
+{"t": 35390.7300649, "stage": "detected", "source_start": 35390.6882233, "id": "line-000006"}
+{"t": 35390.7345752, "stage": "synthesized", "rtf": 0.40798171296248453, "stop_reason": "aeos_argmax", "id": "line-000003"}
+{"t": 35390.7919919, "stage": "identified", "speaker": "2", "voice": "Ishwari", "similarity": 0.6762970685958862, "id": "line-000004"}
+{"t": 35391.2303209, "stage": "resources", "rss_mib": 214.84375, "cpu_percent": 9.3, "backlog": 1, "playback_pending": 0, "ingest_lag_ms": 2.091200000431854}
+{"t": 35391.4118667, "stage": "partial", "text": "OPENED", "id": "line-000006"}
+{"t": 35391.730447, "stage": "partial", "text": "OPENED THE DOOR", "id": "line-000006"}
+{"t": 35392.0419266, "stage": "partial", "text": "OPENED THE DOOR WHEN I", "id": "line-000006"}
+{"t": 35392.1413004, "stage": "completed", "first_voiced": 35389.99779123334, "playback_end": 35392.16114710001, "source_start": 35382.5882233, "source_end": 35384.128223299995, "onset_ms": 7409.5679333404405, "post_end_ms": 5869.567933346843, "completion_delay_ms": 8032.923800012213, "underruns": 0, "sink": "device", "id": "line-000003"}
+{"t": 35392.3641978, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU", "id": "line-000006"}
+{"t": 35392.683159, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU THE S", "id": "line-000006"}
+{"t": 35393.0070821, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL", "id": "line-000006"}
+{"t": 35393.0873443, "stage": "recognized", "english": "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL", "source_start": 35390.6882233, "source_end": 35392.668223299996, "id": "line-000006"}
+{"t": 35393.0876249, "stage": "queued", "backlog": 2, "id": "line-000006"}
+{"t": 35393.2489353, "stage": "resources", "rss_mib": 217.5859375, "cpu_percent": 20.2, "backlog": 2, "playback_pending": 0, "ingest_lag_ms": 0.7088000024668868}
+{"t": 35393.4286635, "stage": "translated", "hindi": "आवाज़ धीमी रखो।", "id": "line-000004"}
+{"t": 35393.4823256, "stage": "first_tts_chunk", "elapsed_ms": 53.60839999775635, "id": "line-000004"}
+{"t": 35393.4825607, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000004"}
+{"t": 35393.8764251, "stage": "synthesized", "rtf": 0.3497706250016108, "stop_reason": "aeos_argmax", "id": "line-000004"}
+{"t": 35393.9652807, "stage": "identified", "speaker": "2", "voice": "Ishwari", "similarity": 0.7742010354995728, "id": "line-000005"}
+{"t": 35394.469624, "stage": "detected", "source_start": 35394.4282233, "id": "line-000007"}
+{"t": 35394.7617411, "stage": "completed", "first_voiced": 35393.500642833336, "playback_end": 35394.7815054, "source_start": 35385.8882233, "source_end": 35387.2082233, "onset_ms": 7612.419533339562, "post_end_ms": 6292.419533339853, "completion_delay_ms": 7573.282100005599, "underruns": 0, "sink": "device", "id": "line-000004"}
+{"t": 35395.1508693, "stage": "partial", "text": "WE HAVE", "id": "line-000007"}
+{"t": 35395.2492585, "stage": "resources", "rss_mib": 217.58984375, "cpu_percent": 4.7, "backlog": 1, "playback_pending": 0, "ingest_lag_ms": 1.0294999997131522}
+{"t": 35395.480697, "stage": "partial", "text": "WE HAVE TO", "id": "line-000007"}
+{"t": 35395.7148874, "stage": "translated", "hindi": "वो हमें सुन सकते हैं।", "id": "line-000005"}
+{"t": 35395.7517974, "stage": "first_tts_chunk", "elapsed_ms": 36.80180000083055, "id": "line-000005"}
+{"t": 35395.7521442, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000005"}
+{"t": 35395.7872073, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE", "id": "line-000007"}
+{"t": 35396.1036482, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE", "id": "line-000007"}
+{"t": 35396.1464449, "stage": "synthesized", "rtf": 0.3370689062535348, "stop_reason": "aeos_argmax", "id": "line-000005"}
+{"t": 35396.220937, "stage": "identified", "speaker": "1", "voice": "Ritvik", "similarity": 0.8572220206260681, "id": "line-000006"}
+{"t": 35396.4278367, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN", "id": "line-000007"}
+{"t": 35396.7413302, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN COMES", "id": "line-000007"}
+{"t": 35396.7415577, "stage": "speculate", "text": "WE HAVE TO LEAVE BEFORE THE SUN COMES", "id": "line-000007"}
+{"t": 35397.0253859, "stage": "recognized", "english": "WE HAVE TO LEAVE BEFORE THE SUN COMES UP", "source_start": 35394.4282233, "source_end": 35396.5682233, "id": "line-000007"}
+{"t": 35397.0255772, "stage": "queued", "backlog": 1, "id": "line-000007"}
+{"t": 35397.0323803, "stage": "completed", "first_voiced": 35395.77108923334, "playback_end": 35397.052268800006, "source_start": 35387.9482233, "source_end": 35388.9682233, "onset_ms": 7822.865933339926, "post_end_ms": 6802.865933343128, "completion_delay_ms": 8084.045500007051, "underruns": 0, "sink": "device", "id": "line-000005"}
+{"t": 35397.2697038, "stage": "resources", "rss_mib": 217.59375, "cpu_percent": 19.4, "backlog": 1, "playback_pending": 0, "ingest_lag_ms": 1.4764000047580335}
+{"t": 35398.7712083, "stage": "translated", "hindi": "जैसे ही मैं इशारा करूँ, दरवाज़ा खोल देना।", "id": "line-000006"}
+{"t": 35398.8256952, "stage": "first_tts_chunk", "elapsed_ms": 54.316799993102904, "id": "line-000006"}
+{"t": 35398.8260563, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000006"}
+{"t": 35399.2699818, "stage": "resources", "rss_mib": 217.59375, "cpu_percent": 1.6, "backlog": 1, "playback_pending": 0, "ingest_lag_ms": 1.7537999997148286}
+{"t": 35399.6388007, "stage": "synthesized", "rtf": 0.3614253749977555, "stop_reason": "aeos_argmax", "id": "line-000006"}
+{"t": 35399.7391491, "stage": "identified", "speaker": "2", "voice": "Ishwari", "similarity": 0.8594548106193542, "id": "line-000007"}
+{"t": 35401.2220795, "stage": "completed", "first_voiced": 35398.841225133336, "playback_end": 35401.2416862, "source_start": 35390.6882233, "source_end": 35392.668223299996, "onset_ms": 8153.00183333602, "post_end_ms": 6173.001833340095, "completion_delay_ms": 8573.462900007144, "underruns": 0, "sink": "device", "id": "line-000006"}
+{"t": 35401.2890131, "stage": "resources", "rss_mib": 217.6015625, "cpu_percent": 3.8, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 0.7840000002761367}
+{"t": 35402.2897437, "stage": "detected", "source_start": 35402.2482233, "id": "line-000008"}
+{"t": 35403.309421, "stage": "resources", "rss_mib": 217.59765625, "cpu_percent": 7.8, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.1921000009169798}
+{"t": 35404.257529, "stage": "partial", "text": "WAIT FOR", "id": "line-000008"}
+{"t": 35404.5833617, "stage": "partial", "text": "WAIT FOR ME", "id": "line-000008"}
+{"t": 35404.8187274, "stage": "translated", "hindi": "सूरज निकलने से पहले हमें निकलना होगा।", "id": "line-000007"}
+{"t": 35404.8719496, "stage": "first_tts_chunk", "elapsed_ms": 53.152200001932215, "id": "line-000007"}
+{"t": 35404.8723326, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000007"}
+{"t": 35404.8982154, "stage": "partial", "text": "WAIT FOR ME BY THE B", "id": "line-000008"}
+{"t": 35405.1983734, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE", "id": "line-000008"}
+{"t": 35405.3286923, "stage": "resources", "rss_mib": 217.6015625, "cpu_percent": 14.7, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 0.4656000059912908}
+{"t": 35405.7570627, "stage": "synthesized", "rtf": 0.35540291666731, "stop_reason": "aeos_argmax", "id": "line-000007"}
+{"t": 35407.1136483, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE", "id": "line-000008"}
+{"t": 35407.3294324, "stage": "resources", "rss_mib": 217.62109375, "cpu_percent": 10.9, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.206000004895031}
+{"t": 35407.4365636, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE", "id": "line-000008"}
+{"t": 35407.5119606, "stage": "completed", "first_voiced": 35404.89122363334, "playback_end": 35407.531887200006, "source_start": 35394.4282233, "source_end": 35396.5682233, "onset_ms": 10463.000333344098, "post_end_ms": 8323.00033334468, "completion_delay_ms": 10963.663900009124, "underruns": 0, "sink": "device", "id": "line-000007"}
+{"t": 35407.7524294, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE", "id": "line-000008"}
+{"t": 35408.0830992, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN", "id": "line-000008"}
+{"t": 35408.3929928, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR", "id": "line-000008"}
+{"t": 35409.3612823, "stage": "resources", "rss_mib": 217.6328125, "cpu_percent": 10.0, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 33.053200004796956}
+{"t": 35410.6328686, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT", "id": "line-000008"}
+{"t": 35410.9550055, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KE", "id": "line-000008"}
+{"t": 35411.2728069, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON", "id": "line-000008"}
+{"t": 35411.3694052, "stage": "resources", "rss_mib": 217.64453125, "cpu_percent": 14.0, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.1788000015076245}
+{"t": 35411.5977345, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE", "id": "line-000008"}
+{"t": 35413.3892908, "stage": "resources", "rss_mib": 217.66015625, "cpu_percent": 10.9, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.064200002001598}
+{"t": 35413.8349215, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP", "id": "line-000008"}
+{"t": 35414.1533095, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR", "id": "line-000008"}
+{"t": 35414.4750292, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE", "id": "line-000008"}
+{"t": 35414.7934378, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN", "id": "line-000008"}
+{"t": 35415.3895533, "stage": "resources", "rss_mib": 217.6640625, "cpu_percent": 10.2, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.3252999965334307}
+{"t": 35416.0769461, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN", "id": "line-000008"}
+{"t": 35416.3951536, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US", "id": "line-000008"}
+{"t": 35417.4101789, "stage": "resources", "rss_mib": 217.625, "cpu_percent": 10.9, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.9523000050685364}
+{"t": 35418.64041, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN", "id": "line-000008"}
+{"t": 35418.9612358, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR", "id": "line-000008"}
+{"t": 35419.3044911, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN", "id": "line-000008"}
+{"t": 35419.4295165, "stage": "resources", "rss_mib": 217.6484375, "cpu_percent": 16.9, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.289399999659508}
+{"t": 35419.6021194, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE", "id": "line-000008"}
+{"t": 35419.9231301, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE", "id": "line-000008"}
+{"t": 35420.2591626, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL", "id": "line-000008"}
+{"t": 35421.4495468, "stage": "resources", "rss_mib": 217.671875, "cpu_percent": 13.2, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.3202000013552602}
+{"t": 35422.1541086, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE", "id": "line-000008"}
+{"t": 35422.4743922, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE", "id": "line-000008"}
+{"t": 35422.7923176, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE", "id": "line-000008"}
+{"t": 35423.1166544, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE BEFORE", "id": "line-000008"}
+{"t": 35423.4359552, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE BEFORE THE", "id": "line-000008"}
+{"t": 35423.4693687, "stage": "resources", "rss_mib": 217.6953125, "cpu_percent": 11.6, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.1416999954963098}
+{"t": 35423.7705581, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE BEFORE THE SUN", "id": "line-000008"}
+{"t": 35424.0878229, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE BEFORE THE SUN COMES", "id": "line-000008"}
+{"t": 35424.4121305, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE BEFORE THE SUN COMES UP", "id": "line-000008"}
+{"t": 35425.4887855, "stage": "resources", "rss_mib": 217.71875, "cpu_percent": 13.2, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 0.5591999983880664}
+{"t": 35426.7689962, "stage": "speculate", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE BEFORE THE SUN COMES UP", "id": "line-000008"}
+{"t": 35427.042883, "stage": "recognized", "english": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE BEFORE THE SUN COMES UP", "source_start": 35402.2482233, "source_end": 35426.628223299995, "id": "line-000008"}
+{"t": 35427.0429954, "stage": "queued", "backlog": 1, "id": "line-000008"}
+{"t": 35427.2501503, "stage": "identified", "speaker": "1", "voice": "Ritvik", "similarity": 0.689677357673645, "id": "line-000008"}
+{"t": 35427.4890769, "stage": "resources", "rss_mib": 229.71484375, "cpu_percent": 21.9, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 0.8483000023989002}
+{"t": 35429.5094999, "stage": "resources", "rss_mib": 229.71484375, "cpu_percent": 2.3, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.2722000069334167}
+{"t": 35430.6895488, "stage": "detected", "source_start": 35430.6482233, "id": "line-000009"}
+{"t": 35431.3691456, "stage": "partial", "text": "WAIT", "id": "line-000009"}
+{"t": 35431.5096954, "stage": "resources", "rss_mib": 229.70703125, "cpu_percent": 9.4, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.4680000062799077}
+{"t": 35431.6853541, "stage": "partial", "text": "WAIT FOR ME", "id": "line-000009"}
+{"t": 35432.0112806, "stage": "partial", "text": "WAIT FOR ME BY THE", "id": "line-000009"}
+{"t": 35432.3222836, "stage": "partial", "text": "WAIT FOR ME BY THE BRI", "id": "line-000009"}
+{"t": 35432.4443629, "stage": "recognized", "english": "WAIT FOR ME BY THE BRIDGE", "source_start": 35430.6482233, "source_end": 35432.028223299996, "id": "line-000009"}
+{"t": 35432.4445611, "stage": "queued", "backlog": 1, "id": "line-000009"}
+{"t": 35432.8291524, "stage": "detected", "source_start": 35432.7882233, "id": "line-000010"}
+{"t": 35433.5110223, "stage": "partial", "text": "THERE ARE", "id": "line-000010"}
+{"t": 35433.5113101, "stage": "resources", "rss_mib": 229.703125, "cpu_percent": 19.5, "backlog": 1, "playback_pending": 0, "ingest_lag_ms": 43.08219999482389}
+{"t": 35433.8312205, "stage": "partial", "text": "THERE ARE THREE", "id": "line-000010"}
+{"t": 35434.1502443, "stage": "partial", "text": "THERE ARE THREE PEOPLE", "id": "line-000010"}
+{"t": 35434.4707759, "stage": "partial", "text": "THERE ARE THREE PEOPLE IN THE", "id": "line-000010"}
+{"t": 35434.7900869, "stage": "partial", "text": "THERE ARE THREE PEOPLE IN THE CAR", "id": "line-000010"}
+{"t": 35434.8214991, "stage": "recognized", "english": "THERE ARE THREE PEOPLE IN THE CAR", "source_start": 35432.7882233, "source_end": 35434.40822329999, "id": "line-000010"}
+{"t": 35434.8217538, "stage": "queued", "backlog": 2, "id": "line-000010"}
+{"t": 35435.1889299, "stage": "detected", "source_start": 35435.1482233, "id": "line-000011"}
+{"t": 35435.5483497, "stage": "resources", "rss_mib": 229.7109375, "cpu_percent": 20.0, "backlog": 2, "playback_pending": 0, "ingest_lag_ms": 40.119300003862}
+{"t": 35435.8698631, "stage": "partial", "text": "I LEFT", "id": "line-000011"}
+{"t": 35436.1884664, "stage": "partial", "text": "I LEFT THE", "id": "line-000011"}
+{"t": 35436.5059251, "stage": "partial", "text": "I LEFT THE KEYS", "id": "line-000011"}
+{"t": 35436.8236774, "stage": "partial", "text": "I LEFT THE KEYS ON THE", "id": "line-000011"}
+{"t": 35437.1605942, "stage": "recognized", "english": "I LEFT THE KEYS ON THE TABLE", "source_start": 35435.1482233, "source_end": 35436.68822329999, "id": "line-000011"}
+{"t": 35437.1608253, "stage": "queued", "backlog": 3, "id": "line-000011"}
+{"t": 35437.4897783, "stage": "detected", "source_start": 35437.4482233, "id": "line-000012"}
+{"t": 35437.549471, "stage": "resources", "rss_mib": 229.71484375, "cpu_percent": 18.8, "backlog": 3, "playback_pending": 0, "ingest_lag_ms": 1.244600000500213}
+{"t": 35437.7144389, "stage": "speculation", "reused": true, "id": "line-000008"}
+{"t": 35437.7144835, "stage": "translated", "hindi": "वहाँ पुल पर मेरा इंतज़ार करना। गाड़ी में तीन लोग हैं। मैंने चाबियाँ मेज़ पर छोड़ दी हैं। आवाज़ धीमी रखना, वे सुन सकते हैं। जब मैं इशारा करूँ, दरवाज़ा खोलना। हमें सूरज निकलने से पहले निकलना होगा।", "id": "line-000008"}
+{"t": 35437.7683633, "stage": "first_tts_chunk", "elapsed_ms": 53.85450000176206, "id": "line-000008"}
+{"t": 35437.7685792, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000008"}
+{"t": 35438.1595698, "stage": "partial", "text": "KEEP", "id": "line-000012"}
+{"t": 35438.4834633, "stage": "partial", "text": "KEEP YOUR", "id": "line-000012"}
+{"t": 35438.7968568, "stage": "partial", "text": "KEEP YOUR VOICE", "id": "line-000012"}
+{"t": 35439.1197665, "stage": "partial", "text": "KEEP YOUR VOICE DOWN", "id": "line-000012"}
+{"t": 35439.1807563, "stage": "recognized", "english": "KEEP YOUR VOICE DOWN", "source_start": 35437.4482233, "source_end": 35438.768223299994, "id": "line-000012"}
+{"t": 35439.1809317, "stage": "queued", "backlog": 4, "id": "line-000012"}
+{"t": 35439.5489484, "stage": "detected", "source_start": 35439.5082233, "id": "line-000013"}
+{"t": 35439.568657, "stage": "resources", "rss_mib": 230.44140625, "cpu_percent": 15.4, "backlog": 4, "playback_pending": 0, "ingest_lag_ms": 0.43080000294139564}
+{"t": 35440.2242078, "stage": "partial", "text": "THEY CAN", "id": "line-000013"}
+{"t": 35440.5377701, "stage": "partial", "text": "THEY CAN HEAR", "id": "line-000013"}
+{"t": 35440.8586854, "stage": "partial", "text": "THEY CAN HEAR US", "id": "line-000013"}
+{"t": 35440.9381606, "stage": "recognized", "english": "THEY CAN HEAR US", "source_start": 35439.5082233, "source_end": 35440.528223299996, "id": "line-000013"}
+{"t": 35440.9383331, "stage": "queued", "backlog": 5, "id": "line-000013"}
+{"t": 35441.2891489, "stage": "detected", "source_start": 35441.2482233, "id": "line-000014"}
+{"t": 35441.5695438, "stage": "resources", "rss_mib": 231.1640625, "cpu_percent": 11.7, "backlog": 5, "playback_pending": 0, "ingest_lag_ms": 1.3170999995782036}
+{"t": 35441.9494273, "stage": "synthesized", "rtf": 0.3113905220588469, "stop_reason": "aeos_argmax", "id": "line-000008"}
+{"t": 35441.9600929, "stage": "partial", "text": "OPENED", "id": "line-000014"}
+{"t": 35442.0717865, "stage": "identified", "speaker": "1", "voice": "Ritvik", "similarity": 0.9178396463394165, "id": "line-000009"}
+{"t": 35442.2820955, "stage": "partial", "text": "OPENED THE DOOR", "id": "line-000014"}
+{"t": 35442.5983188, "stage": "partial", "text": "OPENED THE DOOR WHEN I", "id": "line-000014"}
+{"t": 35442.9195505, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU", "id": "line-000014"}
+{"t": 35443.2523402, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU THE S", "id": "line-000014"}
+{"t": 35443.5662777, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL", "id": "line-000014"}
+{"t": 35443.5897, "stage": "resources", "rss_mib": 233.140625, "cpu_percent": 16.3, "backlog": 4, "playback_pending": 0, "ingest_lag_ms": 1.4710000000195573}
+{"t": 35443.6475271, "stage": "recognized", "english": "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL", "source_start": 35441.2482233, "source_end": 35443.22822329999, "id": "line-000014"}
+{"t": 35443.6477201, "stage": "queued", "backlog": 5, "id": "line-000014"}
+{"t": 35444.0297042, "stage": "detected", "source_start": 35443.988223299995, "id": "line-000015"}
+{"t": 35444.2607163, "stage": "translated", "hindi": "पुल के पास मेरा इंतज़ार करना।", "id": "line-000009"}
+{"t": 35444.3075575, "stage": "first_tts_chunk", "elapsed_ms": 46.70780000014929, "id": "line-000009"}
+{"t": 35444.6980037, "stage": "partial", "text": "WE HAVE", "id": "line-000015"}
+{"t": 35444.899065, "stage": "synthesized", "rtf": 0.3626211931821837, "stop_reason": "aeos_argmax", "id": "line-000009"}
+{"t": 35444.9637801, "stage": "identified", "speaker": "2", "voice": "Ishwari", "similarity": 0.9005382061004639, "id": "line-000010"}
+{"t": 35445.0198564, "stage": "partial", "text": "WE HAVE TO", "id": "line-000015"}
+{"t": 35445.3435487, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE", "id": "line-000015"}
+{"t": 35445.5899769, "stage": "resources", "rss_mib": 231.98046875, "cpu_percent": 18.0, "backlog": 4, "playback_pending": 1, "ingest_lag_ms": 1.7503000021679322}
+{"t": 35445.6673238, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE", "id": "line-000015"}
+{"t": 35445.9850195, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN", "id": "line-000015"}
+{"t": 35446.3053126, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN COMES", "id": "line-000015"}
+{"t": 35446.5810916, "stage": "recognized", "english": "WE HAVE TO LEAVE BEFORE THE SUN COMES UP", "source_start": 35443.988223299995, "source_end": 35446.128223299995, "id": "line-000015"}
+{"t": 35446.5816204, "stage": "queued", "backlog": 5, "id": "line-000015"}
+{"t": 35446.8056589, "stage": "translated", "hindi": "गाड़ी में तीन लोग हैं।", "id": "line-000010"}
+{"t": 35446.8381632, "stage": "first_tts_chunk", "elapsed_ms": 32.46219999709865, "id": "line-000010"}
+{"t": 35447.2184006, "stage": "synthesized", "rtf": 0.32242085937355114, "stop_reason": "aeos_argmax", "id": "line-000010"}
+{"t": 35447.3383724, "stage": "identified", "speaker": "1", "voice": "Ritvik", "similarity": 0.8930003046989441, "id": "line-000011"}
+{"t": 35447.6087874, "stage": "resources", "rss_mib": 231.99609375, "cpu_percent": 15.5, "backlog": 4, "playback_pending": 2, "ingest_lag_ms": 0.5596000014338638}
+{"t": 35449.609262, "stage": "resources", "rss_mib": 231.99609375, "cpu_percent": 1.6, "backlog": 4, "playback_pending": 2, "ingest_lag_ms": 1.034500001405831}
+{"t": 35449.6915072, "stage": "translated", "hindi": "मैंने चाबियाँ टेबल पर छोड़ दी हैं।", "id": "line-000011"}
+{"t": 35449.7384876, "stage": "first_tts_chunk", "elapsed_ms": 46.93450000195298, "id": "line-000011"}
+{"t": 35450.4448785, "stage": "synthesized", "rtf": 0.3487613425932068, "stop_reason": "aeos_argmax", "id": "line-000011"}
+{"t": 35450.5450305, "stage": "identified", "speaker": "2", "voice": "Ishwari", "similarity": 0.8530082702636719, "id": "line-000012"}
+{"t": 35451.3588264, "stage": "completed", "first_voiced": 35437.77879653334, "playback_end": 35451.3787069, "source_start": 35402.2482233, "source_end": 35426.628223299995, "onset_ms": 35530.5732333436, "post_end_ms": 11150.573233346222, "completion_delay_ms": 24750.48360000801, "underruns": 0, "sink": "device", "id": "line-000008"}
+{"t": 35451.359012, "stage": "playback_submitted", "sink": "device", "pending": 2, "id": "line-000009"}
+{"t": 35451.6298741, "stage": "resources", "rss_mib": 232.00390625, "cpu_percent": 4.6, "backlog": 3, "playback_pending": 2, "ingest_lag_ms": 1.6459000002942044}
+{"t": 35451.9703852, "stage": "detected", "source_start": 35451.9282233, "id": "line-000016"}
+{"t": 35452.1092261, "stage": "translated", "hindi": "आवाज़ धीमी रखना।", "id": "line-000012"}
+{"t": 35452.1418298, "stage": "first_tts_chunk", "elapsed_ms": 32.54200000083074, "id": "line-000012"}
+{"t": 35452.5622308, "stage": "synthesized", "rtf": 0.31454298611303483, "stop_reason": "aeos_argmax", "id": "line-000012"}
+{"t": 35452.6145447, "stage": "identified", "speaker": "2", "voice": "Ishwari", "similarity": 0.8581595420837402, "id": "line-000013"}
+{"t": 35452.6422409, "stage": "partial", "text": "WAIT", "id": "line-000016"}
+{"t": 35452.9716106, "stage": "partial", "text": "WAIT FOR ME", "id": "line-000016"}
+{"t": 35453.1201808, "stage": "completed", "first_voiced": 35451.37922143334, "playback_end": 35453.140096300005, "source_start": 35430.6482233, "source_end": 35432.028223299996, "onset_ms": 20730.99813333829, "post_end_ms": 19350.99813334091, "completion_delay_ms": 21111.873000008927, "underruns": 0, "sink": "device", "id": "line-000009"}
+{"t": 35453.1202691, "stage": "playback_submitted", "sink": "device", "pending": 2, "id": "line-000010"}
+{"t": 35453.2958368, "stage": "partial", "text": "WAIT FOR ME BY THE", "id": "line-000016"}
+{"t": 35453.6104235, "stage": "partial", "text": "WAIT FOR ME BY THE BRI", "id": "line-000016"}
+{"t": 35453.6489484, "stage": "resources", "rss_mib": 232.00390625, "cpu_percent": 15.5, "backlog": 2, "playback_pending": 2, "ingest_lag_ms": 0.7166999971377659}
+{"t": 35453.7547131, "stage": "recognized", "english": "WAIT FOR ME BY THE BRIDGE", "source_start": 35451.9282233, "source_end": 35453.32822329999, "id": "line-000016"}
+{"t": 35453.7550382, "stage": "queued", "backlog": 3, "id": "line-000016"}
+{"t": 35454.1090767, "stage": "detected", "source_start": 35454.0682233, "id": "line-000017"}
+{"t": 35454.4002329, "stage": "completed", "first_voiced": 35453.14194483334, "playback_end": 35454.420130000006, "source_start": 35432.7882233, "source_end": 35434.40822329999, "onset_ms": 20353.72153334174, "post_end_ms": 18733.721533346397, "completion_delay_ms": 20011.906700012332, "underruns": 0, "sink": "device", "id": "line-000010"}
+{"t": 35454.4004015, "stage": "playback_submitted", "sink": "device", "pending": 1, "id": "line-000011"}
+{"t": 35454.4698779, "stage": "translated", "hindi": "वो हमें सुन सकते हैं।", "id": "line-000013"}
+{"t": 35454.5037307, "stage": "first_tts_chunk", "elapsed_ms": 33.779999997932464, "id": "line-000013"}
+{"t": 35454.7770666, "stage": "partial", "text": "THERE ARE", "id": "line-000017"}
+{"t": 35454.8835278, "stage": "synthesized", "rtf": 0.3231067187471126, "stop_reason": "aeos_argmax", "id": "line-000013"}
+{"t": 35454.9779012, "stage": "identified", "speaker": "1", "voice": "Ritvik", "similarity": 0.8974822163581848, "id": "line-000014"}
+{"t": 35455.1013787, "stage": "partial", "text": "THERE ARE THREE", "id": "line-000017"}
+{"t": 35455.4211189, "stage": "partial", "text": "THERE ARE THREE PEOPLE", "id": "line-000017"}
+{"t": 35455.6691193, "stage": "resources", "rss_mib": 232.015625, "cpu_percent": 14.7, "backlog": 2, "playback_pending": 2, "ingest_lag_ms": 0.8894000024884003}
+{"t": 35455.7464478, "stage": "partial", "text": "THERE ARE THREE PEOPLE IN THE", "id": "line-000017"}
+{"t": 35456.0678962, "stage": "partial", "text": "THERE ARE THREE PEOPLE IN THE CAR", "id": "line-000017"}
+{"t": 35456.1285502, "stage": "recognized", "english": "THERE ARE THREE PEOPLE IN THE CAR", "source_start": 35454.0682233, "source_end": 35455.7082233, "id": "line-000017"}
+{"t": 35456.128747, "stage": "queued", "backlog": 3, "id": "line-000017"}
+{"t": 35456.5583725, "stage": "completed", "first_voiced": 35454.42166373334, "playback_end": 35456.578268900004, "source_start": 35435.1482233, "source_end": 35436.68822329999, "onset_ms": 19273.440433338692, "post_end_ms": 17733.440433345095, "completion_delay_ms": 19890.045600011945, "underruns": 0, "sink": "device", "id": "line-000011"}
+{"t": 35456.5585103, "stage": "playback_submitted", "sink": "device", "pending": 1, "id": "line-000012"}
+{"t": 35457.4706602, "stage": "detected", "source_start": 35457.4282233, "id": "line-000018"}
+{"t": 35457.6895459, "stage": "resources", "rss_mib": 232.02734375, "cpu_percent": 11.6, "backlog": 3, "playback_pending": 1, "ingest_lag_ms": 1.3158000042312774}
+{"t": 35457.9470459, "stage": "translated", "hindi": "जैसे ही मैं इशारा करूँ, दरवाज़ा खोल देना।", "id": "line-000014"}
+{"t": 35457.998822, "stage": "completed", "first_voiced": 35456.57992163334, "playback_end": 35458.0187211, "source_start": 35437.4482233, "source_end": 35438.768223299994, "onset_ms": 19131.698333338136, "post_end_ms": 17811.698333345703, "completion_delay_ms": 19250.497800006997, "underruns": 0, "sink": "device", "id": "line-000012"}
+{"t": 35457.9989487, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000013"}
+{"t": 35458.0004657, "stage": "first_tts_chunk", "elapsed_ms": 53.37190000136616, "id": "line-000014"}
+{"t": 35458.1624634, "stage": "partial", "text": "I LEFT", "id": "line-000018"}
+{"t": 35458.4751578, "stage": "partial", "text": "I LEFT THE", "id": "line-000018"}
+{"t": 35458.783902, "stage": "partial", "text": "I LEFT THE KEYS", "id": "line-000018"}
+{"t": 35458.7889881, "stage": "synthesized", "rtf": 0.35078779166724416, "stop_reason": "aeos_argmax", "id": "line-000014"}
+{"t": 35458.8852201, "stage": "identified", "speaker": "2", "voice": "Ishwari", "similarity": 0.9042059183120728, "id": "line-000015"}
+{"t": 35459.1105507, "stage": "partial", "text": "I LEFT THE KEYS ON THE", "id": "line-000018"}
+{"t": 35459.2820642, "stage": "completed", "first_voiced": 35458.02026303334, "playback_end": 35459.301948600005, "source_start": 35439.5082233, "source_end": 35440.528223299996, "onset_ms": 18512.039733337588, "post_end_ms": 17492.03973334079, "completion_delay_ms": 18773.725300008664, "underruns": 0, "sink": "device", "id": "line-000013"}
+{"t": 35459.2821842, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000014"}
+{"t": 35459.4447633, "stage": "recognized", "english": "I LEFT THE KEYS ON THE TABLE", "source_start": 35457.4282233, "source_end": 35458.9682233, "id": "line-000018"}
+{"t": 35459.4450565, "stage": "queued", "backlog": 3, "id": "line-000018"}
+{"t": 35459.7094982, "stage": "resources", "rss_mib": 232.02734375, "cpu_percent": 22.3, "backlog": 3, "playback_pending": 0, "ingest_lag_ms": 1.268199998303316}
+{"t": 35459.7698845, "stage": "detected", "source_start": 35459.7282233, "id": "line-000019"}
+{"t": 35460.4650346, "stage": "partial", "text": "KEEP", "id": "line-000019"}
+{"t": 35460.7770425, "stage": "partial", "text": "KEEP YOUR", "id": "line-000019"}
+{"t": 35461.0924097, "stage": "partial", "text": "KEEP YOUR VOICE", "id": "line-000019"}
+{"t": 35461.4255914, "stage": "partial", "text": "KEEP YOUR VOICE DOWN", "id": "line-000019"}
+{"t": 35461.5358711, "stage": "recognized", "english": "KEEP YOUR VOICE DOWN", "source_start": 35459.7282233, "source_end": 35461.04822329999, "id": "line-000019"}
+{"t": 35461.5361308, "stage": "queued", "backlog": 4, "id": "line-000019"}
+{"t": 35461.6789727, "stage": "completed", "first_voiced": 35459.30149313334, "playback_end": 35461.698832300004, "source_start": 35441.2482233, "source_end": 35443.22822329999, "onset_ms": 18053.26983334089, "post_end_ms": 16073.269833344966, "completion_delay_ms": 18470.60900001088, "underruns": 0, "sink": "device", "id": "line-000014"}
+{"t": 35461.7285336, "stage": "resources", "rss_mib": 232.0390625, "cpu_percent": 20.9, "backlog": 4, "playback_pending": 0, "ingest_lag_ms": 0.3043000001343894}
+{"t": 35461.830194, "stage": "detected", "source_start": 35461.7882233, "id": "line-000020"}
+{"t": 35462.521492, "stage": "partial", "text": "THEY CAN", "id": "line-000020"}
+{"t": 35462.7379006, "stage": "translated", "hindi": "सूरज निकलने से पहले हमें निकलना होगा।", "id": "line-000015"}
+{"t": 35462.7972149, "stage": "first_tts_chunk", "elapsed_ms": 59.25230000138981, "id": "line-000015"}
+{"t": 35462.7975805, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000015"}
+{"t": 35462.8483153, "stage": "partial", "text": "THEY CAN HEAR", "id": "line-000020"}
+{"t": 35463.1639294, "stage": "partial", "text": "THEY CAN HEAR US", "id": "line-000020"}
+{"t": 35463.2274979, "stage": "recognized", "english": "THEY CAN HEAR US", "source_start": 35461.7882233, "source_end": 35462.808223299995, "id": "line-000020"}
+{"t": 35463.227657, "stage": "queued", "backlog": 5, "id": "line-000020"}
+{"t": 35463.69033, "stage": "synthesized", "rtf": 0.36074499999868387, "stop_reason": "aeos_argmax", "id": "line-000015"}
+{"t": 35463.7298617, "stage": "resources", "rss_mib": 232.03515625, "cpu_percent": 17.2, "backlog": 5, "playback_pending": 0, "ingest_lag_ms": 1.6346000015619206}
+{"t": 35463.7534488, "stage": "identified", "speaker": "1", "voice": "Ritvik", "similarity": 0.9236702919006348, "id": "line-000016"}
+{"t": 35464.570064, "stage": "detected", "source_start": 35464.528223299996, "id": "line-000021"}
+{"t": 35465.2623888, "stage": "partial", "text": "OPENED", "id": "line-000021"}
+{"t": 35465.4298289, "stage": "completed", "first_voiced": 35462.808612533336, "playback_end": 35465.44974240001, "source_start": 35443.988223299995, "source_end": 35446.128223299995, "onset_ms": 18820.389233340393, "post_end_ms": 16680.389233340975, "completion_delay_ms": 19321.519100012665, "underruns": 0, "sink": "device", "id": "line-000015"}
+{"t": 35465.5707667, "stage": "partial", "text": "OPENED THE DOOR", "id": "line-000021"}
+{"t": 35465.7496322, "stage": "resources", "rss_mib": 232.06640625, "cpu_percent": 9.3, "backlog": 4, "playback_pending": 0, "ingest_lag_ms": 1.405699997558258}
+{"t": 35465.8934243, "stage": "partial", "text": "OPENED THE DOOR WHEN I", "id": "line-000021"}
+{"t": 35466.0329558, "stage": "translated", "hindi": "पुल पर मेरा इंतज़ार करना।", "id": "line-000016"}
+{"t": 35466.0674373, "stage": "first_tts_chunk", "elapsed_ms": 34.404099998937454, "id": "line-000016"}
+{"t": 35466.0676673, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000016"}
+{"t": 35466.1973672, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU", "id": "line-000021"}
+{"t": 35466.5207165, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU THE S", "id": "line-000021"}
+{"t": 35466.5415755, "stage": "synthesized", "rtf": 0.3178443749993676, "stop_reason": "aeos_argmax", "id": "line-000016"}
+{"t": 35466.6835467, "stage": "identified", "speaker": "2", "voice": "Ishwari", "similarity": 0.9017324447631836, "id": "line-000017"}
+{"t": 35466.8723735, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL", "id": "line-000021"}
+{"t": 35466.9325813, "stage": "recognized", "english": "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL", "source_start": 35464.528223299996, "source_end": 35466.50822329999, "id": "line-000021"}
+{"t": 35466.9328232, "stage": "queued", "backlog": 4, "id": "line-000021"}
+{"t": 35467.6610498, "stage": "completed", "first_voiced": 35466.07991873334, "playback_end": 35467.6809311, "source_start": 35451.9282233, "source_end": 35453.32822329999, "onset_ms": 14151.695433341956, "post_end_ms": 12751.695433347777, "completion_delay_ms": 14352.707800011558, "underruns": 0, "sink": "device", "id": "line-000016"}
+{"t": 35467.7692447, "stage": "resources", "rss_mib": 232.07421875, "cpu_percent": 14.0, "backlog": 4, "playback_pending": 0, "ingest_lag_ms": 1.0147000034339722}
+{"t": 35468.3095701, "stage": "detected", "source_start": 35468.2682233, "id": "line-000022"}
+{"t": 35468.6526712, "stage": "translated", "hindi": "गाड़ी में तीन लोग हैं।", "id": "line-000017"}
+{"t": 35468.6906053, "stage": "first_tts_chunk", "elapsed_ms": 37.87219999503577, "id": "line-000017"}
+{"t": 35468.690877, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000017"}
+{"t": 35468.9798471, "stage": "partial", "text": "WE HAVE", "id": "line-000022"}
+{"t": 35469.0755102, "stage": "synthesized", "rtf": 0.3302935937483653, "stop_reason": "aeos_argmax", "id": "line-000017"}
+{"t": 35469.1531514, "stage": "identified", "speaker": "1", "voice": "Ritvik", "similarity": 0.9094668030738831, "id": "line-000018"}
+{"t": 35469.3012021, "stage": "partial", "text": "WE HAVE TO", "id": "line-000022"}
+{"t": 35469.6254847, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE", "id": "line-000022"}
+{"t": 35469.7695758, "stage": "resources", "rss_mib": 232.07421875, "cpu_percent": 9.4, "backlog": 3, "playback_pending": 0, "ingest_lag_ms": 1.3473000039812173}
+{"t": 35469.9474567, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE", "id": "line-000022"}
+{"t": 35469.97292, "stage": "completed", "first_voiced": 35468.70842153334, "playback_end": 35469.99279620001, "source_start": 35454.0682233, "source_end": 35455.7082233, "onset_ms": 14640.198233340925, "post_end_ms": 13000.198233341507, "completion_delay_ms": 14284.572900010971, "underruns": 0, "sink": "device", "id": "line-000017"}
+{"t": 35470.2732833, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN", "id": "line-000022"}
+{"t": 35470.5906423, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN COMES", "id": "line-000022"}
+{"t": 35470.8719477, "stage": "recognized", "english": "WE HAVE TO LEAVE BEFORE THE SUN COMES UP", "source_start": 35468.2682233, "source_end": 35470.40822329999, "id": "line-000022"}
+{"t": 35470.872232, "stage": "queued", "backlog": 4, "id": "line-000022"}
+{"t": 35471.6289142, "stage": "translated", "hindi": "मैंने चाबियाँ टेबल पर छोड़ दी हैं।", "id": "line-000018"}
+{"t": 35471.6769058, "stage": "first_tts_chunk", "elapsed_ms": 47.93780000181869, "id": "line-000018"}
+{"t": 35471.677179, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000018"}
+{"t": 35471.7897086, "stage": "resources", "rss_mib": 232.078125, "cpu_percent": 16.9, "backlog": 4, "playback_pending": 0, "ingest_lag_ms": 1.4808000018820162}
+{"t": 35472.3655991, "stage": "synthesized", "rtf": 0.34103212963061563, "stop_reason": "aeos_argmax", "id": "line-000018"}
+{"t": 35472.434049, "stage": "identified", "speaker": "2", "voice": "Ishwari", "similarity": 0.862496018409729, "id": "line-000019"}
+{"t": 35473.8092573, "stage": "resources", "rss_mib": 232.078125, "cpu_percent": 2.3, "backlog": 3, "playback_pending": 0, "ingest_lag_ms": 1.0291000039433125}
+{"t": 35473.827768, "stage": "completed", "first_voiced": 35471.68708553334, "playback_end": 35473.847683500004, "source_start": 35457.4282233, "source_end": 35458.9682233, "onset_ms": 14258.86223334237, "post_end_ms": 12718.862233341497, "completion_delay_ms": 14879.46020000527, "underruns": 0, "sink": "device", "id": "line-000018"}
+{"t": 35474.1944384, "stage": "translated", "hindi": "आवाज़ धीमी रखना।", "id": "line-000019"}
+{"t": 35474.2323707, "stage": "first_tts_chunk", "elapsed_ms": 37.884600002144, "id": "line-000019"}
+{"t": 35474.2325555, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000019"}
+{"t": 35474.6553322, "stage": "synthesized", "rtf": 0.32003125000099114, "stop_reason": "aeos_argmax", "id": "line-000019"}
+{"t": 35474.7351019, "stage": "identified", "speaker": "2", "voice": "Ishwari", "similarity": 0.8715459704399109, "id": "line-000020"}
+{"t": 35475.6703475, "stage": "completed", "first_voiced": 35474.251353633335, "playback_end": 35475.6898014, "source_start": 35459.7282233, "source_end": 35461.04822329999, "onset_ms": 14523.130333334848, "post_end_ms": 13203.130333342415, "completion_delay_ms": 14641.57810001052, "underruns": 0, "sink": "device", "id": "line-000019"}
+{"t": 35475.8287656, "stage": "resources", "rss_mib": 232.078125, "cpu_percent": 1.6, "backlog": 2, "playback_pending": 0, "ingest_lag_ms": 0.5341000037151384}
+{"t": 35476.6251796, "stage": "translated", "hindi": "वो हमें सुन सकते हैं।", "id": "line-000020"}
+{"t": 35476.6604756, "stage": "first_tts_chunk", "elapsed_ms": 35.243300000729505, "id": "line-000020"}
+{"t": 35476.6607989, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000020"}
+{"t": 35477.1270386, "stage": "synthesized", "rtf": 0.3920332812469951, "stop_reason": "aeos_argmax", "id": "line-000020"}
+{"t": 35477.1857827, "stage": "identified", "speaker": "1", "voice": "Ritvik", "similarity": 0.9128628969192505, "id": "line-000021"}
+{"t": 35477.9309771, "stage": "completed", "first_voiced": 35476.67247813334, "playback_end": 35477.950874400005, "source_start": 35461.7882233, "source_end": 35462.808223299995, "onset_ms": 14884.254833341402, "post_end_ms": 13864.254833344603, "completion_delay_ms": 15142.65110000997, "underruns": 0, "sink": "device", "id": "line-000020"}
+{"t": 35480.3834234, "stage": "translated", "hindi": "जैसे ही मैं इशारा करूँ, दरवाज़ा खोल देना।", "id": "line-000021"}
+{"t": 35480.4323519, "stage": "first_tts_chunk", "elapsed_ms": 48.87569999846164, "id": "line-000021"}
+{"t": 35480.4325363, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000021"}
+{"t": 35481.2053917, "stage": "synthesized", "rtf": 0.34246283333231986, "stop_reason": "aeos_argmax", "id": "line-000021"}
+{"t": 35481.3643128, "stage": "identified", "speaker": "2", "voice": "Ishwari", "similarity": 0.9113892316818237, "id": "line-000022"}
+{"t": 35482.8271344, "stage": "completed", "first_voiced": 35480.44691003334, "playback_end": 35482.847007200005, "source_start": 35464.528223299996, "source_end": 35466.50822329999, "onset_ms": 15918.68673334102, "post_end_ms": 13938.686733345094, "completion_delay_ms": 16338.783900013368, "underruns": 0, "sink": "device", "id": "line-000021"}
+{"t": 35484.4119735, "stage": "translated", "hindi": "सूरज निकलने से पहले हमें निकलना होगा।", "id": "line-000022"}
+{"t": 35484.4738466, "stage": "first_tts_chunk", "elapsed_ms": 61.82059999991907, "id": "line-000022"}
+{"t": 35484.4741211, "stage": "playback_submitted", "sink": "device", "pending": 0, "id": "line-000022"}
+{"t": 35485.3253319, "stage": "synthesized", "rtf": 0.34594761363581655, "stop_reason": "aeos_argmax", "id": "line-000022"}
+{"t": 35487.1104101, "stage": "completed", "first_voiced": 35484.48712323334, "playback_end": 35487.129717, "source_start": 35468.2682233, "source_end": 35470.40822329999, "onset_ms": 16218.899933337525, "post_end_ms": 14078.899933345383, "completion_delay_ms": 16721.493700009887, "underruns": 0, "sink": "device", "id": "line-000022"}
+{"t": 35489.3252709, "stage": "drained"}

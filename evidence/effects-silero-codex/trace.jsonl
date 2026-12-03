@@ -1,0 +1,60 @@
+{"t": 35620.7590192, "stage": "loading", "game": "vad-effects", "mode": "local", "sink": "clock", "cache_enabled": false, "wall_time": 1795793693.8254986, "mt_model": null, "maya_capacity": null, "maya_depth_dtype": null, "maya_inline_rows": null, "vad": "webrtc"}
+{"t": 35663.6778961, "stage": "ready", "load_ms": 42918.882799996936}
+{"t": 35663.6785513, "stage": "replay_clock", "epoch": 35663.678549, "repeat": 1}
+{"t": 35663.766458, "stage": "resources", "rss_mib": 482.19921875, "cpu_percent": 20.0, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 67.90550000412622}
+{"t": 35663.7841921, "stage": "detected", "source_start": 35663.678549, "id": "line-000001"}
+{"t": 35665.4724008, "stage": "partial", "text": "WAIT", "id": "line-000001"}
+{"t": 35665.7858295, "stage": "partial", "text": "WAIT FOR ME", "id": "line-000001"}
+{"t": 35665.7859661, "stage": "resources", "rss_mib": 486.53125, "cpu_percent": 12.4, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 27.413300002517644}
+{"t": 35666.1077036, "stage": "partial", "text": "WAIT FOR ME BY", "id": "line-000001"}
+{"t": 35666.4282591, "stage": "partial", "text": "WAIT FOR ME BY THE BRID", "id": "line-000001"}
+{"t": 35666.7615665, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE", "id": "line-000001"}
+{"t": 35667.8120854, "stage": "resources", "rss_mib": 486.55859375, "cpu_percent": 9.2, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 13.533100002387073}
+{"t": 35668.6816196, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE", "id": "line-000001"}
+{"t": 35668.9993192, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE", "id": "line-000001"}
+{"t": 35669.3066027, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE", "id": "line-000001"}
+{"t": 35669.6407163, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE", "id": "line-000001"}
+{"t": 35669.8273309, "stage": "resources", "rss_mib": 486.5859375, "cpu_percent": 10.1, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 8.778600004443433}
+{"t": 35669.9489593, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR", "id": "line-000001"}
+{"t": 35671.8781599, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I", "id": "line-000001"}
+{"t": 35671.8783046, "stage": "resources", "rss_mib": 486.609375, "cpu_percent": 12.2, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 39.753200002887745}
+{"t": 35672.1950481, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT", "id": "line-000001"}
+{"t": 35672.5196005, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS", "id": "line-000001"}
+{"t": 35672.8467916, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE", "id": "line-000001"}
+{"t": 35673.1573957, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE", "id": "line-000001"}
+{"t": 35673.8852242, "stage": "resources", "rss_mib": 486.625, "cpu_percent": 13.2, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 6.670900006138254}
+{"t": 35675.3892703, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP", "id": "line-000001"}
+{"t": 35675.7193781, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE", "id": "line-000001"}
+{"t": 35675.9002413, "stage": "resources", "rss_mib": 486.63671875, "cpu_percent": 10.9, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 1.6895000048680227}
+{"t": 35676.0416441, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN", "id": "line-000001"}
+{"t": 35677.3173162, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN", "id": "line-000001"}
+{"t": 35677.635352, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR", "id": "line-000001"}
+{"t": 35677.9007798, "stage": "resources", "rss_mib": 486.65625, "cpu_percent": 11.7, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 2.226800007047131}
+{"t": 35677.9773928, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US", "id": "line-000001"}
+{"t": 35679.905858, "stage": "resources", "rss_mib": 486.61328125, "cpu_percent": 14.1, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 7.3057000085827895}
+{"t": 35680.196314, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE", "id": "line-000001"}
+{"t": 35680.5175307, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR", "id": "line-000001"}
+{"t": 35680.8559239, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I", "id": "line-000001"}
+{"t": 35681.1545003, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU", "id": "line-000001"}
+{"t": 35681.4717528, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGN", "id": "line-000001"}
+{"t": 35681.8008556, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL", "id": "line-000001"}
+{"t": 35681.9308752, "stage": "resources", "rss_mib": 486.63671875, "cpu_percent": 9.2, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 12.321900005626958}
+{"t": 35683.7210377, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE", "id": "line-000001"}
+{"t": 35683.9458656, "stage": "resources", "rss_mib": 486.66015625, "cpu_percent": 12.4, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 7.311000005283859}
+{"t": 35684.0993496, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO", "id": "line-000001"}
+{"t": 35684.4617517, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE", "id": "line-000001"}
+{"t": 35684.6934547, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE BEFORE", "id": "line-000001"}
+{"t": 35685.0180568, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE BEFORE THE SUN", "id": "line-000001"}
+{"t": 35685.3220029, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE BEFORE THE SUN COMES", "id": "line-000001"}
+{"t": 35685.6441156, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE BEFORE THE SUN COMES UP", "id": "line-000001"}
+{"t": 35685.9655563, "stage": "resources", "rss_mib": 486.67578125, "cpu_percent": 17.1, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 47.00110000383574}
+{"t": 35687.9739185, "stage": "resources", "rss_mib": 486.703125, "cpu_percent": 14.0, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 15.354500003450084}
+{"t": 35688.0546991, "stage": "recognized", "english": "WAIT FOR ME BY THE BRIDGE THERE ARE THREE PEOPLE IN THE CAR I LEFT THE KEYS ON THE TABLE KEEP YOUR VOICE DOWN THEY CAN HEAR US OPEN THE DOOR WHEN I GIVE YOU THE SIGNAL WE HAVE TO LEAVE BEFORE THE SUN COMES UP", "source_start": 35663.678549, "source_end": 35687.958548999995, "id": "line-000001"}
+{"t": 35688.0555926, "stage": "queued", "backlog": 1, "id": "line-000001"}
+{"t": 35688.6621797, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": null, "id": "line-000001"}
+{"t": 35689.3587449, "stage": "translated", "hindi": "मेरे लिए पुल से प्रतीक्षा करें कार में 3 लोग हैं, मैंने टेबल पर कुंजी छोड़ दी, अपनी आवाज़ को नीचे रख दीं, जब मैं आपको संकेत देता हूं, तो हम हमें दरवाजा खोल सकते हैं।", "id": "line-000001"}
+{"t": 35708.3757885, "stage": "first_tts_chunk", "elapsed_ms": 19016.978599996946, "id": "line-000001"}
+{"t": 35708.3971451, "stage": "playback_submitted", "sink": "clock", "pending": 0, "id": "line-000001"}
+{"t": 35708.3976285, "stage": "synthesized", "rtf": 1.3721673153152034, "stop_reason": null, "id": "line-000001"}
+{"t": 35722.2681201, "stage": "completed", "first_voiced": 35708.93080537589, "playback_end": 35722.272826211934, "source_start": 35663.678549, "source_end": 35687.958548999995, "onset_ms": 45252.25637589028, "post_end_ms": 20972.256375891448, "completion_delay_ms": 34314.27721193904, "underruns": 0, "sink": "clock", "id": "line-000001"}
+{"t": 35722.2694118, "stage": "drained"}

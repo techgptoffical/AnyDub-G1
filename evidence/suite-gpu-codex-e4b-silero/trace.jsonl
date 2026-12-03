@@ -1,0 +1,2 @@
+{"t": 35783.6106192, "stage": "loading", "game": "replay-suite", "mode": "gpu", "sink": "device", "cache_enabled": false, "wall_time": 1795793856.6627066, "mt_model": null, "maya_capacity": 512, "maya_depth_dtype": null, "maya_inline_rows": 64, "vad": "silero"}
+{"t": 35936.3765571, "stage": "session_failed", "reason": "RuntimeError(\"GPU services failed: {'tts': RuntimeError('Maya voice server failed to start. See G:\\\\\\\\AnyDub G1\\\\\\\\GameDubAI2\\\\\\\\evidence\\\\\\\\suite-gpu-codex-e4b-silero\\\\\\\\voice.log')}\")"}

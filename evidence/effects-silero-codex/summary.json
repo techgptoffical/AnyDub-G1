@@ -1,0 +1,91 @@
+{
+  "detected": 1,
+  "completed": 1,
+  "failures": [],
+  "missing_terminal": [],
+  "duplicate_terminal": [],
+  "cache_hits": 0,
+  "capture_discontinuities": 0,
+  "underruns": 0,
+  "sink": "clock",
+  "elapsed_seconds": 101.51039260000107,
+  "drained": true,
+  "model_load_ms": 42918.882799996936,
+  "onset_ms": {
+    "p50": 45252.25637589028,
+    "p95": 45252.25637589028,
+    "p99": 45252.25637589028
+  },
+  "post_end_ms": {
+    "p50": 20972.256375891448,
+    "p95": 20972.256375891448,
+    "p99": 20972.256375891448
+  },
+  "completion_delay_ms": {
+    "p50": 34314.27721193904,
+    "p95": 34314.27721193904,
+    "p99": 34314.27721193904
+  },
+  "tts_rtf": {
+    "p50": 1.3721673153152034,
+    "p95": 1.3721673153152034,
+    "p99": 1.3721673153152034
+  },
+  "backlog_peak": 1,
+  "peak_rss_mib": 486.703125,
+  "process_cpu_percent": {
+    "p50": 12.4,
+    "p95": 18.259999999999998,
+    "p99": 19.651999999999997
+  },
+  "capture_ingest_lag_ms": {
+    "p50": 12.321900005626958,
+    "p95": 55.3628600039519,
+    "p99": 65.39697200409134
+  },
+  "session_errors": [],
+  "speculation": {
+    "started": 0,
+    "reused": 0
+  },
+  "synthesis_stop_reasons": {},
+  "stage_ms": {
+    "speech_end_to_asr_final": {
+      "p50": 96.15010000561597,
+      "p95": 96.15010000561597,
+      "p99": 96.15010000561597
+    },
+    "asr_final_to_identity": {
+      "p50": 607.4805999960518,
+      "p95": 607.4805999960518,
+      "p99": 607.4805999960518
+    },
+    "identity_to_translation": {
+      "p50": 696.5651999998954,
+      "p95": 696.5651999998954,
+      "p99": 696.5651999998954
+    },
+    "translation_to_first_tts_chunk": {
+      "p50": 19017.0436000044,
+      "p95": 19017.0436000044,
+      "p99": 19017.0436000044
+    },
+    "first_tts_chunk_to_voiced_dac": {
+      "p50": 555.0168758854852,
+      "p95": 555.0168758854852,
+      "p99": 555.0168758854852
+    }
+  },
+  "wer": 0.0,
+  "reference_lines": 6,
+  "reference_coverage": 1.0,
+  "distinct_matched_spans": 1,
+  "speaker_assignments": {
+    "Microsoft David Desktop": {
+      "1": 3
+    },
+    "Microsoft Zira Desktop": {
+      "1": 3
+    }
+  }
+}

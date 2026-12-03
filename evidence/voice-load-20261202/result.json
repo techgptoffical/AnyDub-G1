@@ -1,0 +1,14 @@
+{
+  "load_requested": true,
+  "status": "failed",
+  "voice": "Ritvik",
+  "capacity": 512,
+  "inline_rows": 64,
+  "rows": [],
+  "before_maya": {
+    "ram_free_gib": 3.9625205993652344,
+    "commit_free_gib": 10.79636001586914,
+    "cuda_free_gib": 13.6376953125
+  },
+  "reason": "Insufficient benchmark headroom. Windows commit 3.40/6.75 GiB, CUDA VRAM 7.12/6.50 GiB available."
+}

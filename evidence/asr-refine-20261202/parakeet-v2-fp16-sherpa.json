@@ -1,0 +1,108 @@
+{
+ "cuda": {
+  "load_s": 4.59908280000127,
+  "vram_delta_mib": 2306,
+  "short-v2": {
+   "wer": 1.0,
+   "ms_p50": 198.82270000016433,
+   "ms_max": 377.41320000168344,
+   "first_ms": 22087.80100000149,
+   "sample": [
+    [
+     "This blade has a dark past.",
+     ""
+    ],
+    [
+     "It has shed much innocent blood.",
+     ""
+    ],
+    [
+     "You're a fool for traveling alone, so completely unprepared.",
+     ""
+    ],
+    [
+     "You're lucky your blood's still flowing.",
+     ""
+    ]
+   ]
+  },
+  "film-mix": {
+   "wer": 1.0,
+   "ms_p50": 196.46780000039143,
+   "ms_max": 243.8879999990604,
+   "first_ms": 197.71399999990535,
+   "sample": [
+    [
+     "This blade has a dark past.",
+     ""
+    ],
+    [
+     "It has shed much innocent blood.",
+     ""
+    ],
+    [
+     "You're a fool for traveling alone, so completely unprepared.",
+     ""
+    ],
+    [
+     "You're lucky your blood's still flowing.",
+     ""
+    ]
+   ]
+  },
+  "vram_after_mib": 2337
+ },
+ "cpu": {
+  "load_s": 13.325487799998882,
+  "vram_delta_mib": 75,
+  "short-v2": {
+   "wer": 0.05128205128205128,
+   "ms_p50": 673.5661000002438,
+   "ms_max": 801.4894999996613,
+   "first_ms": 852.2310000007565,
+   "sample": [
+    [
+     "This blade has a dark past.",
+     "This blade has a dark past."
+    ],
+    [
+     "It has shed much innocent blood.",
+     "It has shed much innocent blood."
+    ],
+    [
+     "You're a fool for traveling alone, so completely unprepared.",
+     "You're a fool for traveling alone so completely unprepared. You're lucky."
+    ],
+    [
+     "You're lucky your blood's still flowing.",
+     "You're lucky your blood's still flowing."
+    ]
+   ]
+  },
+  "film-mix": {
+   "wer": 0.10714285714285714,
+   "ms_p50": 477.7991999999358,
+   "ms_max": 702.094100000977,
+   "first_ms": 514.5002999997814,
+   "sample": [
+    [
+     "This blade has a dark past.",
+     "This blade has a dark past."
+    ],
+    [
+     "It has shed much innocent blood.",
+     "It has shed much innocent blood."
+    ],
+    [
+     "You're a fool for traveling alone, so completely unprepared.",
+     "You're a fool for traveling alone so completely unprepared. You're lucky."
+    ],
+    [
+     "You're lucky your blood's still flowing.",
+     "You're lucky your blood's still flowing."
+    ]
+   ]
+  },
+  "vram_after_mib": 19
+ }
+}

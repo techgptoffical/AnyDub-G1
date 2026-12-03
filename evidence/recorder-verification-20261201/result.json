@@ -1,0 +1,44 @@
+{
+  "positive": {
+    "origin": "Synthetic 440 Hz from a separate PowerShell SoundPlayer renderer on default output, played after capture_ready.",
+    "frames": 54400,
+    "peak_hz": 440.0,
+    "rms_pcm": 396.2288300153008,
+    "metadata_agrees": true,
+    "status": "complete",
+    "discontinuities": 0,
+    "passed": true
+  },
+  "muted_control": {
+    "frames": 48320,
+    "renderer_session": [
+      true,
+      1.0
+    ],
+    "peak_hz": 7941.390728476821,
+    "rms_pcm": 0.47898727326205637,
+    "status": "complete",
+    "discontinuities": 0,
+    "inserted_silence_samples": 0,
+    "frame_accounting_passed": true,
+    "tone_passed": false
+  },
+  "original_isolation_check_under_muted_mixer": {
+    "selected_hz": 440,
+    "excluded_hz": 990,
+    "amplitudes": [
+      0.002322469601287704,
+      0.0005630326207519173
+    ],
+    "separation_db": 12.308329613693862,
+    "samples": 54240,
+    "packets": 339,
+    "discontinuities": 0,
+    "packet_lag_ms": [
+      1.9490000015503026,
+      2.54383000141388,
+      2.940739999576182
+    ],
+    "passed": false
+  }
+}

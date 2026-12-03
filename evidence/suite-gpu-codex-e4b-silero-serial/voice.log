@@ -1,0 +1,5 @@
+2026-11-27 21:11:21,507 INFO __main__: ======== Running on http://127.0.0.1:49765 ========
+(Press CTRL+C to quit)
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]Loading weights: 100%|██████████| 350/350 [00:00<00:00, 3857.52it/s]
+2026-11-27 21:12:32,146 INFO __main__: CUDA allocated 5673 MiB, reserved 6892 MiB (was 6892 MiB), peak reserved 10364 MiB
+2026-11-27 21:12:32,147 INFO maya3.server: model ready in 70.6 s

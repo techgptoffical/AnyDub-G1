@@ -1,0 +1,69 @@
+{
+  "segments": "D:\\AnyDub-G1-data\\asr-refine\\short-v2",
+  "load_parakeet_s": 67.47735509999984,
+  "providers": null,
+  "zipformer_wer": 0.2564102564102564,
+  "zipformer_ms_p50": 319.7576999991725,
+  "zipformer_ms_max": 579.1451999994024,
+  "parakeet_wer": 0.02564102564102564,
+  "parakeet_ms_p50": 458.6624000003212,
+  "parakeet_ms_max": 741.9528999998874,
+  "rows": [
+    {
+      "reference": "This blade has a dark past.",
+      "zipformer": "BLADE AS A DARK PAST",
+      "parakeet": "This blade has a dark past.",
+      "zipformer_ms": 319.7576999991725,
+      "parakeet_ms": 458.6624000003212,
+      "seconds": 3.85
+    },
+    {
+      "reference": "It has shed much innocent blood.",
+      "zipformer": "SHE HAD MUCH INNOCENT BLOOD",
+      "parakeet": "It has shed much innocent blood.",
+      "zipformer_ms": 379.4094999993831,
+      "parakeet_ms": 481.2652000000526,
+      "seconds": 4.6
+    },
+    {
+      "reference": "You're a fool for traveling alone, so completely unprepared.",
+      "zipformer": "FOOL FOR TRAVELLING ALONE SO COMPLETELY UNPREPARED YOU'RE",
+      "parakeet": "You're a fool for travelling alone so completely unprepared.",
+      "zipformer_ms": 341.45079999871086,
+      "parakeet_ms": 486.41809999935504,
+      "seconds": 4.05
+    },
+    {
+      "reference": "You're lucky your blood's still flowing.",
+      "zipformer": "YOUR BLOOD STILL FLOWING",
+      "parakeet": "You're lucky your blood's still flowing.",
+      "zipformer_ms": 311.56000000009954,
+      "parakeet_ms": 419.94270000031975,
+      "seconds": 3.6499375
+    },
+    {
+      "reference": "Thank you.",
+      "zipformer": "THANK YOU",
+      "parakeet": "Thank you.",
+      "zipformer_ms": 132.19320000098378,
+      "parakeet_ms": 253.00099999913073,
+      "seconds": 1.6499375
+    },
+    {
+      "reference": "So...",
+      "zipformer": "SO",
+      "parakeet": "So",
+      "zipformer_ms": 184.77440000060597,
+      "parakeet_ms": 322.2112000003108,
+      "seconds": 2.1
+    },
+    {
+      "reference": "What brings you to the land of the gatekeepers?",
+      "zipformer": "WHAT BRINGS YOU TO THE LAND OF THE GATEKEEPERS",
+      "parakeet": "What brings you to the land of the gatekeepers?",
+      "zipformer_ms": 579.1451999994024,
+      "parakeet_ms": 741.9528999998874,
+      "seconds": 5.0
+    }
+  ]
+}

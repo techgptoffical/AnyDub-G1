@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-27",
+  "url": "https://kalpalabs.ai/",
+  "surface": "Anonymous official browser demo",
+  "model_label": "kalpa-tts-1",
+  "method": "Submit a custom text line and observe the new playback control. Times are click-to-observation upper bounds that include browser inspection.",
+  "samples": [
+    {"voice": "Arjun", "text": "नीचे झुको! वो हमें देख लेंगे।", "observed_by_ms": 5892, "result": "Play Your text"},
+    {"voice": "Kiara", "text": "मीरा, सात बजे पुल के पास मिलना। दूसरा रास्ता बंद है।", "observed_by_ms": 6503, "result": "Pause Your text"}
+  ],
+  "output_audio_retained": false,
+  "api_first_audio_measured": false,
+  "human_listening_verdict": null,
+  "trial_terms": "1,000 generated minutes on first organization, valid for three months",
+  "trial_reference": "https://docs.kalpalabs.ai/quickstart"
+}

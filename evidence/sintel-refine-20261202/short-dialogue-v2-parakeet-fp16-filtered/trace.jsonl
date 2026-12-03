@@ -1,0 +1,86 @@
+{"t": 14898.1618685, "stage": "loading", "game": "sintel", "mode": "analysis", "sink": "clock", "cache_enabled": false, "wall_time": 1796206343.395367, "mt_model": null, "maya_capacity": null, "maya_depth_dtype": null, "maya_inline_rows": null, "vad": "silero", "serial_gpu_load": false, "speculation": "off", "asr_decoder": "greedy_search", "asr_model": "zipformer", "speaker_evidence": "full", "split_clauses": null, "maya_first_audio_deadline_ms": null, "maya_precision": null, "asr_refine": "parakeet-fp16"}
+{"t": 14903.7484822, "stage": "asr_refiner_ready", "profile": "parakeet-fp16", "version": "parakeet-fp16:4724"}
+{"t": 14907.2334988, "stage": "ready", "load_ms": 9071.635599999354}
+{"t": 14907.2344365, "stage": "replay_clock", "epoch": 14907.2339399, "repeat": 1, "path": "D:\\AnyDub-G1-data\\licensed-film\\sintel\\short-dialogue-v2.wav", "paced": false, "channel": "mix"}
+{"t": 14907.235334, "stage": "resources", "rss_mib": 236.98046875, "cpu_percent": 0.0, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": -18.608099998818943}
+{"t": 14907.248698, "stage": "detected", "source_start": 14909.213939899999, "id": "line-000001"}
+{"t": 14907.3400552, "stage": "partial", "text": "THIS", "id": "line-000001"}
+{"t": 14907.3662953, "stage": "partial", "text": "THIS BLADE", "id": "line-000001"}
+{"t": 14907.417788, "stage": "partial", "text": "THIS BLADE HESIT", "id": "line-000001"}
+{"t": 14907.4449382, "stage": "partial", "text": "THIS BLADE HESITAR", "id": "line-000001"}
+{"t": 14907.4722478, "stage": "partial", "text": "THIS BLADE HESITAR PAST", "id": "line-000001"}
+{"t": 14907.6866095, "stage": "asr_refined", "text": "This blade has a dark past.", "gpu_ms": 188.45409999994445, "id": "line-000001"}
+{"t": 14907.6866654, "stage": "recognized", "english": "This blade has a dark past.", "streaming": "THIS BLADE HESITAR PAST", "source_start": 14909.213939899999, "source_end": 14911.5139399, "id": "line-000001"}
+{"t": 14907.6870754, "stage": "queued", "backlog": 1, "id": "line-000001"}
+{"t": 14907.7022887, "stage": "detected", "source_start": 14913.7739399, "id": "line-000002"}
+{"t": 14907.7846431, "stage": "partial", "text": "IN A", "id": "line-000002"}
+{"t": 14907.8106464, "stage": "partial", "text": "IN A SHED", "id": "line-000002"}
+{"t": 14907.837809, "stage": "partial", "text": "IN A SHED MUCH", "id": "line-000002"}
+{"t": 14907.8792913, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": null, "id": "line-000001"}
+{"t": 14907.8793621, "stage": "analyzed", "id": "line-000001"}
+{"t": 14907.8932161, "stage": "partial", "text": "IN A SHED MUCH IN", "id": "line-000002"}
+{"t": 14907.9207604, "stage": "partial", "text": "IN A SHED MUCH INNOCENT", "id": "line-000002"}
+{"t": 14908.1793457, "stage": "asr_refined", "text": "It has shed much innocent blood.", "gpu_ms": 207.14499999849068, "id": "line-000002"}
+{"t": 14908.1793998, "stage": "recognized", "english": "It has shed much innocent blood.", "streaming": "IN A SHED MUCH INNOCENT BLOOD", "source_start": 14913.7739399, "source_end": 14916.2739399, "id": "line-000002"}
+{"t": 14908.1795472, "stage": "queued", "backlog": 1, "id": "line-000002"}
+{"t": 14908.2064165, "stage": "detected", "source_start": 14919.9939399, "id": "line-000003"}
+{"t": 14908.2664293, "stage": "partial", "text": "YOU'RE A", "id": "line-000003"}
+{"t": 14908.2978677, "stage": "partial", "text": "YOU'RE A FOOL", "id": "line-000003"}
+{"t": 14908.3244069, "stage": "partial", "text": "YOU'RE A FOOL FOR TRAVE", "id": "line-000003"}
+{"t": 14908.3447722, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.6658717393875122, "id": "line-000002"}
+{"t": 14908.3448453, "stage": "analyzed", "id": "line-000002"}
+{"t": 14908.3538242, "stage": "partial", "text": "YOU'RE A FOOL FOR TRAVELLING A", "id": "line-000003"}
+{"t": 14908.3804748, "stage": "partial", "text": "YOU'RE A FOOL FOR TRAVELLING ALONE SO", "id": "line-000003"}
+{"t": 14908.406968, "stage": "partial", "text": "YOU'RE A FOOL FOR TRAVELLING ALONE SO COMPLETE", "id": "line-000003"}
+{"t": 14908.4343261, "stage": "partial", "text": "YOU'RE A FOOL FOR TRAVELLING ALONE SO COMPLETELY UN", "id": "line-000003"}
+{"t": 14908.4607115, "stage": "partial", "text": "YOU'RE A FOOL FOR TRAVELLING ALONE SO COMPLETELY UNPREPAR", "id": "line-000003"}
+{"t": 14908.7274733, "stage": "asr_refined", "text": "You're a fool for travelling alone so completely unprepared.", "gpu_ms": 241.38830000083544, "id": "line-000003"}
+{"t": 14908.7275316, "stage": "recognized", "english": "You're a fool for travelling alone so completely unprepared.", "streaming": "YOU'RE A FOOL FOR TRAVELLING ALONE SO COMPLETELY UNPREPARED", "source_start": 14919.9939399, "source_end": 14922.713939899999, "id": "line-000003"}
+{"t": 14908.7276897, "stage": "queued", "backlog": 1, "id": "line-000003"}
+{"t": 14908.7356629, "stage": "detected", "source_start": 14923.6739399, "id": "line-000004"}
+{"t": 14908.7981051, "stage": "partial", "text": "YOU'RE LU", "id": "line-000004"}
+{"t": 14908.8156012, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.5739380121231079, "id": "line-000003"}
+{"t": 14908.815651, "stage": "analyzed", "id": "line-000003"}
+{"t": 14908.8281652, "stage": "partial", "text": "YOU'RE LUCKIER", "id": "line-000004"}
+{"t": 14908.8589233, "stage": "partial", "text": "YOU'RE LUCKIER YOUR BLOOD", "id": "line-000004"}
+{"t": 14908.9034492, "stage": "partial", "text": "YOU'RE LUCKIER YOUR BLOOD STILL", "id": "line-000004"}
+{"t": 14909.2057903, "stage": "asr_refined", "text": "You're lucky your blood's still flowing.", "gpu_ms": 220.56460000021616, "id": "line-000004"}
+{"t": 14909.2058424, "stage": "recognized", "english": "You're lucky your blood's still flowing.", "streaming": "YOU'RE LUCKIER YOUR BLOOD STILL FLOWING", "source_start": 14923.6739399, "source_end": 14925.213939899999, "id": "line-000004"}
+{"t": 14909.2059709, "stage": "queued", "backlog": 1, "id": "line-000004"}
+{"t": 14909.2235653, "stage": "detected", "source_start": 14927.3139399, "id": "line-000005"}
+{"t": 14909.2572708, "stage": "resources", "rss_mib": 254.6640625, "cpu_percent": 70.0, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": -18416.674099998563}
+{"t": 14909.2907484, "stage": "partial", "text": "THANK", "id": "line-000005"}
+{"t": 14909.3951436, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.660025417804718, "id": "line-000004"}
+{"t": 14909.39522, "stage": "analyzed", "id": "line-000004"}
+{"t": 14909.5171745, "stage": "asr_refined", "text": "Thank you.", "gpu_ms": 199.96209999953862, "id": "line-000005"}
+{"t": 14909.5172574, "stage": "recognized", "english": "Thank you.", "streaming": "THANK YOU", "source_start": 14927.3139399, "source_end": 14927.633939899999, "id": "line-000005"}
+{"t": 14909.5174166, "stage": "queued", "backlog": 1, "id": "line-000005"}
+{"t": 14909.5379545, "stage": "detected", "source_start": 14929.5939399, "id": "line-000006"}
+{"t": 14909.5456527, "stage": "identified", "speaker": "uncertain", "voice": "hm_omega", "similarity": 0.15448442101478577, "id": "line-000005"}
+{"t": 14909.5457003, "stage": "analyzed", "id": "line-000005"}
+{"t": 14909.8344759, "stage": "asr_refined", "text": "So", "gpu_ms": 193.29199999992852, "id": "line-000006"}
+{"t": 14909.834547, "stage": "recognized", "english": "So", "streaming": "SO", "source_start": 14929.5939399, "source_end": 14930.133939899999, "id": "line-000006"}
+{"t": 14909.8346744, "stage": "queued", "backlog": 1, "id": "line-000006"}
+{"t": 14909.8393856, "stage": "detected", "source_start": 14930.9339399, "id": "line-000007"}
+{"t": 14910.0367705, "stage": "identified", "speaker": "2", "voice": "hm_psi", "similarity": 0.3152132034301758, "id": "line-000006"}
+{"t": 14910.0368507, "stage": "analyzed", "id": "line-000006"}
+{"t": 14910.0847587, "stage": "asr_refine_suppressed", "text": "Yeah.", "gpu_ms": 191.4335999990726, "id": "line-000007"}
+{"t": 14910.0848083, "stage": "recognized", "english": "", "streaming": "", "source_start": 14930.9339399, "source_end": 14930.9739399, "id": "line-000007"}
+{"t": 14910.0848291, "stage": "failed", "reason": "speech_detected_empty_asr", "id": "line-000007"}
+{"t": 14910.0869509, "stage": "detected", "source_start": 14931.5139399, "id": "line-000008"}
+{"t": 14910.1407416, "stage": "partial", "text": "WHAT", "id": "line-000008"}
+{"t": 14910.1666784, "stage": "partial", "text": "WHAT BRINGS YOU", "id": "line-000008"}
+{"t": 14910.1928932, "stage": "partial", "text": "WHAT BRINGS YOU TO THE", "id": "line-000008"}
+{"t": 14910.2193993, "stage": "partial", "text": "WHAT BRINGS YOU TO THE LAND", "id": "line-000008"}
+{"t": 14910.2482591, "stage": "partial", "text": "WHAT BRINGS YOU TO THE LAND OF THE", "id": "line-000008"}
+{"t": 14910.2777525, "stage": "partial", "text": "WHAT BRINGS YOU TO THE LAND OF THE GATEKE", "id": "line-000008"}
+{"t": 14910.5549033, "stage": "asr_refined", "text": "What brings you to the land of the gatekeepers?", "gpu_ms": 218.8772000008612, "id": "line-000008"}
+{"t": 14910.555091, "stage": "recognized", "english": "What brings you to the land of the gatekeepers?", "streaming": "WHAT BRINGS YOU TO THE LAND OF THE GATEKEEPERS", "source_start": 14931.5139399, "source_end": 14933.713939899999, "id": "line-000008"}
+{"t": 14910.5552789, "stage": "queued", "backlog": 1, "id": "line-000008"}
+{"t": 14910.5688895, "stage": "detected", "source_start": 14935.453939899999, "id": "line-000009"}
+{"t": 14910.7436498, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.6592268943786621, "id": "line-000008"}
+{"t": 14910.7437041, "stage": "analyzed", "id": "line-000008"}
+{"t": 14910.8437722, "stage": "asr_refine_suppressed", "text": "Um", "gpu_ms": 194.59210000059102, "id": "line-000009"}
+{"t": 14910.8438405, "stage": "recognized", "english": "", "streaming": "", "source_start": 14935.453939899999, "source_end": 14935.7339399, "id": "line-000009"}
+{"t": 14910.843862, "stage": "failed", "reason": "speech_detected_empty_asr", "id": "line-000009"}
+{"t": 14911.2349761, "stage": "drained"}

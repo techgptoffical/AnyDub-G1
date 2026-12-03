@@ -1,0 +1,243 @@
+{"t": 12666.2714396, "stage": "loading", "game": "synthetic-suite", "mode": "analysis", "sink": "clock", "cache_enabled": false, "wall_time": 1796122141.5063624, "mt_model": null, "maya_capacity": null, "maya_depth_dtype": null, "maya_inline_rows": null, "vad": "silero", "serial_gpu_load": false, "speculation": "off", "asr_decoder": "greedy_search", "speaker_evidence": "full"}
+{"t": 12673.5580053, "stage": "ready", "load_ms": 7286.5757999989}
+{"t": 12673.5589232, "stage": "replay_clock", "epoch": 12673.5585703, "repeat": 1, "path": "G:\\AnyDub G1\\GameDubAI2\\evidence\\asr-speaker-20261201\\fixtures\\suite.wav", "paced": false}
+{"t": 12673.6090786, "stage": "resources", "rss_mib": 235.13671875, "cpu_percent": 0.0, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": 30.5038000010245}
+{"t": 12673.6173461, "stage": "detected", "source_start": 12674.6985703, "id": "line-000001"}
+{"t": 12673.6965283, "stage": "partial", "text": "WAIT", "id": "line-000001"}
+{"t": 12673.7272829, "stage": "partial", "text": "WAIT FOR ME", "id": "line-000001"}
+{"t": 12673.7561576, "stage": "partial", "text": "WAIT FOR ME BY THE", "id": "line-000001"}
+{"t": 12673.7818401, "stage": "partial", "text": "WAIT FOR ME BY THE BRID", "id": "line-000001"}
+{"t": 12673.8098938, "stage": "recognized", "english": "WAIT FOR ME BY THE BRIDGE", "source_start": 12674.6985703, "source_end": 12676.0185703, "id": "line-000001"}
+{"t": 12673.8104242, "stage": "queued", "backlog": 1, "id": "line-000001"}
+{"t": 12673.8216309, "stage": "detected", "source_start": 12677.858570299999, "id": "line-000002"}
+{"t": 12673.8763017, "stage": "partial", "text": "THERE ARE", "id": "line-000002"}
+{"t": 12673.9037153, "stage": "partial", "text": "THERE ARE THREE", "id": "line-000002"}
+{"t": 12673.9293647, "stage": "partial", "text": "THERE ARE THREE PEOPLE", "id": "line-000002"}
+{"t": 12673.9586085, "stage": "partial", "text": "THERE ARE THREE PEOPLE IN THE", "id": "line-000002"}
+{"t": 12674.0064015, "stage": "recognized", "english": "THERE ARE THREE PEOPLE IN THE CAR", "source_start": 12677.858570299999, "source_end": 12679.3985703, "id": "line-000002"}
+{"t": 12674.0065761, "stage": "queued", "backlog": 1, "id": "line-000002"}
+{"t": 12674.0167491, "stage": "detected", "source_start": 12681.1985703, "id": "line-000003"}
+{"t": 12674.064029, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": null, "id": "line-000001"}
+{"t": 12674.064107, "stage": "analyzed", "id": "line-000001"}
+{"t": 12674.0706173, "stage": "partial", "text": "I LEFT", "id": "line-000003"}
+{"t": 12674.0984146, "stage": "partial", "text": "I LEFT THE", "id": "line-000003"}
+{"t": 12674.125601, "stage": "partial", "text": "I LEFT THE KEYS", "id": "line-000003"}
+{"t": 12674.1516791, "stage": "partial", "text": "I LEFT THE KEYS ON THE T", "id": "line-000003"}
+{"t": 12674.1993791, "stage": "recognized", "english": "I LEFT THE KEYS ON THE TABLE", "source_start": 12681.1985703, "source_end": 12682.6585703, "id": "line-000003"}
+{"t": 12674.1995413, "stage": "queued", "backlog": 1, "id": "line-000003"}
+{"t": 12674.2092727, "stage": "detected", "source_start": 12684.518570299999, "id": "line-000004"}
+{"t": 12674.2584936, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.1900986135005951, "id": "line-000002"}
+{"t": 12674.2585582, "stage": "analyzed", "id": "line-000002"}
+{"t": 12674.2628648, "stage": "partial", "text": "KEEP", "id": "line-000004"}
+{"t": 12674.2911632, "stage": "partial", "text": "KEEP YOUR VOICE", "id": "line-000004"}
+{"t": 12674.3669579, "stage": "recognized", "english": "KEEP YOUR VOICE DOWN", "source_start": 12684.518570299999, "source_end": 12685.7385703, "id": "line-000004"}
+{"t": 12674.3671116, "stage": "queued", "backlog": 1, "id": "line-000004"}
+{"t": 12674.3707501, "stage": "detected", "source_start": 12686.5785703, "id": "line-000005"}
+{"t": 12674.3812333, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.7662234306335449, "id": "line-000003"}
+{"t": 12674.3813091, "stage": "analyzed", "id": "line-000003"}
+{"t": 12674.4332421, "stage": "partial", "text": "THEY CAN", "id": "line-000005"}
+{"t": 12674.459506, "stage": "partial", "text": "THEY CAN HEAR", "id": "line-000005"}
+{"t": 12674.4903242, "stage": "partial", "text": "THEY CAN HEAR US", "id": "line-000005"}
+{"t": 12674.518238, "stage": "recognized", "english": "THEY CAN HEAR US", "source_start": 12686.5785703, "source_end": 12687.4985703, "id": "line-000005"}
+{"t": 12674.5184028, "stage": "queued", "backlog": 1, "id": "line-000005"}
+{"t": 12674.5249125, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.6941283941268921, "id": "line-000004"}
+{"t": 12674.5249899, "stage": "analyzed", "id": "line-000004"}
+{"t": 12674.5362084, "stage": "detected", "source_start": 12689.3185703, "id": "line-000006"}
+{"t": 12674.5984505, "stage": "partial", "text": "OPENED", "id": "line-000006"}
+{"t": 12674.6278451, "stage": "partial", "text": "OPENED THE DOOR", "id": "line-000006"}
+{"t": 12674.6529412, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.772995114326477, "id": "line-000005"}
+{"t": 12674.6530113, "stage": "analyzed", "id": "line-000005"}
+{"t": 12674.6554597, "stage": "partial", "text": "OPENED THE DOOR WHEN I", "id": "line-000006"}
+{"t": 12674.6821531, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU", "id": "line-000006"}
+{"t": 12674.7078832, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU THE S", "id": "line-000006"}
+{"t": 12674.7623404, "stage": "recognized", "english": "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL", "source_start": 12689.3185703, "source_end": 12691.1785703, "id": "line-000006"}
+{"t": 12674.7625346, "stage": "queued", "backlog": 1, "id": "line-000006"}
+{"t": 12674.7755389, "stage": "detected", "source_start": 12693.0385703, "id": "line-000007"}
+{"t": 12674.8395603, "stage": "partial", "text": "WE HAVE", "id": "line-000007"}
+{"t": 12674.8650331, "stage": "partial", "text": "WE HAVE TO", "id": "line-000007"}
+{"t": 12674.8911477, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE", "id": "line-000007"}
+{"t": 12674.9170709, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE", "id": "line-000007"}
+{"t": 12674.9311705, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.856158971786499, "id": "line-000006"}
+{"t": 12674.9312292, "stage": "analyzed", "id": "line-000006"}
+{"t": 12674.9431643, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN", "id": "line-000007"}
+{"t": 12674.9704638, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN COMES", "id": "line-000007"}
+{"t": 12674.9969605, "stage": "recognized", "english": "WE HAVE TO LEAVE BEFORE THE SUN COMES UP", "source_start": 12693.0385703, "source_end": 12695.1385703, "id": "line-000007"}
+{"t": 12674.9971532, "stage": "queued", "backlog": 1, "id": "line-000007"}
+{"t": 12675.059108, "stage": "detected", "source_start": 12701.9985703, "id": "line-000008"}
+{"t": 12675.1188221, "stage": "partial", "text": "WAIT", "id": "line-000008"}
+{"t": 12675.1460344, "stage": "partial", "text": "WAIT FOR ME", "id": "line-000008"}
+{"t": 12675.1723184, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.8661367297172546, "id": "line-000007"}
+{"t": 12675.1723965, "stage": "analyzed", "id": "line-000007"}
+{"t": 12675.1742835, "stage": "partial", "text": "WAIT FOR ME BY THE", "id": "line-000008"}
+{"t": 12675.2042815, "stage": "partial", "text": "WAIT FOR ME BY THE BRID", "id": "line-000008"}
+{"t": 12675.2295706, "stage": "recognized", "english": "WAIT FOR ME BY THE BRIDGE", "source_start": 12701.9985703, "source_end": 12703.2985703, "id": "line-000008"}
+{"t": 12675.2297463, "stage": "queued", "backlog": 1, "id": "line-000008"}
+{"t": 12675.2444626, "stage": "detected", "source_start": 12705.1385703, "id": "line-000009"}
+{"t": 12675.3063464, "stage": "partial", "text": "THERE ARE", "id": "line-000009"}
+{"t": 12675.3332701, "stage": "partial", "text": "THERE ARE THREE", "id": "line-000009"}
+{"t": 12675.3592013, "stage": "partial", "text": "THERE ARE THREE PEOPLE", "id": "line-000009"}
+{"t": 12675.3697676, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.7571517825126648, "id": "line-000008"}
+{"t": 12675.3698374, "stage": "analyzed", "id": "line-000008"}
+{"t": 12675.3850814, "stage": "partial", "text": "THERE ARE THREE PEOPLE IN THE", "id": "line-000009"}
+{"t": 12675.4336547, "stage": "recognized", "english": "THERE ARE THREE PEOPLE IN THE CAR", "source_start": 12705.1385703, "source_end": 12706.6385703, "id": "line-000009"}
+{"t": 12675.4338211, "stage": "queued", "backlog": 1, "id": "line-000009"}
+{"t": 12675.4455204, "stage": "detected", "source_start": 12708.4985703, "id": "line-000010"}
+{"t": 12675.5015797, "stage": "partial", "text": "I LEFT", "id": "line-000010"}
+{"t": 12675.5272837, "stage": "partial", "text": "I LEFT THE KE", "id": "line-000010"}
+{"t": 12675.5568827, "stage": "partial", "text": "I LEFT THE KEYS", "id": "line-000010"}
+{"t": 12675.579316, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.6699334383010864, "id": "line-000009"}
+{"t": 12675.5793829, "stage": "analyzed", "id": "line-000009"}
+{"t": 12675.5829332, "stage": "partial", "text": "I LEFT THE KEYS ON THE T", "id": "line-000010"}
+{"t": 12675.6085463, "stage": "recognized", "english": "I LEFT THE KEYS ON THE TABLE", "source_start": 12708.4985703, "source_end": 12709.9385703, "id": "line-000010"}
+{"t": 12675.6087231, "stage": "queued", "backlog": 1, "id": "line-000010"}
+{"t": 12675.6104812, "stage": "resources", "rss_mib": 251.62890625, "cpu_percent": 125.8, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": -34748.09280000001}
+{"t": 12675.6221217, "stage": "detected", "source_start": 12711.858570299999, "id": "line-000011"}
+{"t": 12675.6784728, "stage": "partial", "text": "KEEP", "id": "line-000011"}
+{"t": 12675.7043265, "stage": "partial", "text": "KEEP YOUR VOICE", "id": "line-000011"}
+{"t": 12675.7519178, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.7997124195098877, "id": "line-000010"}
+{"t": 12675.7519752, "stage": "analyzed", "id": "line-000010"}
+{"t": 12675.7831114, "stage": "recognized", "english": "KEEP YOUR VOICE DOWN", "source_start": 12711.858570299999, "source_end": 12712.9985703, "id": "line-000011"}
+{"t": 12675.7832749, "stage": "queued", "backlog": 1, "id": "line-000011"}
+{"t": 12675.7881763, "stage": "detected", "source_start": 12713.858570299999, "id": "line-000012"}
+{"t": 12675.8362263, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.6191623210906982, "id": "line-000011"}
+{"t": 12675.8362708, "stage": "analyzed", "id": "line-000011"}
+{"t": 12675.8503681, "stage": "partial", "text": "THEY CAN", "id": "line-000012"}
+{"t": 12675.8775558, "stage": "partial", "text": "THEY CAN HEAR", "id": "line-000012"}
+{"t": 12675.9256295, "stage": "recognized", "english": "THEY CAN HEAR US", "source_start": 12713.858570299999, "source_end": 12714.7585703, "id": "line-000012"}
+{"t": 12675.9257966, "stage": "queued", "backlog": 1, "id": "line-000012"}
+{"t": 12675.9369953, "stage": "detected", "source_start": 12716.5785703, "id": "line-000013"}
+{"t": 12675.9905204, "stage": "partial", "text": "OPENED", "id": "line-000013"}
+{"t": 12676.0165171, "stage": "partial", "text": "OPENED THE DOOR", "id": "line-000013"}
+{"t": 12676.0424025, "stage": "partial", "text": "OPENED THE DOOR WHEN I", "id": "line-000013"}
+{"t": 12676.0612155, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.7043536305427551, "id": "line-000012"}
+{"t": 12676.0612705, "stage": "analyzed", "id": "line-000012"}
+{"t": 12676.0685009, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU", "id": "line-000013"}
+{"t": 12676.0942999, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU THE", "id": "line-000013"}
+{"t": 12676.1425702, "stage": "recognized", "english": "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL", "source_start": 12716.5785703, "source_end": 12718.4385703, "id": "line-000013"}
+{"t": 12676.1427385, "stage": "queued", "backlog": 1, "id": "line-000013"}
+{"t": 12676.1553268, "stage": "detected", "source_start": 12720.2985703, "id": "line-000014"}
+{"t": 12676.2111855, "stage": "partial", "text": "WE HAVE", "id": "line-000014"}
+{"t": 12676.2372193, "stage": "partial", "text": "WE HAVE TO", "id": "line-000014"}
+{"t": 12676.2634854, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE", "id": "line-000014"}
+{"t": 12676.2891754, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE", "id": "line-000014"}
+{"t": 12676.3085593, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.7525027990341187, "id": "line-000013"}
+{"t": 12676.3086389, "stage": "analyzed", "id": "line-000013"}
+{"t": 12676.3165859, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN", "id": "line-000014"}
+{"t": 12676.3422021, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN COMES", "id": "line-000014"}
+{"t": 12676.3674418, "stage": "recognized", "english": "WE HAVE TO LEAVE BEFORE THE SUN COMES UP", "source_start": 12720.2985703, "source_end": 12722.3385703, "id": "line-000014"}
+{"t": 12676.3676114, "stage": "queued", "backlog": 1, "id": "line-000014"}
+{"t": 12676.41528, "stage": "detected", "source_start": 12729.2585703, "id": "line-000015"}
+{"t": 12676.4699199, "stage": "partial", "text": "WAIT", "id": "line-000015"}
+{"t": 12676.495313, "stage": "partial", "text": "WAIT FOR ME", "id": "line-000015"}
+{"t": 12676.5268898, "stage": "partial", "text": "WAIT FOR ME BY THE", "id": "line-000015"}
+{"t": 12676.5345133, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.8353092670440674, "id": "line-000014"}
+{"t": 12676.5345774, "stage": "analyzed", "id": "line-000014"}
+{"t": 12676.5551532, "stage": "partial", "text": "WAIT FOR ME BY THE BRID", "id": "line-000015"}
+{"t": 12676.579413, "stage": "recognized", "english": "WAIT FOR ME BY THE BRIDGE", "source_start": 12729.2585703, "source_end": 12730.5785703, "id": "line-000015"}
+{"t": 12676.579577, "stage": "queued", "backlog": 1, "id": "line-000015"}
+{"t": 12676.5848753, "stage": "detected", "source_start": 12731.438570299999, "id": "line-000016"}
+{"t": 12676.6404751, "stage": "partial", "text": "THERE ARE", "id": "line-000016"}
+{"t": 12676.6662371, "stage": "partial", "text": "THERE ARE THREE", "id": "line-000016"}
+{"t": 12676.6919244, "stage": "partial", "text": "THERE ARE THREE PEOPLE", "id": "line-000016"}
+{"t": 12676.7179064, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.8899047374725342, "id": "line-000015"}
+{"t": 12676.7179886, "stage": "analyzed", "id": "line-000015"}
+{"t": 12676.725289, "stage": "partial", "text": "THERE ARE THREE PEOPLE IN THE", "id": "line-000016"}
+{"t": 12676.7731837, "stage": "recognized", "english": "THERE ARE THREE PEOPLE IN THE CAR", "source_start": 12731.438570299999, "source_end": 12732.9385703, "id": "line-000016"}
+{"t": 12676.7733483, "stage": "queued", "backlog": 1, "id": "line-000016"}
+{"t": 12676.7785861, "stage": "detected", "source_start": 12733.778570299999, "id": "line-000017"}
+{"t": 12676.8407203, "stage": "partial", "text": "I LEFT", "id": "line-000017"}
+{"t": 12676.8668058, "stage": "partial", "text": "I LEFT THE KE", "id": "line-000017"}
+{"t": 12676.8922118, "stage": "partial", "text": "I LEFT THE KEYS", "id": "line-000017"}
+{"t": 12676.9185866, "stage": "partial", "text": "I LEFT THE KEYS ON THE T", "id": "line-000017"}
+{"t": 12676.9417754, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.9023416042327881, "id": "line-000016"}
+{"t": 12676.9418306, "stage": "analyzed", "id": "line-000016"}
+{"t": 12676.9440602, "stage": "recognized", "english": "I LEFT THE KEYS ON THE TABLE", "source_start": 12733.778570299999, "source_end": 12735.2185703, "id": "line-000017"}
+{"t": 12676.944227, "stage": "queued", "backlog": 1, "id": "line-000017"}
+{"t": 12676.9496065, "stage": "detected", "source_start": 12736.0785703, "id": "line-000018"}
+{"t": 12677.0051372, "stage": "partial", "text": "KEEP", "id": "line-000018"}
+{"t": 12677.0306001, "stage": "partial", "text": "KEEP YOUR VOICE", "id": "line-000018"}
+{"t": 12677.0728483, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.8966743350028992, "id": "line-000017"}
+{"t": 12677.0729338, "stage": "analyzed", "id": "line-000017"}
+{"t": 12677.1049569, "stage": "recognized", "english": "KEEP YOUR VOICE DOWN", "source_start": 12736.0785703, "source_end": 12737.2985703, "id": "line-000018"}
+{"t": 12677.1051538, "stage": "queued", "backlog": 1, "id": "line-000018"}
+{"t": 12677.1100869, "stage": "detected", "source_start": 12738.1185703, "id": "line-000019"}
+{"t": 12677.1650066, "stage": "partial", "text": "THEY CAN", "id": "line-000019"}
+{"t": 12677.1906354, "stage": "partial", "text": "THEY CAN HEAR", "id": "line-000019"}
+{"t": 12677.2170638, "stage": "partial", "text": "THEY CAN HEAR US", "id": "line-000019"}
+{"t": 12677.2323917, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.8104946613311768, "id": "line-000018"}
+{"t": 12677.2324527, "stage": "analyzed", "id": "line-000018"}
+{"t": 12677.2398887, "stage": "recognized", "english": "THEY CAN HEAR US", "source_start": 12738.1185703, "source_end": 12739.0585703, "id": "line-000019"}
+{"t": 12677.2400365, "stage": "queued", "backlog": 1, "id": "line-000019"}
+{"t": 12677.2447476, "stage": "detected", "source_start": 12739.8785703, "id": "line-000020"}
+{"t": 12677.3009592, "stage": "partial", "text": "OPENED", "id": "line-000020"}
+{"t": 12677.3263121, "stage": "partial", "text": "OPENED THE DOOR", "id": "line-000020"}
+{"t": 12677.3525853, "stage": "partial", "text": "OPENED THE DOOR WHEN I", "id": "line-000020"}
+{"t": 12677.3530455, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.8661239147186279, "id": "line-000019"}
+{"t": 12677.3530915, "stage": "analyzed", "id": "line-000019"}
+{"t": 12677.378864, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU", "id": "line-000020"}
+{"t": 12677.4044813, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU THE S", "id": "line-000020"}
+{"t": 12677.4527018, "stage": "recognized", "english": "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL", "source_start": 12739.8785703, "source_end": 12741.7385703, "id": "line-000020"}
+{"t": 12677.452866, "stage": "queued", "backlog": 1, "id": "line-000020"}
+{"t": 12677.4587566, "stage": "detected", "source_start": 12742.5985703, "id": "line-000021"}
+{"t": 12677.515641, "stage": "partial", "text": "WE HAVE", "id": "line-000021"}
+{"t": 12677.5424912, "stage": "partial", "text": "WE HAVE TO", "id": "line-000021"}
+{"t": 12677.5693419, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE", "id": "line-000021"}
+{"t": 12677.595043, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE", "id": "line-000021"}
+{"t": 12677.6126922, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.8916438817977905, "id": "line-000020"}
+{"t": 12677.6127623, "stage": "analyzed", "id": "line-000020"}
+{"t": 12677.6207321, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN", "id": "line-000021"}
+{"t": 12677.6210012, "stage": "resources", "rss_mib": 257.09765625, "cpu_percent": 122.5, "backlog": 0, "playback_pending": 0, "ingest_lag_ms": -66937.57419999885}
+{"t": 12677.6469471, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN COMES", "id": "line-000021"}
+{"t": 12677.6941172, "stage": "recognized", "english": "WE HAVE TO LEAVE BEFORE THE SUN COMES UP", "source_start": 12742.5985703, "source_end": 12744.7185703, "id": "line-000021"}
+{"t": 12677.6942886, "stage": "queued", "backlog": 1, "id": "line-000021"}
+{"t": 12677.7445886, "stage": "detected", "source_start": 12750.5385703, "id": "line-000022"}
+{"t": 12677.8027158, "stage": "partial", "text": "WAIT", "id": "line-000022"}
+{"t": 12677.8313654, "stage": "partial", "text": "WAIT FOR ME", "id": "line-000022"}
+{"t": 12677.8576161, "stage": "partial", "text": "WAIT FOR ME BY THE", "id": "line-000022"}
+{"t": 12677.8677093, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.8970555067062378, "id": "line-000021"}
+{"t": 12677.8677793, "stage": "analyzed", "id": "line-000021"}
+{"t": 12677.8834477, "stage": "partial", "text": "WAIT FOR ME BY THE BRID", "id": "line-000022"}
+{"t": 12677.9090165, "stage": "partial", "text": "WAIT FOR ME BY THE BRIDGE", "id": "line-000022"}
+{"t": 12677.9825396, "stage": "recognized", "english": "WAIT FOR ME BY THE BRIDGE", "source_start": 12750.5385703, "source_end": 12752.7385703, "id": "line-000022"}
+{"t": 12677.9827258, "stage": "queued", "backlog": 1, "id": "line-000022"}
+{"t": 12677.9946197, "stage": "detected", "source_start": 12754.5385703, "id": "line-000023"}
+{"t": 12678.0492752, "stage": "partial", "text": "I LEFT", "id": "line-000023"}
+{"t": 12678.0742969, "stage": "partial", "text": "I LEFT THE", "id": "line-000023"}
+{"t": 12678.0996319, "stage": "partial", "text": "I LEFT THE KEYS", "id": "line-000023"}
+{"t": 12678.1254533, "stage": "partial", "text": "I LEFT THE KEYS ON THE TABLE", "id": "line-000023"}
+{"t": 12678.1670564, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.6511420011520386, "id": "line-000022"}
+{"t": 12678.1671135, "stage": "analyzed", "id": "line-000022"}
+{"t": 12678.2015743, "stage": "recognized", "english": "I LEFT THE KEYS ON THE TABLE", "source_start": 12754.5385703, "source_end": 12756.5785703, "id": "line-000023"}
+{"t": 12678.2017553, "stage": "queued", "backlog": 1, "id": "line-000023"}
+{"t": 12678.2072665, "stage": "detected", "source_start": 12757.4185703, "id": "line-000024"}
+{"t": 12678.264036, "stage": "partial", "text": "THEY CAN", "id": "line-000024"}
+{"t": 12678.2911188, "stage": "partial", "text": "THEY CAN HEAR", "id": "line-000024"}
+{"t": 12678.3163686, "stage": "partial", "text": "THEY CAN HEAR US", "id": "line-000024"}
+{"t": 12678.3391374, "stage": "recognized", "english": "THEY CAN HEAR US", "source_start": 12757.4185703, "source_end": 12758.3385703, "id": "line-000024"}
+{"t": 12678.3392817, "stage": "queued", "backlog": 1, "id": "line-000024"}
+{"t": 12678.348974, "stage": "detected", "source_start": 12760.1785703, "id": "line-000025"}
+{"t": 12678.3606421, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.7088241577148438, "id": "line-000023"}
+{"t": 12678.3607045, "stage": "analyzed", "id": "line-000023"}
+{"t": 12678.4043618, "stage": "partial", "text": "OPENED", "id": "line-000025"}
+{"t": 12678.4299414, "stage": "partial", "text": "OPENED THE DOOR", "id": "line-000025"}
+{"t": 12678.4553827, "stage": "partial", "text": "OPENED THE DOOR WHEN I", "id": "line-000025"}
+{"t": 12678.4809831, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU", "id": "line-000025"}
+{"t": 12678.4828094, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.8692769408226013, "id": "line-000024"}
+{"t": 12678.4828936, "stage": "analyzed", "id": "line-000024"}
+{"t": 12678.5082117, "stage": "partial", "text": "OPENED THE DOOR WHEN I GIVE YOU THE S", "id": "line-000025"}
+{"t": 12678.5653793, "stage": "recognized", "english": "OPENED THE DOOR WHEN I GIVE YOU THE SIGNAL", "source_start": 12760.1785703, "source_end": 12762.0185703, "id": "line-000025"}
+{"t": 12678.5655947, "stage": "queued", "backlog": 1, "id": "line-000025"}
+{"t": 12678.5836854, "stage": "detected", "source_start": 12763.8785703, "id": "line-000026"}
+{"t": 12678.6420525, "stage": "partial", "text": "WE HAVE", "id": "line-000026"}
+{"t": 12678.6700984, "stage": "partial", "text": "WE HAVE TO", "id": "line-000026"}
+{"t": 12678.6974716, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE", "id": "line-000026"}
+{"t": 12678.7195331, "stage": "identified", "speaker": "1", "voice": "hm_omega", "similarity": 0.9215409159660339, "id": "line-000025"}
+{"t": 12678.7196056, "stage": "analyzed", "id": "line-000025"}
+{"t": 12678.7291388, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE", "id": "line-000026"}
+{"t": 12678.7597164, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN", "id": "line-000026"}
+{"t": 12678.78751, "stage": "partial", "text": "WE HAVE TO LEAVE BEFORE THE SUN COMES", "id": "line-000026"}
+{"t": 12678.8458342, "stage": "recognized", "english": "WE HAVE TO LEAVE BEFORE THE SUN COMES UP", "source_start": 12763.8785703, "source_end": 12765.9985703, "id": "line-000026"}
+{"t": 12678.8460901, "stage": "queued", "backlog": 1, "id": "line-000026"}
+{"t": 12679.0270083, "stage": "identified", "speaker": "2", "voice": "hf_alpha", "similarity": 0.9152777791023254, "id": "line-000026"}
+{"t": 12679.0270709, "stage": "analyzed", "id": "line-000026"}
+{"t": 12679.0273746, "stage": "drained"}

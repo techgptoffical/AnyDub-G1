@@ -1,0 +1,213 @@
+G:\AnyDub G1\GameDubAI2\runs\3a986571-dd2c-449a-accf-7da817eef634\fixture\sources\overlap.wav 19.295125
+WARNING: Windows has this program's audio muted or at 0 % in the volume mixer. The Hindi dub will be silent until it is unmuted.
+G:\AnyDub G1\GameDubAI2\evidence\suite-refine-fp16-early-20261202
+{
+  "detected": 26,
+  "completed": 26,
+  "analyzed": 0,
+  "mode": "gpu",
+  "failures": [],
+  "missing_terminal": [],
+  "duplicate_terminal": [],
+  "cache_hits": 0,
+  "capture_discontinuities": 0,
+  "underruns": 0,
+  "sink": "device",
+  "elapsed_seconds": 337.6271292000001,
+  "drained": true,
+  "model_load_ms": 237477.33399999925,
+  "onset_ms": {
+    "p50": 2634.2793833337055,
+    "p95": 3920.706908334523,
+    "p99": 4092.296408333823
+  },
+  "post_end_ms": {
+    "p50": 922.75138333207,
+    "p95": 2676.9297833320707,
+    "p99": 2831.5465583332298
+  },
+  "completion_delay_ms": {
+    "p50": 3078.3444499993493,
+    "p95": 4103.232500000104,
+    "p99": 4443.521774999226
+  },
+  "tts_rtf": {
+    "p50": 0.27905494444496526,
+    "p95": 0.7356681590910643,
+    "p99": 0.9614837329549821
+  },
+  "backlog_peak": 1,
+  "peak_rss_mib": 233.125,
+  "process_cpu_percent": {
+    "p50": 12.4,
+    "p95": 22.259999999999994,
+    "p99": 23.567999999999998
+  },
+  "capture_ingest_lag_ms": {
+    "p50": 1.5144000012514875,
+    "p95": 34.96453999985522,
+    "p99": 504.6783119997386
+  },
+  "session_errors": [],
+  "device_underflows": 0,
+  "paced_replay": true,
+  "replay_channel": "mix",
+  "speculation": {
+    "started": 25,
+    "reused": 25
+  },
+  "synthesis_stop_reasons": {
+    "aeos_argmax": 26
+  },
+  "first_tts_chunk_by_clause_ms": {},
+  "stage_ms": {
+    "speech_end_to_asr_final": {
+      "p50": 487.58599999928265,
+      "p95": 1219.225249998999,
+      "p99": 1824.0257249990464
+    },
+    "asr_final_to_identity": {
+      "p50": 192.33175000044866,
+      "p95": 355.60027500105207,
+      "p99": 678.580774999773
+    },
+    "identity_to_translation": {
+      "p50": 80.95124999908876,
+      "p95": 447.6472000001195,
+      "p99": 538.857874999394
+    },
+    "translation_to_first_tts_chunk": {
+      "p50": 35.064600000623614,
+      "p95": 100.35625000000437,
+      "p99": 1038.6803249998593
+    },
+    "first_tts_chunk_to_voiced_dac": {
+      "p50": 14.20348333340371,
+      "p95": 427.9285583324963,
+      "p99": 555.3812833331904
+    }
+  },
+  "vram_mib": {
+    "initial_global": 1779,
+    "peak_global": 12077,
+    "peak_delta_from_first_sample": 10298,
+    "samples": 108,
+    "ready_global_p50": 11860.0,
+    "ready_global_peak": 12077
+  },
+  "reference_annotation_kind": "manual_or_fixture",
+  "wer": 0.059782608695652176,
+  "reference_lines": 24,
+  "reference_coverage": 0.8333333333333334,
+  "distinct_matched_spans": 19,
+  "speaker_assignments": {
+    "Microsoft David Desktop": {
+      "1": 11,
+      "2": 1
+    },
+    "Microsoft Zira Desktop": {
+      "2": 8
+    }
+  },
+  "speaker_pairs": {
+    "independently_matched_lines": 18,
+    "assigned_lines": 18,
+    "uncertain_lines": 0,
+    "excluded_shared_span_lines": 2,
+    "same_speaker_pairs": 76,
+    "same_speaker_pairs_split": 0,
+    "predicted_same_speaker_pairs": 76,
+    "different_speaker_pairs_merged": 0
+  },
+  "reference_timing": {
+    "reference_lines_with_85pct_recognized_time": 20,
+    "reference_lines_with_85pct_completed_time": 20,
+    "recognized_timing_coverage": 0.8333333333333334,
+    "completed_timing_coverage": 0.8333333333333334,
+    "spans_covering_at_least_half_of_multiple_references": 1,
+    "labeled_cross_speaker_overlap_pairs": 2,
+    "detections_outside_labeled_dialogue": 0
+  },
+  "scenarios": {
+    "clean": {
+      "reference_lines": 6,
+      "detected": 7,
+      "completed": 7,
+      "wer": 0.0,
+      "post_end_ms": {
+        "p50": 1376.8127333332814,
+        "p95": 2828.1215433331454,
+        "p99": 2844.5616153335504
+      },
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 5,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.8333333333333334,
+        "spans_covering_at_least_half_of_multiple_references": 0,
+        "labeled_cross_speaker_overlap_pairs": 0,
+        "detections_outside_labeled_dialogue": 0
+      }
+    },
+    "effects": {
+      "reference_lines": 6,
+      "detected": 7,
+      "completed": 7,
+      "wer": 0.0,
+      "post_end_ms": {
+        "p50": 689.2435333320464,
+        "p95": 1062.3944133325494,
+        "p99": 1098.1408293328786
+      },
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 5,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.8333333333333334,
+        "spans_covering_at_least_half_of_multiple_references": 0,
+        "labeled_cross_speaker_overlap_pairs": 0,
+        "detections_outside_labeled_dialogue": 0
+      }
+    },
+    "rapid": {
+      "reference_lines": 6,
+      "detected": 7,
+      "completed": 7,
+      "wer": 0.0,
+      "post_end_ms": {
+        "p50": 719.3257333328802,
+        "p95": 1186.4146733327289,
+        "p99": 1205.8532813326383
+      },
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 5,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.8333333333333334,
+        "spans_covering_at_least_half_of_multiple_references": 0,
+        "labeled_cross_speaker_overlap_pairs": 0,
+        "detections_outside_labeled_dialogue": 0
+      }
+    },
+    "overlap": {
+      "reference_lines": 6,
+      "detected": 5,
+      "completed": 5,
+      "wer": 0.2391304347826087,
+      "post_end_ms": {
+        "p50": 881.6010333321174,
+        "p95": 1351.594293332164,
+        "p99": 1389.9880053319794
+      },
+      "reference_timing": {
+        "reference_lines_with_85pct_recognized_time": 5,
+        "reference_lines_with_85pct_completed_time": 5,
+        "recognized_timing_coverage": 0.8333333333333334,
+        "completed_timing_coverage": 0.8333333333333334,
+        "spans_covering_at_least_half_of_multiple_references": 1,
+        "labeled_cross_speaker_overlap_pairs": 2,
+        "detections_outside_labeled_dialogue": 0
+      }
+    }
+  }
+}

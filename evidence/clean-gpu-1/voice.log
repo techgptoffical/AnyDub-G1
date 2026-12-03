@@ -1,0 +1,11 @@
+2026-11-26 13:00:05,802 INFO maya3.server: listening on http://127.0.0.1:51718
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]Loading weights:   2%|▏         | 7/350 [00:00<00:06, 51.81it/s]Loading weights:   5%|▍         | 17/350 [00:00<00:04, 68.48it/s]Loading weights:  12%|█▏        | 41/350 [00:00<00:02, 134.90it/s]Loading weights:  16%|█▌        | 56/350 [00:00<00:02, 111.21it/s]Loading weights:  20%|██        | 70/350 [00:00<00:02, 118.53it/s]Loading weights:  25%|██▍       | 87/350 [00:00<00:02, 128.68it/s]Loading weights:  29%|██▉       | 101/350 [00:00<00:02, 119.70it/s]Loading weights:  33%|███▎      | 114/350 [00:00<00:01, 119.43it/s]Loading weights: 100%|██████████| 350/350 [00:01<00:00, 330.30it/s]
+2026-11-26 13:04:29,286 INFO maya3.server: model ready in 263.5 s
+2026-11-26 13:04:37,344 INFO maya3.server: h-82d4d6c265844ec8 http lang=hi voice=Ritvik chars=7 ttfa_ms=99 audio_s=0.72 reason=aeos_argmax
+2026-11-26 13:04:50,089 INFO maya3.server: h-a31e6ceef0ba4c84 http lang=hi voice=Ritvik chars=29 ttfa_ms=37 audio_s=1.76 reason=aeos_argmax
+2026-11-26 13:04:53,073 INFO maya3.server: h-2c8bc03fa4b34b95 http lang=hi voice=Akshat chars=22 ttfa_ms=36 audio_s=1.68 reason=aeos_argmax
+2026-11-26 13:04:57,111 INFO maya3.server: h-1320cff401054d60 http lang=hi voice=Ritvik chars=34 ttfa_ms=38 audio_s=2.16 reason=aeos_argmax
+2026-11-26 13:04:59,321 INFO maya3.server: h-db226bc667ac40f8 http lang=hi voice=Akshat chars=16 ttfa_ms=30 audio_s=1.44 reason=aeos_argmax
+2026-11-26 13:05:01,510 INFO maya3.server: h-579b5020097d4363 http lang=hi voice=Akshat chars=21 ttfa_ms=41 audio_s=1.52 reason=aeos_argmax
+2026-11-26 13:05:05,232 INFO maya3.server: h-585d514baee14bdd http lang=hi voice=Ritvik chars=41 ttfa_ms=31 audio_s=2.40 reason=aeos_argmax
+2026-11-26 13:05:09,181 INFO maya3.server: h-12411fe50c6147ad http lang=hi voice=Akshat chars=37 ttfa_ms=33 audio_s=2.72 reason=aeos_argmax

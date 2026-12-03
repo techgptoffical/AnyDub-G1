@@ -1,0 +1,6 @@
+2026-12-02 13:22:05,743 INFO __main__: ======== Running on http://127.0.0.1:52958 ========
+(Press CTRL+C to quit)
+Loading weights:   0%|          | 0/350 [00:00<?, ?it/s]Loading weights:   4%|▍         | 14/350 [00:00<00:03, 103.82it/s]Loading weights:   7%|▋         | 25/350 [00:00<00:03, 96.28it/s] Loading weights:  10%|█         | 35/350 [00:00<00:03, 92.21it/s]Loading weights:  13%|█▎        | 45/350 [00:00<00:03, 89.45it/s]Loading weights:  15%|█▌        | 54/350 [00:00<00:03, 80.74it/s]Loading weights:  18%|█▊        | 64/350 [00:00<00:04, 65.22it/s]Loading weights:  28%|██▊       | 98/350 [00:00<00:02, 122.27it/s]Loading weights:  34%|███▍      | 119/350 [00:01<00:01, 139.75it/s]Loading weights:  39%|███▊      | 135/350 [00:01<00:01, 136.02it/s]Loading weights: 100%|██████████| 350/350 [00:01<00:00, 274.54it/s]
+2026-12-02 13:25:07,873 INFO __main__: CUDA allocated 5673 MiB, reserved 6892 MiB (was 6892 MiB), peak reserved 10364 MiB
+2026-12-02 13:25:07,874 INFO maya3.server: model ready in 182.1 s
+2026-12-02 13:25:08,402 INFO maya3.server: h-9780d5dafce645b1 http lang=hi voice=Ritvik chars=7 ttfa_ms=132 audio_s=0.72 reason=aeos_argmax

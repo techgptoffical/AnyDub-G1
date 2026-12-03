@@ -1,0 +1,171 @@
+{
+  "duration": 98.135125,
+  "lines": [
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "Wait for me by the bridge.",
+      "start": 1.1199375,
+      "end": 2.39
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "There are three people in the car.",
+      "start": 4.2825625,
+      "end": 5.76975
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "I left the keys on the table.",
+      "start": 7.6263125,
+      "end": 9.0385
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "Keep your voice down. They can hear us.",
+      "start": 10.9308125,
+      "end": 13.873875
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "Open the door when I give you the signal.",
+      "start": 15.7355625,
+      "end": 17.563875
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "We have to leave before the sun comes up.",
+      "start": 19.46175,
+      "end": 21.500875
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "Wait for me by the bridge.",
+      "start": 28.3999375,
+      "end": 29.67
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "There are three people in the car.",
+      "start": 31.562562500000002,
+      "end": 33.04975
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "I left the keys on the table.",
+      "start": 34.9063125,
+      "end": 36.3185
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "Keep your voice down. They can hear us.",
+      "start": 38.2108125,
+      "end": 41.153875
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "Open the door when I give you the signal.",
+      "start": 43.0155625,
+      "end": 44.843875
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "We have to leave before the sun comes up.",
+      "start": 46.741749999999996,
+      "end": 48.780875
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "Wait for me by the bridge.",
+      "start": 55.6799375,
+      "end": 56.95
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "There are three people in the car.",
+      "start": 57.8425625,
+      "end": 59.329750000000004
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "I left the keys on the table.",
+      "start": 60.1863125,
+      "end": 61.5985
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "Keep your voice down. They can hear us.",
+      "start": 62.490812500000004,
+      "end": 65.433875
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "Open the door when I give you the signal.",
+      "start": 66.2955625,
+      "end": 68.123875
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "We have to leave before the sun comes up.",
+      "start": 69.02175,
+      "end": 71.06087500000001
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "Wait for me by the bridge.",
+      "start": 76.95993750000001,
+      "end": 78.23
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "There are three people in the car.",
+      "start": 77.63000000000001,
+      "end": 79.1171875
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "I left the keys on the table.",
+      "start": 80.97375000000001,
+      "end": 82.3859375
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "Keep your voice down. They can hear us.",
+      "start": 81.7859375,
+      "end": 84.729
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "Open the door when I give you the signal.",
+      "start": 86.5906875,
+      "end": 88.41900000000001
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "We have to leave before the sun comes up.",
+      "start": 90.31687500000001,
+      "end": 92.356
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "clean",
+      "start": 0.0,
+      "end": 24.28
+    },
+    {
+      "name": "effects",
+      "start": 27.28,
+      "end": 51.56
+    },
+    {
+      "name": "rapid",
+      "start": 54.56,
+      "end": 72.84
+    },
+    {
+      "name": "overlap",
+      "start": 75.84,
+      "end": 95.135125
+    }
+  ]
+}

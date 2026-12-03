@@ -1,0 +1,13 @@
+{
+  "load_requested": true,
+  "status": "preflight_passed",
+  "voice": "Ritvik",
+  "capacity": 512,
+  "inline_rows": 64,
+  "rows": [],
+  "before_maya": {
+    "ram_free_gib": 3.9658279418945312,
+    "commit_free_gib": 10.828495025634766,
+    "cuda_free_gib": 13.6142578125
+  }
+}

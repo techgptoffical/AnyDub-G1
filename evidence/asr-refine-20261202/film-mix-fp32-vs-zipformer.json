@@ -1,0 +1,149 @@
+{
+  "segments": "D:\\AnyDub-G1-data\\asr-refine\\film-mix",
+  "load_parakeet_s": 4.954676899998958,
+  "providers": null,
+  "zipformer_wer": 0.2976190476190476,
+  "zipformer_ms_p50": 309.9553999982163,
+  "zipformer_ms_max": 403.0423000003793,
+  "parakeet_wer": 0.09523809523809523,
+  "parakeet_ms_p50": 468.7286000007589,
+  "parakeet_ms_max": 628.6768000009033,
+  "rows": [
+    {
+      "reference": "This blade has a dark past.",
+      "zipformer": "BLADE AS A DARK PAST",
+      "parakeet": "This blade has a dark past.",
+      "zipformer_ms": 308.4015999993426,
+      "parakeet_ms": 443.8359000014316,
+      "seconds": 3.85
+    },
+    {
+      "reference": "It has shed much innocent blood.",
+      "zipformer": "SHE HAD MUCH INNOCENT BLOOD",
+      "parakeet": "It has shed much innocent blood.",
+      "zipformer_ms": 386.62120000117284,
+      "parakeet_ms": 476.93489999983285,
+      "seconds": 4.6
+    },
+    {
+      "reference": "You're a fool for traveling alone, so completely unprepared.",
+      "zipformer": "FOOL FOR TRAVELLING ALONE SO COMPLETELY UNPREPARED YOU'RE",
+      "parakeet": "You're a fool for travelling alone so completely unprepared.",
+      "zipformer_ms": 329.77000000028056,
+      "parakeet_ms": 447.8030000009312,
+      "seconds": 4.05
+    },
+    {
+      "reference": "You're lucky your blood's still flowing.",
+      "zipformer": "YOUR BLOOD STILL FLOWING",
+      "parakeet": "You're lucky your blood's still flowing.",
+      "zipformer_ms": 302.815199998804,
+      "parakeet_ms": 468.7286000007589,
+      "seconds": 3.6499375
+    },
+    {
+      "reference": "Thank you.",
+      "zipformer": "THANK YOU",
+      "parakeet": "Thank you.",
+      "zipformer_ms": 142.06899999953748,
+      "parakeet_ms": 254.47089999943273,
+      "seconds": 1.6499375
+    },
+    {
+      "reference": "So...",
+      "zipformer": "SO",
+      "parakeet": "So",
+      "zipformer_ms": 185.4165999993711,
+      "parakeet_ms": 276.6461999999592,
+      "seconds": 2.1
+    },
+    {
+      "reference": "What brings you to the land of the gatekeepers?",
+      "zipformer": "WHAT BRINGS YOU TO THE LAND OF THE GATEKEEPERS",
+      "parakeet": "What brings you to the land of the gatekeepers?",
+      "zipformer_ms": 403.0423000003793,
+      "parakeet_ms": 628.6768000009033,
+      "seconds": 5.0
+    },
+    {
+      "reference": "I'm searching for someone.",
+      "zipformer": "I'M SEARCHING FOR SOMEONE",
+      "parakeet": "I'm searching for someone.",
+      "zipformer_ms": 252.2859000000608,
+      "parakeet_ms": 348.7669999994978,
+      "seconds": 3.1
+    },
+    {
+      "reference": "Someone very dear? A kindred spirit?",
+      "zipformer": "VERY DEAR I CANNOT SPIRIT",
+      "parakeet": "Someone very dear. A kindred spirit.",
+      "zipformer_ms": 377.99919999997655,
+      "parakeet_ms": 562.0803000001615,
+      "seconds": 4.7999375
+    },
+    {
+      "reference": "A dragon.",
+      "zipformer": "A DRAGON",
+      "parakeet": "A dragon?",
+      "zipformer_ms": 189.04180000026827,
+      "parakeet_ms": 364.6699000000808,
+      "seconds": 2.2
+    },
+    {
+      "reference": "A dangerous quest for a lone hunter.",
+      "zipformer": "A DANGEROUS QUEST FOR HER LOAN",
+      "parakeet": "A dangerous quest for a lone hunter.",
+      "zipformer_ms": 300.942899999427,
+      "parakeet_ms": 482.1215000010852,
+      "seconds": 3.5
+    },
+    {
+      "reference": "I've been alone for as long as I can remember.",
+      "zipformer": "I'VE BEEN ALONE FOR AS LONG AS I CAN REMEMBER",
+      "parakeet": "I've been alone for as long as I can remember.",
+      "zipformer_ms": 309.9553999982163,
+      "parakeet_ms": 517.841299999418,
+      "seconds": 3.5200625
+    },
+    {
+      "reference": "We're almost done. Shhh...",
+      "zipformer": "ALMOST ON",
+      "parakeet": "Shh. We're almost done.",
+      "zipformer_ms": 342.6892000006774,
+      "parakeet_ms": 541.9626000002609,
+      "seconds": 3.85
+    },
+    {
+      "reference": "Hey, sit still.",
+      "zipformer": "SIT STILL",
+      "parakeet": "Hey sit still",
+      "zipformer_ms": 290.8319999987725,
+      "parakeet_ms": 443.5269999994489,
+      "seconds": 3.35
+    },
+    {
+      "reference": "Good night, Scales.",
+      "zipformer": "NIGHT SCALES",
+      "parakeet": "Good night's kids.",
+      "zipformer_ms": 398.2082000002265,
+      "parakeet_ms": 558.1111999999848,
+      "seconds": 4.6
+    },
+    {
+      "reference": "Get him, Scales! Come on!",
+      "zipformer": "SCALES GO ON DICK",
+      "parakeet": "Get him, Scales! Come on! Get him!",
+      "zipformer_ms": 363.7005999989924,
+      "parakeet_ms": 553.4075999985362,
+      "seconds": 4.1000625
+    },
+    {
+      "reference": "Scales?",
+      "zipformer": "",
+      "parakeet": "Kills.",
+      "zipformer_ms": 320.58759999927133,
+      "parakeet_ms": 462.19620000010764,
+      "seconds": 3.6
+    }
+  ]
+}

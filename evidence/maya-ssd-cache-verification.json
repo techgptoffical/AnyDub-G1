@@ -1,0 +1,17 @@
+{
+  "verified": [
+    {
+      "repository": "models--maya-research--maya2-native",
+      "bytes": 5021089373
+    },
+    {
+      "repository": "models--kyutai--mimi",
+      "bytes": 384651219
+    },
+    {
+      "repository": "models--speechbrain--spkrec-ecapa-voxceleb",
+      "bytes": 83318645
+    }
+  ],
+  "elapsed_seconds": 207.39237839999987
+}

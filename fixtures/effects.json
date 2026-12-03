@@ -1,0 +1,42 @@
+{
+  "origin": "Labeled English fixture. Production ASR never reads labels.",
+  "duration": 24.28,
+  "lines": [
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "Wait for me by the bridge.",
+      "start": 1.1199375,
+      "end": 2.39
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "There are three people in the car.",
+      "start": 4.2825625,
+      "end": 5.76975
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "I left the keys on the table.",
+      "start": 7.6263125,
+      "end": 9.0385
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "Keep your voice down. They can hear us.",
+      "start": 10.9308125,
+      "end": 13.873875
+    },
+    {
+      "speaker": "Microsoft David Desktop",
+      "text": "Open the door when I give you the signal.",
+      "start": 15.7355625,
+      "end": 17.563875
+    },
+    {
+      "speaker": "Microsoft Zira Desktop",
+      "text": "We have to leave before the sun comes up.",
+      "start": 19.46175,
+      "end": 21.500875
+    }
+  ]
+}

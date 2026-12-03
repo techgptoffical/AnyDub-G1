@@ -1,0 +1,25 @@
+.venv/
+assets/
+__pycache__/
+state/
+runs/
+bin/
+obj/
+.serena/
+.codegraph/
+evidence/**/*.gguf
+*.part
+research/
+.venv-gpu/
+tools/
+/game-audio-data/
+/cinematic-runtime.json
+/cinematic-runtime-*.tmp
+/preferences.json
+/desktop-settings-*.tmp
+
+# Audio and media (game audio is copyrighted; fixtures are regenerated locally)
+*.wav
+*.flac
+*.mp3
+evidence/gta5-*

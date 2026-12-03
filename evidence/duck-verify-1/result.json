@@ -1,0 +1,24 @@
+{
+  "raw_rms": {
+    "before": 4229.184933278329,
+    "ducked": 1480.2147809300593,
+    "after": 4229.1929938302055
+  },
+  "compensated_rms": {
+    "before": 4229.184933278329,
+    "ducked": 4228.7949390032745,
+    "after": 4229.1929938302055
+  },
+  "raw_ducked_db": -9.118638794464317,
+  "compensated_ducked_db": -0.0008010062180686148,
+  "compensated_after_db": 1.6554725889497627e-05,
+  "session_volume_before": 1.0,
+  "session_volume_after": 1.0,
+  "events": [
+    "ducking_ready",
+    "ducked",
+    "unducked",
+    "ducking_restored"
+  ],
+  "passed": true
+}

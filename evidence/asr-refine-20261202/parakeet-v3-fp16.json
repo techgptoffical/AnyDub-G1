@@ -1,0 +1,45 @@
+{
+ "baseline_mib": 1824,
+ "loaded_delta_mib": 1503,
+ "short-v2": {
+  "wer": 0.07692307692307693,
+  "ms_p50": 200.5498999988049,
+  "ms_max": 484.19119999925897,
+  "first_ms": 15226.035599998795,
+  "sample": [
+   [
+    "This blade has a dark past.",
+    "This blade has a dark past."
+   ],
+   [
+    "It has shed much innocent blood.",
+    "It has shed much innocent blood."
+   ],
+   [
+    "You're a fool for traveling alone, so completely unprepared.",
+    "You're a fool for traveling alone so completely unprepared. You're lucky."
+   ]
+  ]
+ },
+ "film-mix": {
+  "wer": 0.13095238095238096,
+  "ms_p50": 193.97770000068704,
+  "ms_max": 216.8963000003714,
+  "first_ms": 179.1291999998066,
+  "sample": [
+   [
+    "This blade has a dark past.",
+    "This blade has a dark past."
+   ],
+   [
+    "It has shed much innocent blood.",
+    "It has shed much innocent blood."
+   ],
+   [
+    "You're a fool for traveling alone, so completely unprepared.",
+    "You're a fool for traveling alone so completely unprepared. You're lucky."
+   ]
+  ]
+ },
+ "after_delta_mib": 1611
+}
